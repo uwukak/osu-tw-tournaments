@@ -1,9 +1,9 @@
 {
   "custom_draft_sha": {},
-  "dashboard_sha": "1ef1822b484c3cd057818a2190fcb06b896c08c2931c954347abebc3243c335f",
+  "dashboard_sha": "0865236644b6153176b97b51f8648ae36428781a3d23a1e4edb90f0cbdaa35ca",
   "draft_baseline_topic_id": null,
   "heartbeat_date": "2026-11-29",
-  "last_run_utc": "2026-11-29T01:43:42+00:00",
+  "last_run_utc": "2026-11-29T09:34:14+00:00",
   "schema_version": 1,
   "tournaments": {
     "2246109": {
@@ -2417,7 +2417,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-11-24T03:12:04Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": null,
       "mode": "catch",
       "mode_confidence": "high",
@@ -2438,7 +2438,7 @@
         "[Catch The Beat] Osu! Catch Malaysia Tournament Open 2026 (OCMT2026)"
       ],
       "topic_id": 2254618,
-      "views": 864
+      "views": 869
     },
     "2254678": {
       "author": "Sinaeb",
@@ -2456,7 +2456,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-10-24T11:49:27Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -2481,7 +2481,7 @@
         "[STD]SMST 84 10K-50K [Closed]"
       ],
       "topic_id": 2254678,
-      "views": 915
+      "views": 916
     },
     "2255100": {
       "author": "Sparxe",
@@ -2499,7 +2499,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-10-18T19:02:26Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "low",
@@ -2521,7 +2521,7 @@
         "Sparxe's Two Key Event 2 (STKE2) [REGISTRATIONS CLOSED]"
       ],
       "topic_id": 2255100,
-      "views": 1213
+      "views": 1214
     },
     "2255150": {
       "author": "[Jameson]",
@@ -2538,7 +2538,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-11-03T04:58:01Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -2567,7 +2567,7 @@
         "[STD] [NA ONLY] 5 Digit North American Draft 2 ✧ 4v4 Team Size 8 ✧ 10K - 99K ✧ Draft ✧ REGS OPEN"
       ],
       "topic_id": 2255150,
-      "views": 2914
+      "views": 2923
     },
     "2255172": {
       "author": "duky",
@@ -2585,7 +2585,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-11-03T12:51:11Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -2612,7 +2612,7 @@
         "[STD] 6DET [#100,000-#999,999] [REGS CLOSED]"
       ],
       "topic_id": 2255172,
-      "views": 2760
+      "views": 2763
     },
     "2255206": {
       "author": "LLIaBKa",
@@ -2629,7 +2629,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-10-17T21:00:00Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -2650,7 +2650,7 @@
         "[STD, SPEAK RU ONLY][PP>=4000, PLAYCOUNT>=30000] #55 week Shawonovo PP cup (weekly)"
       ],
       "topic_id": 2255206,
-      "views": 304
+      "views": 305
     },
     "2255208": {
       "author": "LLIaBKa",
@@ -2667,7 +2667,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-10-17T21:05:09Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -2688,7 +2688,7 @@
         "[STD, SPEAK RU ONLY] #77 week Shawonovo Pool cup (weekly)"
       ],
       "topic_id": 2255208,
-      "views": 339
+      "views": 340
     },
     "2255349": {
       "author": "Rikuima",
@@ -2705,7 +2705,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-10-18T15:01:33Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -2731,7 +2731,7 @@
         "[STD] [JP ONLY] Ace & Ascent Cup | Tier-Based Open Rank | 3v3 TS4 BWS [Player Regs Closed]"
       ],
       "topic_id": 2255349,
-      "views": 2614
+      "views": 2620
     },
     "2255540": {
       "author": "Harunari",
@@ -2749,7 +2749,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-10-28T15:58:55Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -2777,7 +2777,7 @@
         "[STD][4v4][Draft][#20K-150K] SEC S3：Subahibi Extra Cup (中文Only) 报名结束"
       ],
       "topic_id": 2255540,
-      "views": 2785
+      "views": 2789
     },
     "2255550": {
       "author": "PapitasTnT",
@@ -2795,7 +2795,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-11-11T06:50:53Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "low",
@@ -2816,7 +2816,7 @@
         "Staff wanted Tournament 5 digits"
       ],
       "topic_id": 2255550,
-      "views": 1236
+      "views": 1239
     },
     "2255940": {
       "author": "Guhh",
@@ -2834,7 +2834,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-10-28T06:14:52Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -2858,7 +2858,7 @@
         "[STD] Oklahoma LAN Tournament 4 | Open rank | 1v1 [PLAYER REGS CLOSED]"
       ],
       "topic_id": 2255940,
-      "views": 866
+      "views": 867
     },
     "2256165": {
       "author": "ElMick33",
@@ -2876,7 +2876,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-10-22T13:14:55Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -2899,7 +2899,7 @@
         "[STD] Torneo Rempalago Congolombiano 3 | 1v1 Open Rank [Colombian Only]"
       ],
       "topic_id": 2256165,
-      "views": 1368
+      "views": 1374
     },
     "2256403": {
       "author": "Sinaeb",
@@ -2917,7 +2917,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-10-31T16:04:22Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -2959,7 +2959,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-11-04T13:21:05Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -2984,7 +2984,7 @@
         "[CONCLUDED // STD][MX ONLY] 6 Digits Mexican Blitz Tournament #1 Edición 100k-999k"
       ],
       "topic_id": 2256926,
-      "views": 848
+      "views": 852
     },
     "2257046": {
       "author": "Hataya",
@@ -3002,7 +3002,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-11-13T07:20:09Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": null,
       "mode": "taiko",
       "mode_confidence": "high",
@@ -3030,7 +3030,7 @@
         "[Taiko, TS3-4, 2v2] Kaya's Taiko Tournament #1 [PLAYER REGS OPEN]"
       ],
       "topic_id": 2257046,
-      "views": 1286
+      "views": 1292
     },
     "2257146": {
       "author": "LLIaBKa",
@@ -3113,12 +3113,12 @@
     "2257279": {
       "author": "4blits",
       "body_css": "https://osu.ppy.sh/assets/css/app.67ef94c7.css",
-      "body_html": "<div class=\"bbcode\"><div class=\"bbcode__align-centre\"><div class=\"well\"><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/d3ab5554ac7deffb59ffba442a647e37e7af2bdf/68747470733a2f2f66696c65732e636174626f782e6d6f652f3573697a6f732e706e67\" style=\"aspect-ratio:2.1733;width:1593px\"/><br/><br/><span style=\"font-size:200%\"><strong><span style=\"color:#ff0000\">The Reaper cup</span></strong></span><br/><br/><span style=\"font-size:150%\"><a href=\"https://docs.google.com/forms/d/e/1FAIpQLSdwxcw3ZH8N0ehldAvVZ9pIxmu3sPtYjrkUIaJTeUt4FIGWUQ/viewform\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#ff0000\">Team Regs</span></a></span><br/><br/><span style=\"font-size:150%\"><a href=\"https://docs.google.com/forms/d/e/1FAIpQLSdN2EV23Mw0GWIrHyco_pDOuNAzeF5r2XupSzuIWuH2MoFGrA/viewform?usp=preview\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#ff0000\">Staff Regs</span></a></span><br/><br/><span style=\"font-size:150%\"><a href=\"https://discord.gg/QZcsBN3mt\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#ff0000\">Discord</span></a></span><br/><br/><span style=\"font-size:150%\"><a href=\"https://docs.google.com/spreadsheets/d/1Gtr6v4nf-T2li1JOh6QIXTnC_Ik44vySsLcAgqMc1fQ/edit?gid=2045363105#gid=2045363105\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#ff0000\">Master sheet</span></a></span><br/><br/><span style=\"font-size:150%\"><a href=\"https://ko-fi.com/4blits\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#ff0000\">Ko-Fi</span></a></span><br/><br/><span style=\"font-size:150%\"><span style=\"color:#ff0000\">Challonge(WIP)</span></span><br/><br/><span style=\"font-size:150%\"><a href=\"https://www.twitch.tv/thereapercup\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#ff0300\">Twitch</span></a></span></div><div class=\"well\"><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/210b637b7707fd0356d915e892f3a092143594d2/68747470733a2f2f66696c65732e636174626f782e6d6f652f7573347061772e706e67\" style=\"aspect-ratio:7.2364;width:1592px\"/><br/><ol class=\"unordered\"><li><span style=\"color:#ff0000\">The reaper cup (TRC)</span> Is a <span style=\"color:#ff0000\">Team size 4 2v2 tournament</span> Hosted by me and Soundie.</li><li>This Tournament will <span style=\"color:#ff0000\">not be badged </span></li><li><span style=\"color:#ff0000\">No Rank limits</span></li><li>Scheduling will be in<span style=\"color:#ff0000\"> UTC+0</span></li><li><span style=\"color:#ff0000\">No SV </span></li><li><span style=\"color:#ff0300\">MWC+0 MAPPOOL</span></li></ol></div><div class=\"well\"><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/b950148d650ec93c76d78e9b33128b6dacd61631/68747470733a2f2f66696c65732e636174626f782e6d6f652f37753172636a2e706e67\" style=\"aspect-ratio:7.2364;width:1592px\"/><br/><br/><span style=\"color:#FFFFFF\">Player Registrations: 10/25 -&gt; 12/12</span><br/><span style=\"color:#FFFFFF\">Staff Regrestrations: 10/25 -&gt; infinite we want staff!!</span><br/><span style=\"color:#FFFFFF\">Qualifier Showcase: 12/19</span><br/><span style=\"color:#FFFFFF\">Qualifiers: 1/2-&gt; 1/3</span><br/><span style=\"color:#FFFFFF\">(1 week break due to christmas)</span><br/><span style=\"color:#FFFFFF\">Round of 32: 1/9-&gt; 1/10</span><br/><span style=\"color:#FFFFFF\">Round of 16: 1/16-&gt; 1/17</span><br/><span style=\"color:#FFFFFF\">QuarterFinals: 1/23 -&gt; 1/24</span><br/><span style=\"color:#FFFFFF\">SemiFinals: 1/30 -&gt; 1/31</span><br/><span style=\"color:#FFFFFF\">Finals: August 2/6-&gt; 2/7</span><br/><span style=\"color:#FFFFFF\">Grand Finals: 2/13 -&gt; 2/14</span></div><div class=\"well\"><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/eba32ffe36ce19100d4300d5e1cd4e6a1bae446e/68747470733a2f2f66696c65732e636174626f782e6d6f652f33756b6b62312e706e67\" style=\"aspect-ratio:7.2364;width:1592px\"/><br/><details class=\"js-spoilerbox bbcode-spoilerbox\"><summary class=\"js-spoilerbox__link bbcode-spoilerbox__link\"><span class=\"bbcode-spoilerbox__link-icon\"></span><span class=\"bbcode-spoilerbox__link-text\">click if you wanna see rules</span></summary><div class=\"js-spoilerbox__body bbcode-spoilerbox__body\"><span style=\"font-size:200%\"><span style=\"color:#ff0000\">Rules</span></span><br/><br/><span style=\"color:#ffffff\">There are no rank limitations.</span><br/><br/><span style=\"color:#ffffff\">Follow osu! rules (eg. do not multiacc, spam, say offensive things,...). We do not take responsibility in case your account is banned mid-tournament, and you will be </span><strong><span style=\"color:#f20000\">immediately disqualified.</span></strong><span style=\"color:#f20000\"> </span><span style=\"color:#ffffff\">This means that if your osu! account is banned, you are not allowed to register unless your appeal is successful and you get your account back.</span><br/><br/><span style=\"color:#ffffff\">We will announce upcoming matches in an exclusive Discord channel, and a referee will invite both players </span><strong><span style=\"color:#ffffff\">15 minutes before the intended match schedule</span></strong><span style=\"color:#ffffff\">.</span><br/><br/><span style=\"color:#ffffff\">For Qualifiers:</span><br/><span style=\"color:#ffffff\">- If a Team is absent for their Qualifiers lobby, they will be moved to a Special Lobby or another available lobby, and other players shall proceed with their procedures.</span><br/><span style=\"color:#ffffff\">- If that Team still cannot make it to any lobbies, either intentionally (as a form of official resignation) or d</span><strong><span style=\"color:#ff0000\">ue to negligence, they will all be eliminated from the tournament.</span></strong><br/><br/><span style=\"color:#ffffff\">For Bracket Rounds:</span><br/><span style=\"color:#ffffff\">- If the team of the players are unavailable on the intended match schedule, the referee will set </span><span style=\"color:#fd0000\">a </span><strong><span style=\"color:#fd0000\">10 minute timer</span></strong><span style=\"color:#ffffff\"> until the other Team arrives. When the timer ends and if there isn't any announcement from that Team, the present Team will </span><strong><span style=\"color:#ffffff\">win by default</span></strong><span style=\"color:#ffffff\">. Otherwise, players and the referee of the match can reach mutual agreement on schedule time by their own.</span><br/><span style=\"color:#ffffff\">+ In case one of the players/Team is considered to be uncooperative in the match schedule agreement, the winner will be decided by the referee</span><br/><span style=\"color:#ffffff\">- If both players don't show up on the intended match schedule, the referee will also set a </span><strong><span style=\"color:#ffffff\">10 minute timer</span></strong><span style=\"color:#ffffff\"> until one player or both players arrives.</span><br/><span style=\"color:#ffffff\">+ In case only one player has arrived, the timer won't be stopped and the aforementioned rules apply.</span><br/><span style=\"color:#ffffff\">+ In case the timer ran out but no player shows up, the default winner will be </span><strong><span style=\"color:#ffffff\">the player with the better Qualifiers result</span></strong><span style=\"color:#ffffff\">.</span><br/><br/><span style=\"color:#ffffff\"> You are allowed to reschedule your match, provided that you and your opponent have agreed upon a certain time.</span><br/><br/><span style=\"color:#ffffff\">Post a screenshot of your DMs regarding the matter on the respective rescheduling Discord channel.</span><br/><br/><span style=\"color:#ffffff\"> Reschedules are </span><strong><span style=\"color:#ffffff\">closed after 11:59PM Friday UTC+0 before the default schedules</span></strong><span style=\"color:#ffffff\">. However, emergency schedules after that time are accepted if you provide satisfactory reasoning to warrant one.</span><br/><br/><span style=\"color:#ffffff\">If the referee is late for the match, and there are no replacing referees available, it will be delayed.</span><br/><br/><span style=\"color:#ffffff\"> Pre-match warmups are only allowed in Bracket rounds. Each player is allowed to have </span><strong><span style=\"color:#ffffff\">one warmup match</span></strong><span style=\"color:#ffffff\"> with a length of </span><strong><span style=\"color:#ffffff\">3:15 (3 minutes and 15 seconds) or below</span></strong><span style=\"color:#ffffff\">. It is recommended to send your warmup map to your referee 15 minutes prior to avoid wasting time.</span><br/><br/><span style=\"color:#ffffff\">Note: You are allowed to skip your own warmup.</span><br/><br/><span style=\"color:#ffffff\"> In case a player disconnects within </span><strong><span style=\"color:#ffffff\">the first 30 seconds of the map</span></strong><span style=\"color:#ffffff\">, the referee can restart the match. You are allowed to quit the multi lobby if your device lags and the incident can make you lose unreasonably.</span><br/><span style=\"color:#ffffff\">- If the disconnect happens after that time frame, the player who disconnected is deemed the loser of the current map, and has to take responsibility for their poor device/connection.</span><br/><span style=\"color:#ffffff\">- If that player still hasn't reconnected 10 minutes after the incident, the referee will start a timer likewise said in </span><span style=\"color:#a4a0a7\">Section B</span><span style=\"color:#ffffff\">, </span><strong><span style=\"color:#ffffff\">SCHEDULING RULES</span></strong><span style=\"color:#ffffff\">, </span><strong><span style=\"color:#ffffff\">I</span></strong><span style=\"color:#ffffff\">, 2.</span><br/><br/><span style=\"color:#ffffff\">Each round will have one unique mappool, with progressive difficulty as the tournament goes on. Players can only protect, ban and pick maps </span><strong><span style=\"color:#ffffff\">in the respective mappool</span></strong><span style=\"color:#ffffff\"> of the round they're playing.</span><br/><br/><span style=\"color:#ffffff\">Mods:</span><br/><span style=\"color:#bfffbf\">Allowed mods:</span><br/><span style=\"color:#ffffff\">- Vision mods: HD, FI, FL, MR</span><br/><span style=\"color:#ffffff\">- NF, SD, PF</span><br/><span style=\"color:#ff0000\">Warning: If you use SD or PF and fails because of it, you lose the match. We absolutely do not recommend using these mods, so if you do decide to use them, you take full responsibilities for the worse outcomes.</span><br/><span style=\"color:#ffbfbf\">Disallowed mods:</span><br/><span style=\"color:#ffffff\">- RD</span><br/><span style=\"color:#ffffff\">- Mods that affect map stats: Keymode changing mods (1K, 2K, 3K, 4K,..), HT, DT, NC, HR, EZ, CO</span><br/><br/><span style=\"color:#ffffff\">After both players and the referee are present, the referee will ask the players to roll using the \"!roll\" command.</span><br/><br/><span style=\"color:#ffffff\">The player with the higher roll outcome will be allowed to choose whether to ban or protect first. If they ban first, they have to protect and pick second. The procedures order is as follow: Protect --&gt; Ban --&gt; Pick.</span><br/><br/><strong><span style=\"color:#ffffff\">* Notes about protecting and banning:</span></strong><br/><span style=\"color:#ffffff\">In Bracket rounds, players are able to protect a map of their choosing. The protected map </span><strong><span style=\"color:#ffffff\">cannot be banned</span></strong><span style=\"color:#ffffff\">.</span><br/>AND OBVIOUSLLY YOU CAN NOT BAN/PROTECT TIEBREAKER AND YOU CANNOT CHOOSE IT IN THE MATCH<br/><br/><span style=\"color:#ffffff\"> The player who protects first will pick the first map and start the match from there. After that, players alternate their turn to pick maps until one player gets enough points to win the match.</span><br/><span style=\"color:#ffffff\">In case of a tie, the map will be replayed.</span><br/><span style=\"color:#ffffff\">If one player lost all HP, that player </span><strong><span style=\"color:#ffffff\">automatically loses the match</span></strong><span style=\"color:#ffffff\">, even if they regained HP and/or win by score. If both players lost all HP, the loser is the one who </span><strong><span style=\"color:#ffffff\">lost all HP first</span></strong><span style=\"color:#ffffff\">.</span><br/><span style=\"color:#ffffff\">For this, we recommend all players to </span><strong><span style=\"color:#ffffff\">equip NF before each map</span></strong><span style=\"color:#ffffff\">.</span><br/><span style=\"color:#ffffff\">Each player has </span><strong><span style=\"color:#ffffff\">2 minutes</span></strong><span style=\"color:#ffffff\"> to choose their pick. If they exceed that limit, a random map will be chosen.</span><br/><br/><span style=\"color:#ffffff\"> If both players are one point away from winning, there will be a short break before the tiebreaker is played, determining the winner.</span></div></details></div><div class=\"well\"><span style=\"font-size:200%\"><span style=\"color:#ff0000\">Prizes</span></span><br/><br/><strong><span style=\"color:#f9ff00\">1st Place</span></strong><span style=\"color:#ffffff\">: 12 months of osu!supporter or 28 USD split between all teammates</span><br/><strong><span style=\"color:#c6c6c6\">2nd Place</span></strong><span style=\"color:#c6c6c6\">:</span><span style=\"color:#ffffff\"> 8 months of osu!supporter or 20 USD split between all teammates</span><br/><strong><span style=\"color:#ed7d0f\">3rd Place</span></strong><span style=\"color:#ffffff\">: 4 month of osu!supporter or 12 USD split between all teammates</span></div><div class=\"well\"><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/21c4cfd2057d0ecf64f47abb90f9b5e397eafa4d/68747470733a2f2f66696c65732e636174626f782e6d6f652f6831303871622e706e67\" style=\"aspect-ratio:7.2364;width:1592px\"/><br/><br/>Hosts: <a href=\"https://osu.ppy.sh/users/35396410\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">4blits</a><br/>Co-host: <a href=\"https://osu.ppy.sh/users/22765206\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Soundie</a><br/>Sheeter: <a href=\"https://osu.ppy.sh/users/17959501\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Dragiee</a><br/>GFX: <a href=\"https://osu.ppy.sh/users/18171966\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">MemeBen</a>, <a href=\"https://osu.ppy.sh/users/18598835\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">ERA Terra</a>,<a href=\"https://osu.ppy.sh/users/31382312\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">chromallia</a><br/>Referees: <a href=\"https://osu.ppy.sh/users/29511004\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">-jose-</a>,<a href=\"https://osu.ppy.sh/users/32522677\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"> Ouxig</a>,<a href=\"https://osu.ppy.sh/users/35020659\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">gugugaga_1</a>,<a href=\"https://osu.ppy.sh/users/15964029\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">[AR]lv3plane</a>,<a href=\"https://osu.ppy.sh/users/35626884\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">26kNicki</a>,<a href=\"https://osu.ppy.sh/users/16845442\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Lucho</a><br/>Replayer: <a href=\"https://osu.ppy.sh/users/19233993\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Rakumi</a><br/>Playtester: <a href=\"https://osu.ppy.sh/users/27484367\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Itsnicki</a>,<a href=\"https://osu.ppy.sh/users/11471035\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Aalis</a>, <a href=\"https://osu.ppy.sh/users/19233993\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Rakumi</a>, <a href=\"https://osu.ppy.sh/users/29024004\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Meatloaf</a>, <a href=\"https://osu.ppy.sh/users/14943370/mania\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Tomskuu</a>,<a href=\"https://osu.ppy.sh/users/32338421\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">NdgLol</a>,<a href=\"https://osu.ppy.sh/users/38461034\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Amon2270</a>,<a href=\"https://osu.ppy.sh/users/25570045\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Burgerdog</a>,<a href=\"https://osu.ppy.sh/users/15964029\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">[AR]lv3plane</a><br/>Mappooler:<a href=\"https://osu.ppy.sh/users/11471035\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Aalis</a> <a href=\"https://osu.ppy.sh/users/36042814\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Gamerchris</a>,<a href=\"https://osu.ppy.sh/users/34427162\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">MyAngelLaPluma</a><br/>Mapper: <a href=\"https://osu.ppy.sh/users/36042814\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Gamerchris</a>, <a href=\"https://osu.ppy.sh/users/19233993\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Rakumi</a>, <a href=\"https://osu.ppy.sh/users/32338421\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">NdgLol</a>,<a href=\"https://osu.ppy.sh/users/23427252\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">PlatinumSplash</a>,<a href=\"https://osu.ppy.sh/users/30883942\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">_GoodMoRnIng__</a>,<a href=\"https://osu.ppy.sh/users/18563362\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Concepte</a>, <a href=\"https://osu.ppy.sh/users/15809312\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">laser</a>,<a href=\"https://osu.ppy.sh/users/25570045\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Burgerdog</a>,<a href=\"https://osu.ppy.sh/users/28849296\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">kojodat</a>,<a href=\"https://osu.ppy.sh/users/17397748\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">OokamiMio</a>,<a href=\"https://osu.ppy.sh/users/28849296\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">kojodat</a>,<a href=\"https://osu.ppy.sh/users/16845442\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Lucho</a><br/>Commentator: <a href=\"https://osu.ppy.sh/users/22522951\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Kissu8</a>, <a href=\"https://osu.ppy.sh/users/26690747\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Aero-</a> <a href=\"https://osu.ppy.sh/users/36042814\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Gamerchris</a>,<a href=\"https://osu.ppy.sh/users/32522677\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Ouxig</a>,<a href=\"https://osu.ppy.sh/users/38461034\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Amon2270</a>, <a href=\"https://osu.ppy.sh/users/25570045\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Burgerdog</a>,<a href=\"https://osu.ppy.sh/users/12929973\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Itawachi</a><br/>Streamer: <a href=\"https://osu.ppy.sh/users/22522951\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Kissu8</a>, <a href=\"https://osu.ppy.sh/users/26690747\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Aero-</a>,<a href=\"https://osu.ppy.sh/users/29511004\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">-jose-</a></div></div></div>",
+      "body_html": "<div class=\"bbcode\"><div class=\"bbcode__align-centre\"><div class=\"well\"><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/d3ab5554ac7deffb59ffba442a647e37e7af2bdf/68747470733a2f2f66696c65732e636174626f782e6d6f652f3573697a6f732e706e67\" style=\"aspect-ratio:2.1733;width:1593px\"/><br/><br/><span style=\"font-size:200%\"><strong><span style=\"color:#ff0000\">The Reaper cup</span></strong></span><br/><br/><span style=\"font-size:150%\"><a href=\"https://docs.google.com/forms/d/e/1FAIpQLSdwxcw3ZH8N0ehldAvVZ9pIxmu3sPtYjrkUIaJTeUt4FIGWUQ/viewform\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#ff0000\">Team Regs</span></a></span><br/><br/><span style=\"font-size:150%\"><a href=\"https://docs.google.com/forms/d/e/1FAIpQLSdN2EV23Mw0GWIrHyco_pDOuNAzeF5r2XupSzuIWuH2MoFGrA/viewform?usp=preview\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#ff0000\">Staff Regs</span></a></span><br/><br/><span style=\"font-size:150%\"><a href=\"https://discord.gg/QZcsBN3mt\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#ff0000\">Discord</span></a></span><br/><br/><span style=\"font-size:150%\"><a href=\"https://docs.google.com/spreadsheets/d/1Gtr6v4nf-T2li1JOh6QIXTnC_Ik44vySsLcAgqMc1fQ/edit?gid=2045363105#gid=2045363105\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#ff0000\">Master sheet</span></a></span><br/><br/><span style=\"font-size:150%\"><a href=\"https://ko-fi.com/4blits\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#ff0000\">Ko-Fi</span></a></span><br/><br/><span style=\"font-size:150%\"><span style=\"color:#ff0000\">Challonge(WIP)</span></span><br/><br/><span style=\"font-size:150%\"><a href=\"https://www.twitch.tv/thereapercup\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#ff0300\">Twitch</span></a></span></div><div class=\"well\"><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/210b637b7707fd0356d915e892f3a092143594d2/68747470733a2f2f66696c65732e636174626f782e6d6f652f7573347061772e706e67\" style=\"aspect-ratio:7.2364;width:1592px\"/><br/><ol class=\"unordered\"><li><span style=\"color:#ff0000\">The reaper cup (TRC)</span> Is a <span style=\"color:#ff0000\">Team size 4 2v2 tournament</span> Hosted by me and Soundie.</li><li>This Tournament will <span style=\"color:#ff0000\">not be badged </span></li><li><span style=\"color:#ff0000\">No Rank limits</span></li><li>Scheduling will be in<span style=\"color:#ff0000\"> UTC+0</span></li><li><span style=\"color:#ff0000\">No SV </span></li><li><span style=\"color:#ff0300\">MWC+0 MAPPOOL</span></li></ol></div><div class=\"well\"><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/b950148d650ec93c76d78e9b33128b6dacd61631/68747470733a2f2f66696c65732e636174626f782e6d6f652f37753172636a2e706e67\" style=\"aspect-ratio:7.2364;width:1592px\"/><br/><br/><span style=\"color:#FFFFFF\">Player Registrations: 10/25 -&gt; 12/12</span><br/><span style=\"color:#FFFFFF\">Staff Regrestrations: 10/25 -&gt; infinite we want staff!!</span><br/><span style=\"color:#FFFFFF\">Qualifier Showcase: 12/19</span><br/><span style=\"color:#FFFFFF\">(1 week break due to christmas)</span><br/><span style=\"color:#FFFFFF\">Qualifiers: 1/2-&gt; 1/3</span><br/><span style=\"color:#FFFFFF\">Round of 32: 1/9-&gt; 1/10</span><br/><span style=\"color:#FFFFFF\">Round of 16: 1/16-&gt; 1/17</span><br/><span style=\"color:#FFFFFF\">QuarterFinals: 1/23 -&gt; 1/24</span><br/><span style=\"color:#FFFFFF\">SemiFinals: 1/30 -&gt; 1/31</span><br/><span style=\"color:#FFFFFF\">Finals: August 2/6-&gt; 2/7</span><br/><span style=\"color:#FFFFFF\">Grand Finals: 2/13 -&gt; 2/14</span></div><div class=\"well\"><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/eba32ffe36ce19100d4300d5e1cd4e6a1bae446e/68747470733a2f2f66696c65732e636174626f782e6d6f652f33756b6b62312e706e67\" style=\"aspect-ratio:7.2364;width:1592px\"/><br/><details class=\"js-spoilerbox bbcode-spoilerbox\"><summary class=\"js-spoilerbox__link bbcode-spoilerbox__link\"><span class=\"bbcode-spoilerbox__link-icon\"></span><span class=\"bbcode-spoilerbox__link-text\">click if you wanna see rules</span></summary><div class=\"js-spoilerbox__body bbcode-spoilerbox__body\"><span style=\"font-size:200%\"><span style=\"color:#ff0000\">Rules</span></span><br/><br/><span style=\"color:#ffffff\">There are no rank limitations.</span><br/><br/><span style=\"color:#ffffff\">Follow osu! rules (eg. do not multiacc, spam, say offensive things,...). We do not take responsibility in case your account is banned mid-tournament, and you will be </span><strong><span style=\"color:#f20000\">immediately disqualified.</span></strong><span style=\"color:#f20000\"> </span><span style=\"color:#ffffff\">This means that if your osu! account is banned, you are not allowed to register unless your appeal is successful and you get your account back.</span><br/><br/><span style=\"color:#ffffff\">We will announce upcoming matches in an exclusive Discord channel, and a referee will invite both players </span><strong><span style=\"color:#ffffff\">15 minutes before the intended match schedule</span></strong><span style=\"color:#ffffff\">.</span><br/><br/><span style=\"color:#ffffff\">For Qualifiers:</span><br/><span style=\"color:#ffffff\">- If a Team is absent for their Qualifiers lobby, they will be moved to a Special Lobby or another available lobby, and other players shall proceed with their procedures.</span><br/><span style=\"color:#ffffff\">- If that Team still cannot make it to any lobbies, either intentionally (as a form of official resignation) or d</span><strong><span style=\"color:#ff0000\">ue to negligence, they will all be eliminated from the tournament.</span></strong><br/><br/><span style=\"color:#ffffff\">For Bracket Rounds:</span><br/><span style=\"color:#ffffff\">- If the team of the players are unavailable on the intended match schedule, the referee will set </span><span style=\"color:#fd0000\">a </span><strong><span style=\"color:#fd0000\">10 minute timer</span></strong><span style=\"color:#ffffff\"> until the other Team arrives. When the timer ends and if there isn't any announcement from that Team, the present Team will </span><strong><span style=\"color:#ffffff\">win by default</span></strong><span style=\"color:#ffffff\">. Otherwise, players and the referee of the match can reach mutual agreement on schedule time by their own.</span><br/><span style=\"color:#ffffff\">+ In case one of the players/Team is considered to be uncooperative in the match schedule agreement, the winner will be decided by the referee</span><br/><span style=\"color:#ffffff\">- If both players don't show up on the intended match schedule, the referee will also set a </span><strong><span style=\"color:#ffffff\">10 minute timer</span></strong><span style=\"color:#ffffff\"> until one player or both players arrives.</span><br/><span style=\"color:#ffffff\">+ In case only one player has arrived, the timer won't be stopped and the aforementioned rules apply.</span><br/><span style=\"color:#ffffff\">+ In case the timer ran out but no player shows up, the default winner will be </span><strong><span style=\"color:#ffffff\">the player with the better Qualifiers result</span></strong><span style=\"color:#ffffff\">.</span><br/><br/><span style=\"color:#ffffff\"> You are allowed to reschedule your match, provided that you and your opponent have agreed upon a certain time.</span><br/><br/><span style=\"color:#ffffff\">Post a screenshot of your DMs regarding the matter on the respective rescheduling Discord channel.</span><br/><br/><span style=\"color:#ffffff\"> Reschedules are </span><strong><span style=\"color:#ffffff\">closed after 11:59PM Friday UTC+0 before the default schedules</span></strong><span style=\"color:#ffffff\">. However, emergency schedules after that time are accepted if you provide satisfactory reasoning to warrant one.</span><br/><br/><span style=\"color:#ffffff\">If the referee is late for the match, and there are no replacing referees available, it will be delayed.</span><br/><br/><span style=\"color:#ffffff\"> Pre-match warmups are only allowed in Bracket rounds. Each player is allowed to have </span><strong><span style=\"color:#ffffff\">one warmup match</span></strong><span style=\"color:#ffffff\"> with a length of </span><strong><span style=\"color:#ffffff\">3:15 (3 minutes and 15 seconds) or below</span></strong><span style=\"color:#ffffff\">. It is recommended to send your warmup map to your referee 15 minutes prior to avoid wasting time.</span><br/><br/><span style=\"color:#ffffff\">Note: You are allowed to skip your own warmup.</span><br/><br/><span style=\"color:#ffffff\"> In case a player disconnects within </span><strong><span style=\"color:#ffffff\">the first 30 seconds of the map</span></strong><span style=\"color:#ffffff\">, the referee can restart the match. You are allowed to quit the multi lobby if your device lags and the incident can make you lose unreasonably.</span><br/><span style=\"color:#ffffff\">- If the disconnect happens after that time frame, the player who disconnected is deemed the loser of the current map, and has to take responsibility for their poor device/connection.</span><br/><span style=\"color:#ffffff\">- If that player still hasn't reconnected 10 minutes after the incident, the referee will start a timer likewise said in </span><span style=\"color:#a4a0a7\">Section B</span><span style=\"color:#ffffff\">, </span><strong><span style=\"color:#ffffff\">SCHEDULING RULES</span></strong><span style=\"color:#ffffff\">, </span><strong><span style=\"color:#ffffff\">I</span></strong><span style=\"color:#ffffff\">, 2.</span><br/><br/><span style=\"color:#ffffff\">Each round will have one unique mappool, with progressive difficulty as the tournament goes on. Players can only protect, ban and pick maps </span><strong><span style=\"color:#ffffff\">in the respective mappool</span></strong><span style=\"color:#ffffff\"> of the round they're playing.</span><br/><br/><span style=\"color:#ffffff\">Mods:</span><br/><span style=\"color:#bfffbf\">Allowed mods:</span><br/><span style=\"color:#ffffff\">- Vision mods: HD, FI, FL, MR</span><br/><span style=\"color:#ffffff\">- NF, SD, PF</span><br/><span style=\"color:#ff0000\">Warning: If you use SD or PF and fails because of it, you lose the match. We absolutely do not recommend using these mods, so if you do decide to use them, you take full responsibilities for the worse outcomes.</span><br/><span style=\"color:#ffbfbf\">Disallowed mods:</span><br/><span style=\"color:#ffffff\">- RD</span><br/><span style=\"color:#ffffff\">- Mods that affect map stats: Keymode changing mods (1K, 2K, 3K, 4K,..), HT, DT, NC, HR, EZ, CO</span><br/><br/><span style=\"color:#ffffff\">After both players and the referee are present, the referee will ask the players to roll using the \"!roll\" command.</span><br/><br/><span style=\"color:#ffffff\">The player with the higher roll outcome will be allowed to choose whether to ban or protect first. If they ban first, they have to protect and pick second. The procedures order is as follow: Protect --&gt; Ban --&gt; Pick.</span><br/><br/><strong><span style=\"color:#ffffff\">* Notes about protecting and banning:</span></strong><br/><span style=\"color:#ffffff\">In Bracket rounds, players are able to protect a map of their choosing. The protected map </span><strong><span style=\"color:#ffffff\">cannot be banned</span></strong><span style=\"color:#ffffff\">.</span><br/>AND OBVIOUSLLY YOU CAN NOT BAN/PROTECT TIEBREAKER AND YOU CANNOT CHOOSE IT IN THE MATCH<br/><br/><span style=\"color:#ffffff\"> The player who protects first will pick the first map and start the match from there. After that, players alternate their turn to pick maps until one player gets enough points to win the match.</span><br/><span style=\"color:#ffffff\">In case of a tie, the map will be replayed.</span><br/><span style=\"color:#ffffff\">If one player lost all HP, that player </span><strong><span style=\"color:#ffffff\">automatically loses the match</span></strong><span style=\"color:#ffffff\">, even if they regained HP and/or win by score. If both players lost all HP, the loser is the one who </span><strong><span style=\"color:#ffffff\">lost all HP first</span></strong><span style=\"color:#ffffff\">.</span><br/><span style=\"color:#ffffff\">For this, we recommend all players to </span><strong><span style=\"color:#ffffff\">equip NF before each map</span></strong><span style=\"color:#ffffff\">.</span><br/><span style=\"color:#ffffff\">Each player has </span><strong><span style=\"color:#ffffff\">2 minutes</span></strong><span style=\"color:#ffffff\"> to choose their pick. If they exceed that limit, a random map will be chosen.</span><br/><br/><span style=\"color:#ffffff\"> If both players are one point away from winning, there will be a short break before the tiebreaker is played, determining the winner.</span></div></details></div><div class=\"well\"><span style=\"font-size:200%\"><span style=\"color:#ff0000\">Prizes</span></span><br/><br/><strong><span style=\"color:#f9ff00\">1st Place</span></strong><span style=\"color:#ffffff\">: 12 months of osu!supporter or 28 USD split between all teammates</span><br/><strong><span style=\"color:#c6c6c6\">2nd Place</span></strong><span style=\"color:#c6c6c6\">:</span><span style=\"color:#ffffff\"> 8 months of osu!supporter or 20 USD split between all teammates</span><br/><strong><span style=\"color:#ed7d0f\">3rd Place</span></strong><span style=\"color:#ffffff\">: 4 month of osu!supporter or 12 USD split between all teammates</span></div><div class=\"well\"><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/21c4cfd2057d0ecf64f47abb90f9b5e397eafa4d/68747470733a2f2f66696c65732e636174626f782e6d6f652f6831303871622e706e67\" style=\"aspect-ratio:7.2364;width:1592px\"/><br/><br/>Hosts: <a href=\"https://osu.ppy.sh/users/35396410\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">4blits</a><br/>Co-host: <a href=\"https://osu.ppy.sh/users/22765206\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Soundie</a><br/>Sheeter: <a href=\"https://osu.ppy.sh/users/17959501\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Dragiee</a><br/>GFX: <a href=\"https://osu.ppy.sh/users/18171966\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">MemeBen</a>, <a href=\"https://osu.ppy.sh/users/18598835\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">ERA Terra</a>,<a href=\"https://osu.ppy.sh/users/31382312\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">chromallia</a><br/>Referees: <a href=\"https://osu.ppy.sh/users/29511004\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">-jose-</a>,<a href=\"https://osu.ppy.sh/users/32522677\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"> Ouxig</a>,<a href=\"https://osu.ppy.sh/users/35020659\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">gugugaga_1</a>,<a href=\"https://osu.ppy.sh/users/15964029\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">[AR]lv3plane</a>,<a href=\"https://osu.ppy.sh/users/35626884\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">26kNicki</a>,<a href=\"https://osu.ppy.sh/users/16845442\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Lucho</a>,<a href=\"https://osu.ppy.sh/users/22147602\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Purity--</a>,<a href=\"https://osu.ppy.sh/users/16094268\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">[TCD] EnaCute</a>,<br/>Replayer:<a href=\"https://osu.ppy.sh/users/19233993\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Rakumi</a><br/>Playtester: <a href=\"https://osu.ppy.sh/users/27484367\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Itsnicki</a>,<a href=\"https://osu.ppy.sh/users/11471035\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Aalis</a>, <a href=\"https://osu.ppy.sh/users/19233993\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Rakumi</a>, <a href=\"https://osu.ppy.sh/users/29024004\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Meatloaf</a>, <a href=\"https://osu.ppy.sh/users/14943370/mania\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Tomskuu</a>,<a href=\"https://osu.ppy.sh/users/32338421\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">NdgLol</a>,<a href=\"https://osu.ppy.sh/users/38461034\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Amon2270</a>,<a href=\"https://osu.ppy.sh/users/25570045\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Burgerdog</a>,<a href=\"https://osu.ppy.sh/users/15964029\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">[AR]lv3plane</a><br/>Mappooler:<a href=\"https://osu.ppy.sh/users/11471035\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Aalis</a> <a href=\"https://osu.ppy.sh/users/36042814\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Gamerchris</a>,<a href=\"https://osu.ppy.sh/users/34427162\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">MyAngelLaPluma</a><br/>Mapper: <a href=\"https://osu.ppy.sh/users/36042814\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Gamerchris</a>, <a href=\"https://osu.ppy.sh/users/19233993\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Rakumi</a>, <a href=\"https://osu.ppy.sh/users/32338421\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">NdgLol</a>,<a href=\"https://osu.ppy.sh/users/23427252\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">PlatinumSplash</a>,<a href=\"https://osu.ppy.sh/users/30883942\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">_GoodMoRnIng__</a>,<a href=\"https://osu.ppy.sh/users/18563362\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Concepte</a>, <a href=\"https://osu.ppy.sh/users/15809312\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">laser</a>,<a href=\"https://osu.ppy.sh/users/25570045\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Burgerdog</a>,<a href=\"https://osu.ppy.sh/users/28849296\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">kojodat</a>,<a href=\"https://osu.ppy.sh/users/17397748\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">OokamiMio</a>,<a href=\"https://osu.ppy.sh/users/16845442\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Lucho</a>,<a href=\"https://osu.ppy.sh/users/9943860\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">sqr</a>,<a href=\"https://osu.ppy.sh/users/25371717\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">pashalka</a>,<a href=\"https://osu.ppy.sh/users/27175001\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">[GB]Kita-</a><br/>Commentator: <a href=\"https://osu.ppy.sh/users/22522951\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Kissu8</a>, <a href=\"https://osu.ppy.sh/users/26690747\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Aero-</a> <a href=\"https://osu.ppy.sh/users/36042814\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Gamerchris</a>,<a href=\"https://osu.ppy.sh/users/32522677\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Ouxig</a>,<a href=\"https://osu.ppy.sh/users/38461034\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Amon2270</a>, <a href=\"https://osu.ppy.sh/users/25570045\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Burgerdog</a>,<a href=\"https://osu.ppy.sh/users/12929973\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Itawachi</a>,<a href=\"https://osu.ppy.sh/users/34112607\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Danet</a>,<br/>Streamer: <a href=\"https://osu.ppy.sh/users/22522951\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Kissu8</a>, <a href=\"https://osu.ppy.sh/users/26690747\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Aero-</a>,<a href=\"https://osu.ppy.sh/users/29511004\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">-jose-</a></div></div></div>",
       "created_at": null,
       "deadline_iso": null,
       "deadline_raw": "Player Registrations: 10/25 -> 12/12 Staff Regrestrations: 10/25 -> infinite we want staff",
       "decision": "include",
-      "details_fetched_at": "2026-11-26T02:31:23+00:00",
+      "details_fetched_at": "2026-11-29T09:34:14+00:00",
       "discord": "https://discord.gg/QZcsBN3mt",
       "draft_sha": "1f4b5d0f579846b72cf701262ff072d95dd834d6852cda5a9f91312658b777e2",
       "excerpt": "The Reaper cup Team Regs Staff Regs Discord Master sheet Ko-Fi Challonge(WIP) Twitch The reaper cup (TRC) Is a Team size 4 2v2 tournament Hosted by me and Soundie.…",
@@ -3126,7 +3126,7 @@
       "is_staff_topic": false,
       "kind": "both",
       "last_reply_at": "2026-11-18T18:24:02Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": 4,
       "mode": "mania",
       "mode_confidence": "high",
@@ -3152,7 +3152,7 @@
         "[O!M 4k][TS4 2v2][STAFF + PLAYER REGS OPEN] The Reaper Cup"
       ],
       "topic_id": 2257279,
-      "views": 4127
+      "views": 4150
     },
     "2257287": {
       "author": "dasher1505",
@@ -3169,7 +3169,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-10-28T03:05:19Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -3195,7 +3195,7 @@
         "[STD | NZ ONLY] osu! New Zealand 5 Digit Tourney 2026 | Rank 10,000+ 1v1"
       ],
       "topic_id": 2257287,
-      "views": 896
+      "views": 907
     },
     "2257437": {
       "author": "mustifafifax",
@@ -3212,7 +3212,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-11-02T12:06:18Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -3236,7 +3236,7 @@
         "[STD] [TR] Aşırı Hızlandırılmış Akademi Turnuvası #4 [STAFF KAYITLARI AÇIK]"
       ],
       "topic_id": 2257437,
-      "views": 1098
+      "views": 1099
     },
     "2257650": {
       "author": "Nordax21",
@@ -3253,7 +3253,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-11-09T08:59:34Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -3283,7 +3283,7 @@
         "[STD][RU-speaking] Kazakhstan Tournament Mafia Draft Cup 3 [#5.000-#99.999 || 4v4 TS6 Draft]"
       ],
       "topic_id": 2257650,
-      "views": 1653
+      "views": 1657
     },
     "2258351": {
       "author": "Filoxen",
@@ -3301,7 +3301,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-11-05T02:23:19Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -3326,7 +3326,7 @@
         "[STD] 5 Digit European Cup 2027 [10k-99.9k BWS] [Registrations Closed]"
       ],
       "topic_id": 2258351,
-      "views": 4735
+      "views": 4747
     },
     "2258371": {
       "author": "Zaik0",
@@ -3344,7 +3344,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-11-08T18:55:14Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -3368,7 +3368,7 @@
         "[ESP only] [stable] SpiSix: Fall Cup (100k-999.999)"
       ],
       "topic_id": 2258371,
-      "views": 1222
+      "views": 1226
     },
     "2258505": {
       "author": "[SHK]Fluctuate",
@@ -3386,7 +3386,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-10-30T07:41:56Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -3411,7 +3411,7 @@
         "[STD][osu!Lazer][中文] Hello! Shanden Cup 2 Season 8 : Elite [4v4,TS7] [5600pp-3000pp] [ Reg Closed ]"
       ],
       "topic_id": 2258505,
-      "views": 625
+      "views": 627
     },
     "2258666": {
       "author": "Sinaeb",
@@ -3429,7 +3429,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-11-18T09:20:55Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -3454,7 +3454,7 @@
         "[STD]SMST 85 100K-Infinity [Closed]"
       ],
       "topic_id": 2258666,
-      "views": 1782
+      "views": 1784
     },
     "2258972": {
       "author": "Endless fare",
@@ -3472,7 +3472,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-11-21T13:07:54Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -3494,7 +3494,7 @@
         "[std]HongLongCup-First voyage(~4500pp)(Team Vs & Double-Elimination)[Regs open]"
       ],
       "topic_id": 2258972,
-      "views": 1598
+      "views": 1604
     },
     "2259985": {
       "author": "adnan",
@@ -3504,7 +3504,7 @@
       "deadline_iso": null,
       "deadline_raw": "Registrations: Nov 3rd - Nov 16 Screening: Nov 16 - Nov 29 Qualifiers: Nov 30 - Dec 7 Round of 16: Dec 7 - Dec 14 Quarterfinals: Dec 14 - Dec 21 Semifinals: Dec 21 - Dec 28 Fi",
       "decision": "include",
-      "details_fetched_at": "2026-11-26T02:31:23+00:00",
+      "details_fetched_at": "2026-11-29T09:34:14+00:00",
       "discord": "https://discord.gg/b7dyGwnHR6",
       "draft_sha": "c507350c4b3a152e4f266fb3bcc85a3324ae8662dc9c601a3e9e9e27f614ce9c",
       "excerpt": "Main Sheet ◦ Rules & Information ◦ Register ◦ Discord This is a 3 vs 3, team size 5, round of 16 double elimination open rank tournament.…",
@@ -3512,7 +3512,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-11-04T17:45:36Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -3538,7 +3538,7 @@
         "[STD] Black Vultures Open Tournament, 3v3 TS5 [REGISTRATIONS OPEN]"
       ],
       "topic_id": 2259985,
-      "views": 2941
+      "views": 2954
     },
     "2260208": {
       "author": "chantarazu",
@@ -3555,7 +3555,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-11-05T14:37:29Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -3579,7 +3579,7 @@
         "[STD] [TH ONLY] Kiwi's Stella Ver.β: Aim Royale Tournament [1-9,999, 10k-99,999] [เปิดรับสมัคร]"
       ],
       "topic_id": 2260208,
-      "views": 1059
+      "views": 1063
     },
     "2260291": {
       "author": "Egida",
@@ -3597,7 +3597,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-11-05T23:19:45Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -3621,7 +3621,7 @@
         "[STD][Draft][2 Divs] Whirling Winter Phantasy | 10k-100K BWS"
       ],
       "topic_id": 2260291,
-      "views": 3878
+      "views": 3897
     },
     "2260641": {
       "author": "I quit w",
@@ -3639,7 +3639,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-11-14T08:15:36Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -3660,7 +3660,7 @@
         "[STAFF REGS OPEN] I have a Headache [STD]"
       ],
       "topic_id": 2260641,
-      "views": 1661
+      "views": 1669
     },
     "2260887": {
       "author": "Sinaeb",
@@ -3678,7 +3678,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-11-18T17:04:49Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -3703,7 +3703,7 @@
         "[STD]SMST 85 50K-100K [Closed]"
       ],
       "topic_id": 2260887,
-      "views": 1047
+      "views": 1050
     },
     "2261026": {
       "author": "Doubi_wert",
@@ -3721,7 +3721,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-11-10T04:14:33Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -3747,7 +3747,7 @@
         "[STD] [2v2 | 中文 | 0 - 3000pp | Reg Open! ] DLC Season 0"
       ],
       "topic_id": 2261026,
-      "views": 1118
+      "views": 1121
     },
     "2262425": {
       "author": "Sinaeb",
@@ -3765,7 +3765,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-11-20T04:03:35Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -3790,7 +3790,7 @@
         "[STD]SMST 85 10K-50K [Closed]"
       ],
       "topic_id": 2262425,
-      "views": 1030
+      "views": 1037
     },
     "2263006": {
       "author": "Garalulu",
@@ -3808,7 +3808,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-11-15T04:27:13Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -3833,7 +3833,7 @@
         "[STD] 대한민국 지역대항전 | 3v3 ts5 | Open Rank"
       ],
       "topic_id": 2263006,
-      "views": 1357
+      "views": 1369
     },
     "2263144": {
       "author": "FabrilGOAT",
@@ -3850,7 +3850,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-11-24T16:39:53Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -3871,7 +3871,7 @@
         "[STD][BR ONLY][OPEN RANK] FDC - FabrilGOAT Draft cup 2026 [REGS OPEN]"
       ],
       "topic_id": 2263144,
-      "views": 1259
+      "views": 1270
     },
     "2263367": {
       "author": "Stofzoggoe",
@@ -3889,7 +3889,7 @@
       "is_staff_topic": false,
       "kind": "both",
       "last_reply_at": "2026-11-25T07:55:54Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -3915,7 +3915,7 @@
         "[STD] Schedule Hell 2 | 2v2 | #70,000 - #300,000 | International | [PLAYER REGS & STAFF REGS OPEN]"
       ],
       "topic_id": 2263367,
-      "views": 2278
+      "views": 2303
     },
     "2263424": {
       "author": "Raine Shimizu",
@@ -3980,7 +3980,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-11-17T10:48:06Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -4005,7 +4005,7 @@
         "[STD][ITA ONLY]osu! MIR Cup (MIR) [2v2][TS3][OPEN RANK]"
       ],
       "topic_id": 2263425,
-      "views": 600
+      "views": 604
     },
     "2263795": {
       "author": "Lunexia",
@@ -4023,7 +4023,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-11-28T17:20:23Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -4051,7 +4051,7 @@
         "[STD] Staff Application | NGT5 | Non-Gimmick Tournament 5 | 110k - 999k | 2v2 (TS4)"
       ],
       "topic_id": 2263795,
-      "views": 1092
+      "views": 1104
     },
     "2263918": {
       "author": "PapitasTnT",
@@ -4068,7 +4068,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-11-28T20:34:07Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -4094,7 +4094,7 @@
         "[STD] Papitas Aura Cup | 1v1 | 10k-99,9k  | CL only  ( Regs Open )  ( Staff Regs Open )"
       ],
       "topic_id": 2263918,
-      "views": 1246
+      "views": 1272
     },
     "2264129": {
       "author": "Capricciosa",
@@ -4111,7 +4111,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-11-28T14:11:02Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -4132,7 +4132,7 @@
         "[STD] PIVO CUP 4 STAFF REG RU/ENG"
       ],
       "topic_id": 2264129,
-      "views": 967
+      "views": 977
     },
     "2264443": {
       "author": "kamalite",
@@ -4150,7 +4150,7 @@
       "is_staff_topic": false,
       "kind": "both",
       "last_reply_at": "2026-11-22T03:28:05Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -4178,7 +4178,7 @@
         "[STD] [PLAYER & STAFF SIGN-UPS OPEN] Baltic Duoiji [10k-99.9k BWS] | Duo Sign-ups | [TS4] [3V3]"
       ],
       "topic_id": 2264443,
-      "views": 1303
+      "views": 1317
     },
     "2264467": {
       "author": "Sinaeb",
@@ -4196,7 +4196,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-11-26T16:28:32Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -4221,25 +4221,25 @@
         "[STD]SMST 85 1-10K [Closed]"
       ],
       "topic_id": 2264467,
-      "views": 695
+      "views": 701
     },
     "2264580": {
       "author": "N3U_3WZ",
       "body_css": "https://osu.ppy.sh/assets/css/app.67ef94c7.css",
-      "body_html": "<div class=\"bbcode\"><div class=\"bbcode__align-centre\"><span style=\"font-size:200%\"><strong><span style=\"color:#919191\">T</span></strong></span><span style=\"font-size:200%\"><strong><span style=\"color:#95948b\">A</span></strong></span><span style=\"font-size:200%\"><strong><span style=\"color:#9a9686\">L</span></strong></span><span style=\"font-size:200%\"><strong><span style=\"color:#9e9980\">4</span></strong></span><span style=\"font-size:200%\"><strong><span style=\"color:#a29b7b\">K</span></strong></span><span style=\"font-size:200%\"><strong><span style=\"color:#a79e75\">2</span></strong></span><span style=\"font-size:200%\"><strong><span style=\"color:#aba16f\">6</span></strong></span><span style=\"font-size:200%\"><strong><span style=\"color:#afa36a\">H</span></strong></span><span style=\"font-size:200%\"><strong><span style=\"color:#b4a664\">O</span></strong></span><span style=\"font-size:200%\"><strong><span style=\"color:#b8a85f\">S</span></strong></span><span style=\"font-size:200%\"><strong><span style=\"color:#bcab59\">T</span></strong></span><span style=\"font-size:200%\"><strong><span style=\"color:#c1ae53\">E</span></strong></span><span style=\"font-size:200%\"><strong><span style=\"color:#c5b04e\">D</span></strong></span><span style=\"font-size:200%\"><strong><span style=\"color:#c9b348\">B</span></strong></span><span style=\"font-size:200%\"><strong><span style=\"color:#cdb543\">Y</span></strong></span><span style=\"font-size:200%\"><strong><span style=\"color:#d2b83d\">[</span></strong></span><span style=\"font-size:200%\"><strong><span style=\"color:#d6bb37\">E</span></strong></span><span style=\"font-size:200%\"><strong><span style=\"color:#dabd32\">G</span></strong></span><span style=\"font-size:200%\"><strong><span style=\"color:#dfc02c\">]</span></strong></span><span style=\"font-size:200%\"><strong><span style=\"color:#e3c227\">G</span></strong></span><span style=\"font-size:200%\"><strong><span style=\"color:#e7c521\">e</span></strong></span><span style=\"font-size:200%\"><strong><span style=\"color:#ecc81b\">o</span></strong></span><span style=\"font-size:200%\"><strong><span style=\"color:#f0ca16\">xe</span></strong></span><span style=\"font-size:200%\"><strong><span style=\"color:#f9cf0b\">e</span></strong></span><span style=\"font-size:200%\"><strong><span style=\"color:#fdd205\">r</span></strong></span><br/><span style=\"font-size:150%\"><strong><a href=\"https://ko-fi.com/tal4k\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Ko-fi</a> | Main sheet (not ready yet) | <a href=\"https://discord.gg/talvsrg\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Discord</a> | <a href=\"https://forms.gle/Cy5p7ofeZHe8hX1r8\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Staff regs</a> | player regs (not opened)</strong></span><br/></div><div class=\"well\"><div class=\"bbcode__align-centre\">Information: TAL4K is a self hosted tournament with the tal staff.<br/>this is a fun tournament for funsies and not badged or assigned by osu staff.<br/>our only rule is to join the discord server to be able to paricipate.<br/><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/6102a239e23527db81817e2255459744ca2ff8ce/68747470733a2f2f692e6962622e636f2f37747076636b56532f74616c2d76657233676c6f772e706e67\" style=\"aspect-ratio:2.6667;width:4000px\"/><br/></div></div><br/><div class=\"well\"><div class=\"bbcode__align-centre\"><strong><span style=\"font-size:150%\"><span style=\"color:#FDD205\">1</span><span style=\"color:#FDD40F\">s</span><span style=\"color:#FDD518\">t</span> <span style=\"color:#FDD722\">P</span><span style=\"color:#FDD92B\">l</span><span style=\"color:#FDDB35\">a</span><span style=\"color:#FDDC3F\">c</span><span style=\"color:#FEDE48\">e</span> <span style=\"color:#FEE052\">P</span><span style=\"color:#FEE25C\">r</span><span style=\"color:#FEE365\">i</span><span style=\"color:#FEE56F\">z</span><span style=\"color:#FEE778\">e</span><span style=\"color:#FEE982\">:</span> <span style=\"color:#FEEA8C\">1</span><span style=\"color:#FEEC95\">0</span><span style=\"color:#FEEE9F\">$</span> <span style=\"color:#FEEFA8\">G</span><span style=\"color:#FEF1B2\">i</span><span style=\"color:#FEF3BC\">f</span><span style=\"color:#FFF5C5\">t</span> <span style=\"color:#FFF6CF\">C</span><span style=\"color:#FFF8D9\">a</span><span style=\"color:#FFFAE2\">r</span><span style=\"color:#FFFCEC\">d</span><span style=\"color:#FFFDF5\">/</span> <span style=\"color:#FFFFFF\">S</span><span style=\"color:#FFFDF5\">u</span><span style=\"color:#FFFCEC\">p</span><span style=\"color:#FFFAE2\">p</span><span style=\"color:#FFF8D9\">o</span><span style=\"color:#FFF6CF\">r</span><span style=\"color:#FFF5C5\">t</span><span style=\"color:#FEF3BC\">e</span><span style=\"color:#FEF1B2\">r</span> <span style=\"color:#FEEFA8\">+</span> <span style=\"color:#FEEE9F\">C</span><span style=\"color:#FEEC95\">u</span><span style=\"color:#FEEA8C\">s</span><span style=\"color:#FEE982\">t</span><span style=\"color:#FEE778\">o</span><span style=\"color:#FEE56F\">m</span> <span style=\"color:#FEE365\">B</span><span style=\"color:#FEE25C\">a</span><span style=\"color:#FEE052\">n</span><span style=\"color:#FEDE48\">n</span><span style=\"color:#FDDC3F\">e</span><span style=\"color:#FDDB35\">r</span> <span style=\"color:#FDD92B\">B</span><span style=\"color:#FDD722\">a</span><span style=\"color:#FDD518\">d</span><span style=\"color:#FDD40F\">g</span><span style=\"color:#FDD205\">e</span></span> <span style=\"font-size:125%\"><span style=\"color:#FDD205\">2</span><span style=\"color:#FDD40D\">n</span><span style=\"color:#FDD516\">d</span> <span style=\"color:#FDD71E\">P</span><span style=\"color:#FDD826\">l</span><span style=\"color:#FDDA2F\">a</span><span style=\"color:#FDDB37\">c</span><span style=\"color:#FDDD3F\">e</span> <span style=\"color:#FEDE48\">P</span><span style=\"color:#FEE050\">r</span><span style=\"color:#FEE158\">i</span><span style=\"color:#FEE361\">z</span><span style=\"color:#FEE469\">e</span><span style=\"color:#FEE671\">:</span> <span style=\"color:#FEE77A\">C</span><span style=\"color:#FEE982\">u</span><span style=\"color:#FEEA8A\">s</span><span style=\"color:#FEEC93\">t</span><span style=\"color:#FEED9B\">o</span><span style=\"color:#FEEFA3\">m</span> <span style=\"color:#FEF0AC\">B</span><span style=\"color:#FEF2B4\">a</span><span style=\"color:#FEF3BC\">n</span><span style=\"color:#FFF5C5\">n</span><span style=\"color:#FFF6CD\">e</span><span style=\"color:#FFF8D5\">r</span> <span style=\"color:#FFF9DE\">B</span><span style=\"color:#FFFBE6\">a</span><span style=\"color:#FFFCEE\">d</span><span style=\"color:#FFFEF7\">g</span><span style=\"color:#FFFFFF\">e</span></span> <span style=\"color:#FFFFFF\">3</span><span style=\"color:#FFFEF7\">r</span><span style=\"color:#FFFCEE\">d</span> <span style=\"color:#FFFBE6\">P</span><span style=\"color:#FFF9DE\">l</span><span style=\"color:#FFF8D5\">a</span><span style=\"color:#FFF6CD\">c</span><span style=\"color:#FFF5C5\">e</span> <span style=\"color:#FEF3BC\">P</span><span style=\"color:#FEF2B4\">r</span><span style=\"color:#FEF0AC\">i</span><span style=\"color:#FEEFA3\">z</span><span style=\"color:#FEED9B\">e</span><span style=\"color:#FEEC93\">:</span> <span style=\"color:#FEEA8A\">C</span><span style=\"color:#FEE982\">u</span><span style=\"color:#FEE77A\">s</span><span style=\"color:#FEE671\">t</span><span style=\"color:#FEE469\">o</span><span style=\"color:#FEE361\">m</span> <span style=\"color:#FEE158\">B</span><span style=\"color:#FEE050\">a</span><span style=\"color:#FEDE48\">n</span><span style=\"color:#FDDD3F\">n</span><span style=\"color:#FDDB37\">e</span><span style=\"color:#FDDA2F\">r</span> <span style=\"color:#FDD826\">B</span><span style=\"color:#FDD71E\">a</span><span style=\"color:#FDD516\">d</span><span style=\"color:#FDD40D\">g</span><span style=\"color:#FDD205\">e</span></strong></div></div><br/><div class=\"well\"><div class=\"bbcode__align-centre\"><h2><span style=\"font-size:200%\"><u><span style=\"color:#ffffff\">D</span></u></span><span style=\"font-size:200%\"><u><span style=\"color:#fff7e4\">a</span></u></span><span style=\"font-size:200%\"><u><span style=\"color:#ffefc9\">t</span></u></span><span style=\"font-size:200%\"><u><span style=\"color:#ffe6ae\">e </span></u></span><span style=\"font-size:200%\"><u><span style=\"color:#ffde94\">o</span></u></span><span style=\"font-size:200%\"><u><span style=\"color:#ffd679\">f </span></u></span><span style=\"font-size:200%\"><u><span style=\"color:#ffce5e\">t</span></u></span><span style=\"font-size:200%\"><u><span style=\"color:#ffc643\">h</span></u></span><span style=\"font-size:200%\"><u><span style=\"color:#ffbd28\">e </span></u></span><span style=\"font-size:200%\"><u><span style=\"color:#ffb50d\">t</span></u></span><span style=\"font-size:200%\"><u><span style=\"color:#ffb300\">o</span></u></span><span style=\"font-size:200%\"><u><span style=\"color:#ffb601\">u</span></u></span><span style=\"font-size:200%\"><u><span style=\"color:#feba01\">r</span></u></span><span style=\"font-size:200%\"><u><span style=\"color:#febd02\">n</span></u></span><span style=\"font-size:200%\"><u><span style=\"color:#fec102\">a</span></u></span><span style=\"font-size:200%\"><u><span style=\"color:#fec403\">m</span></u></span><span style=\"font-size:200%\"><u><span style=\"color:#fec803\">e</span></u></span><span style=\"font-size:200%\"><u><span style=\"color:#fdcb04\">n</span></u></span><span style=\"font-size:200%\"><u><span style=\"color:#fdcf04\">t</span></u></span><span style=\"font-size:200%\"><u><span style=\"color:#fdd205\">.</span></u></span></h2><span style=\"font-size:150%\"><strong>the tournament will start in feb, The tournament is still in development from early on.</strong></span><br/></div></div><br/><br/><div class=\"well\"><div class=\"bbcode__align-centre\"><h2><span style=\"font-size:200%\"><strong><span style=\"color:#ffffff\"><em><u>S</u></em></span></strong></span><span style=\"font-size:200%\"><strong><span style=\"color:#ffd880\"><em><u>T</u></em></span></strong></span><span style=\"font-size:200%\"><strong><span style=\"color:#ffb100\"><em><u>A</u></em></span></strong></span><span style=\"font-size:200%\"><strong><span style=\"color:#fec203\"><em><u>F</u></em></span></strong></span><span style=\"font-size:200%\"><strong><span style=\"color:#fdd205\"><em><u>F</u></em></span></strong></span></h2></div><span style=\"font-size:150%\"><strong><span style=\"color:#ffffff\">H</span></strong></span><span style=\"font-size:150%\"><strong><span style=\"color:#fff5dd\">o</span></strong></span><span style=\"font-size:150%\"><strong><span style=\"color:#ffeabb\">s</span></strong></span><span style=\"font-size:150%\"><strong><span style=\"color:#ffe099\">t</span></strong></span><span style=\"font-size:150%\"><strong><span style=\"color:#ffd577\">:</span></strong></span><a href=\"https://osu.ppy.sh/users/26779382\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"font-size:150%\"><strong><span style=\"color:#ffcb55\">[</span></strong></span><span style=\"font-size:150%\"><strong><span style=\"color:#ffc133\">E</span></strong></span><span style=\"font-size:150%\"><strong><span style=\"color:#ffb611\">G</span></strong></span><span style=\"font-size:150%\"><strong><span style=\"color:#ffb300\">]</span></strong></span><span style=\"font-size:150%\"><strong><span style=\"color:#ffb801\">G</span></strong></span><span style=\"font-size:150%\"><strong><span style=\"color:#febc02\">e</span></strong></span><span style=\"font-size:150%\"><strong><span style=\"color:#fec002\">o</span></strong></span><span style=\"font-size:150%\"><strong><span style=\"color:#fec503\">x</span></strong></span><span style=\"font-size:150%\"><strong><span style=\"color:#fec904\">e</span></strong></span><span style=\"font-size:150%\"><strong><span style=\"color:#fdce04\">e</span></strong></span><span style=\"font-size:150%\"><strong><span style=\"color:#fdd205\">r</span></strong></span></a><br/><strong><span style=\"color:#ffffff\">C</span></strong><strong><span style=\"color:#fff4db\">o</span></strong><strong><span style=\"color:#ffe9b6\">-</span></strong><strong><span style=\"color:#ffde92\">H</span></strong><strong><span style=\"color:#ffd26d\">o</span></strong><strong><span style=\"color:#ffc749\">s</span></strong><strong><span style=\"color:#ffbc24\">t</span></strong><strong><span style=\"color:#ffb100\">:</span></strong><a href=\"https://osu.ppy.sh/users/35847766\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><strong><span style=\"color:#ffffff\">N</span></strong><strong><span style=\"color:#ffe5aa\">3</span></strong><strong><span style=\"color:#ffcb55\">U</span></strong><strong><span style=\"color:#ffb100\">_</span></strong><strong><span style=\"color:#febc02\">3</span></strong><strong><span style=\"color:#fec703\">W</span></strong><strong><span style=\"color:#fdd205\">Z</span></strong></a><strong><span style=\"color:#fdd205\">- </span></strong><br/><a href=\"https://osu.ppy.sh/users/28499404\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><strong><span style=\"color:#ffffff\">y</span></strong><strong><span style=\"color:#fff3d8\">o</span></strong><strong><span style=\"color:#ffe7b1\">u</span></strong><strong><span style=\"color:#ffdb89\">s</span></strong><strong><span style=\"color:#ffcf62\">e</span></strong><strong><span style=\"color:#ffc33b\">f</span></strong><strong><span style=\"color:#ffb714\">a</span></strong><strong><span style=\"color:#ffb400\">b</span></strong><strong><span style=\"color:#ffb901\">d</span></strong><strong><span style=\"color:#febe02\">u</span></strong><strong><span style=\"color:#fec303\">l</span></strong><strong><span style=\"color:#fec803\">l</span></strong><strong><span style=\"color:#fdcd04\">a</span></strong><strong><span style=\"color:#fdd205\">h - </span></strong></a><a href=\"https://osu.ppy.sh/users/17959501\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><strong><span style=\"color:#ffffff\">D</span></strong><strong><span style=\"color:#ffe9aa\">r</span></strong><strong><span style=\"color:#ffd255\">a</span></strong><strong><span style=\"color:#ffbc00\">g</span></strong><strong><span style=\"color:#fec302\">i</span></strong><strong><span style=\"color:#fecb03\">e</span></strong><strong><span style=\"color:#fdd205\">e</span></strong></a><br/><strong><span style=\"color:#ffffff\">M</span></strong><strong><span style=\"color:#ffe9aa\">a</span></strong><strong><span style=\"color:#ffd255\">p</span></strong><strong><span style=\"color:#ffbc00\">p</span></strong><strong><span style=\"color:#fec302\">e</span></strong><strong><span style=\"color:#fecb03\">r</span></strong><strong><span style=\"color:#fdd205\">s:</span></strong><a href=\"https://osu.ppy.sh/users/23656807\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><strong><span style=\"color:#ffffff\">S</span></strong><strong><span style=\"color:#fff5d8\">h</span></strong><strong><span style=\"color:#ffeab1\">o</span></strong><strong><span style=\"color:#ffe089\">r</span></strong><strong><span style=\"color:#ffd662\">t</span></strong><strong><span style=\"color:#ffcb3b\">a</span></strong><strong><span style=\"color:#ffc114\">n</span></strong><strong><span style=\"color:#ffbe00\">t</span></strong><strong><span style=\"color:#ffc101\">(</span></strong><strong><span style=\"color:#fec402\">M</span></strong><strong><span style=\"color:#fec803\">a</span></strong><strong><span style=\"color:#fecb03\">i</span></strong><strong><span style=\"color:#fdcf04\">n</span></strong><strong><span style=\"color:#fdd205\">) - </span></strong></a><a href=\"https://osu.ppy.sh/users/26690747\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><strong><span style=\"color:#ffffff\">a</span></strong><strong><span style=\"color:#ffde80\">e</span></strong><strong><span style=\"color:#ffbc00\">r</span></strong><strong><span style=\"color:#fec703\">o</span></strong><strong><span style=\"color:#fdd205\">- - </span></strong></a><a href=\"https://osu.ppy.sh/users/33332515\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><strong><span style=\"color:#ffffff\">E</span></strong><strong><span style=\"color:#ffecb6\">l</span></strong><strong><span style=\"color:#ffd96d\">e</span></strong><strong><span style=\"color:#ffc624\">k</span></strong><strong><span style=\"color:#ffbf01\">t</span></strong><strong><span style=\"color:#fec502\">r</span></strong><strong><span style=\"color:#fecc04\">o</span></strong><strong><span style=\"color:#fdd205\">n</span></strong></a><br/><strong><span style=\"color:#ffffff\">G</span></strong><strong><span style=\"color:#fffcf2\">r</span></strong><strong><span style=\"color:#fff8e6\">a</span></strong><strong><span style=\"color:#fff5d9\">p</span></strong><strong><span style=\"color:#fff2cc\">h</span></strong><strong><span style=\"color:#ffeebf\">i</span></strong><strong><span style=\"color:#ffebb3\">c</span></strong><strong><span style=\"color:#ffe8a6\">d</span></strong><strong><span style=\"color:#ffe499\">e</span></strong><strong><span style=\"color:#ffe18c\">s</span></strong><strong><span style=\"color:#ffde80\">i</span></strong><strong><span style=\"color:#ffda73\">g</span></strong><strong><span style=\"color:#ffd766\">n</span></strong><strong><span style=\"color:#ffd359\">e</span></strong><strong><span style=\"color:#ffd04d\">r</span></strong><strong><span style=\"color:#ffcd40\">:</span></strong><a href=\"https://osu.ppy.sh/users/35847766\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><strong><span style=\"color:#ffc933\">N</span></strong><strong><span style=\"color:#ffc626\">3</span></strong><strong><span style=\"color:#ffc31a\">U</span></strong><strong><span style=\"color:#ffbf0d\">_</span></strong><strong><span style=\"color:#ffbc00\">3</span></strong><strong><span style=\"color:#ffbd00\">W</span></strong><strong><span style=\"color:#ffbe01\">Z</span></strong></a><strong>-</strong><a href=\"https://osu.ppy.sh/users/18598835\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><strong><span style=\"color:#FFFFFF\"> t</span></strong><strong><span style=\"color:#FFFFFF\">e</span></strong><strong><span style=\"color:#FFFFFF\">r</span></strong><strong><span style=\"color:#FFFFFF\">r</span></strong><strong><span style=\"color:#FFFFFF\">a</span></strong></a><br/><strong><span style=\"color:#ffffff\">P</span></strong><strong><span style=\"color:#fff5dd\">l</span></strong><strong><span style=\"color:#ffeabb\">a</span></strong><strong><span style=\"color:#ffe099\">y</span></strong><strong><span style=\"color:#ffd577\">t</span></strong><strong><span style=\"color:#ffcb55\">e</span></strong><strong><span style=\"color:#ffc133\">s</span></strong><strong><span style=\"color:#ffb611\">t</span></strong><strong><span style=\"color:#ffb300\">e</span></strong><strong><span style=\"color:#ffb801\">r</span></strong><strong><span style=\"color:#febc02\">:</span></strong><a href=\"https://osu.ppy.sh/users/30564092\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><strong><span style=\"color:#ffffff\">X</span></strong><strong><span style=\"color:#ffd880\">y</span></strong><strong><span style=\"color:#ffb100\">n</span></strong><strong><span style=\"color:#fec203\">e</span></strong><strong><span style=\"color:#fdd205\">r - </span></strong></a><a href=\"https://osu.ppy.sh/users/29613861\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><strong><span style=\"color:#ffffff\">T</span></strong><strong><span style=\"color:#fff0c6\">h</span></strong><strong><span style=\"color:#ffe18e\">e</span></strong><strong><span style=\"color:#ffd255\">S</span></strong><strong><span style=\"color:#ffc31c\">m</span></strong><strong><span style=\"color:#ffbe01\">a</span></strong><strong><span style=\"color:#fec302\">s</span></strong><strong><span style=\"color:#fec803\">h</span></strong><strong><span style=\"color:#fdcd04\">e</span></strong><strong><span style=\"color:#fdd205\">r - </span></strong></a><a href=\"https://osu.ppy.sh/users/26690747\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><strong><span style=\"color:#ffffff\">a</span></strong><strong><span style=\"color:#ffde80\">e</span></strong><strong><span style=\"color:#ffbc00\">r</span></strong><strong><span style=\"color:#fec703\">o</span></strong><strong><span style=\"color:#fdd205\">- - </span></strong></a><a href=\"https://osu.ppy.sh/users/35368758\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><strong><span style=\"color:#ffffff\">a</span></strong><strong><span style=\"color:#ffe9aa\">d</span></strong><strong><span style=\"color:#ffd255\">r</span></strong><strong><span style=\"color:#ffbc00\">z</span></strong><strong><span style=\"color:#fec302\">e</span></strong><strong><span style=\"color:#fecb03\">j</span></strong><strong><span style=\"color:#fdd205\">k</span></strong></a><br/><strong><span style=\"color:#ffffff\">M</span></strong><strong><span style=\"color:#fff0c6\">a</span></strong><strong><span style=\"color:#ffe18e\">p</span></strong><strong><span style=\"color:#ffd255\">p</span></strong><strong><span style=\"color:#ffc31c\">o</span></strong><strong><span style=\"color:#ffbe01\">o</span></strong><strong><span style=\"color:#fec302\">l</span></strong><strong><span style=\"color:#fec803\">e</span></strong><strong><span style=\"color:#fdcd04\">r</span></strong><strong><span style=\"color:#fdd205\">s: </span></strong><a href=\"https://osu.ppy.sh/users/23656807\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><strong><span style=\"color:#ffffff\">S</span></strong><strong><span style=\"color:#ffecb6\">h</span></strong><strong><span style=\"color:#ffd96d\">o</span></strong><strong><span style=\"color:#ffc624\">r</span></strong><strong><span style=\"color:#ffbf01\">t</span></strong><strong><span style=\"color:#fec502\">a</span></strong><strong><span style=\"color:#fecc04\">n</span></strong><strong><span style=\"color:#fdd205\">t - </span></strong></a><a href=\"https://osu.ppy.sh/users/26690747\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><strong><span style=\"color:#ffffff\">a</span></strong><strong><span style=\"color:#ffde80\">e</span></strong><strong><span style=\"color:#ffbc00\">r</span></strong><strong><span style=\"color:#fec703\">o</span></strong><strong><span style=\"color:#fdd205\">- - </span></strong></a><a href=\"https://osu.ppy.sh/users/25566046\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><strong><span style=\"color:#ffffff\">N</span></strong><strong><span style=\"color:#ffd255\">o</span></strong><strong><span style=\"color:#fec302\">i</span></strong><strong><span style=\"color:#fdd205\">o</span></strong></a><br/><strong><span style=\"color:#ffffff\">c</span></strong><strong><span style=\"color:#fff7df\">o</span></strong><strong><span style=\"color:#ffeebf\">m</span></strong><strong><span style=\"color:#ffe69f\">m</span></strong><strong><span style=\"color:#ffde80\">e</span></strong><strong><span style=\"color:#ffd560\">n</span></strong><strong><span style=\"color:#ffcd40\">t</span></strong><strong><span style=\"color:#ffc420\">a</span></strong><strong><span style=\"color:#ffbc00\">t</span></strong><strong><span style=\"color:#ffbf01\">o</span></strong><strong><span style=\"color:#ffc201\">r</span></strong><strong><span style=\"color:#fec402\">:</span></strong><a href=\"https://osu.ppy.sh/users/26690747\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><strong><span style=\"color:#ffffff\">a</span></strong><strong><span style=\"color:#ffde80\">e</span></strong><strong><span style=\"color:#ffbc00\">r</span></strong><strong><span style=\"color:#fec703\">o</span></strong><strong><span style=\"color:#fdd205\">-</span></strong></a><br/><strong><span style=\"color:#ffffff\">R</span></strong><strong><span style=\"color:#ffeebf\">e</span></strong><strong><span style=\"color:#ffde80\">f</span></strong><strong><span style=\"color:#ffcd40\">:</span></strong><a href=\"https://osu.ppy.sh/users/26690747\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><strong><span style=\"color:#ffffff\">a</span></strong><strong><span style=\"color:#ffde80\">e</span></strong><strong><span style=\"color:#ffbc00\">r</span></strong><strong><span style=\"color:#fec703\">o</span></strong><strong><span style=\"color:#fdd205\">-</span></strong></a><br/><strong><span style=\"color:#ffffff\">S</span></strong><strong><span style=\"color:#fff3d1\">h</span></strong><strong><span style=\"color:#ffe7a2\">e</span></strong><strong><span style=\"color:#ffda74\">e</span></strong><strong><span style=\"color:#ffce46\">t</span></strong><strong><span style=\"color:#ffc217\">e</span></strong><strong><span style=\"color:#ffbe00\">r</span></strong><strong><span style=\"color:#fec201\">:</span></strong><a href=\"https://osu.ppy.sh/users/18566390/\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><strong><span style=\"color:#ffffff\">N</span></strong><strong><span style=\"color:#ffd255\">u</span></strong><strong><span style=\"color:#fec302\">b</span></strong><strong><span style=\"color:#fdd205\">o</span></strong></a></div>[/quote]</div>",
+      "body_html": "<div class=\"bbcode\"><div class=\"bbcode__align-centre\"><span style=\"font-size:200%\"><strong><span style=\"color:#FFFFFF\">T</span><span style=\"color:#FFFDF5\">A</span><span style=\"color:#FFFBEB\">L</span><span style=\"color:#FFFAE1\">4</span><span style=\"color:#FFF8D7\">K</span><span style=\"color:#FFF6CD\">2</span><span style=\"color:#FFF4C3\">6</span> <span style=\"color:#FEF2B9\">H</span><span style=\"color:#FEF1AF\">O</span><span style=\"color:#FEEFA5\">S</span><span style=\"color:#FEED9B\">T</span><span style=\"color:#FEEB91\">E</span><span style=\"color:#FEE987\">D</span> <span style=\"color:#FEE87D\">B</span><span style=\"color:#FEE673\">Y</span> <span style=\"color:#FEE469\">[</span><span style=\"color:#FEE25F\">E</span><span style=\"color:#FEE055\">G</span><span style=\"color:#FEDF4B\">]</span><span style=\"color:#FDDD41\">G</span><span style=\"color:#FDDB37\">E</span><span style=\"color:#FDD92D\">O</span><span style=\"color:#FDD723\">X</span><span style=\"color:#FDD619\">E</span><span style=\"color:#FDD40F\">E</span><span style=\"color:#FDD205\">R</span></strong></span><br/><span style=\"font-size:150%\"><strong><a href=\"https://ko-fi.com/tal4k\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Ko-fi</a> | Main sheet (not ready yet) | <a href=\"https://discord.gg/bUydePD3YH\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Discord</a> | <a href=\"https://forms.gle/Cy5p7ofeZHe8hX1r8\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Staff regs</a> | Player regs (not opened)</strong></span></div><br/><div class=\"well\"><div class=\"bbcode__align-centre\"><h2><span style=\"font-size:200%\"><strong><span style=\"color:#FFFFFF\">I</span><span style=\"color:#FFFBE6\">N</span><span style=\"color:#FFF6CD\">F</span><span style=\"color:#FFF2B4\">O</span><span style=\"color:#FEED9B\">R</span><span style=\"color:#FEE982\">M</span><span style=\"color:#FEE469\">A</span><span style=\"color:#FEE050\">T</span><span style=\"color:#FDDB37\">I</span><span style=\"color:#FDD71E\">O</span><span style=\"color:#FDD205\">N</span></strong></span></h2>TAL4K is a self-hosted tournament run by the TAL staff.<br/>This is a fun tournament for funsies and is not badged or assigned by osu! staff.<br/>Our only rule is to join the Discord server to participate.<br/><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/6102a239e23527db81817e2255459744ca2ff8ce/68747470733a2f2f692e6962622e636f2f37747076636b56532f74616c2d76657233676c6f772e706e67\" style=\"aspect-ratio:2.6667;width:4000px\"/></div></div><br/><div class=\"well\"><div class=\"bbcode__align-centre\"><h2><span style=\"font-size:200%\"><strong><u><span style=\"color:#FFFFFF\">P</span><span style=\"color:#FFFAE3\">R</span><span style=\"color:#FFF5C7\">I</span><span style=\"color:#FEF0AC\">Z</span><span style=\"color:#FEEB90\">E</span> <span style=\"color:#FEE674\">P</span><span style=\"color:#FEE158\">O</span><span style=\"color:#FDDC3D\">O</span><span style=\"color:#FDD721\">L</span><span style=\"color:#FDD205\">S</span></u></strong></span></h2><strong><span style=\"font-size:150%\"><span style=\"color:#FDD205\">1</span><span style=\"color:#FDD40F\">s</span><span style=\"color:#FDD518\">t</span> <span style=\"color:#FDD722\">P</span><span style=\"color:#FDD92B\">l</span><span style=\"color:#FDDB35\">a</span><span style=\"color:#FDDC3F\">c</span><span style=\"color:#FEDE48\">e</span> <span style=\"color:#FEE052\">P</span><span style=\"color:#FEE25C\">r</span><span style=\"color:#FEE365\">i</span><span style=\"color:#FEE56F\">z</span><span style=\"color:#FEE778\">e</span><span style=\"color:#FEE982\">:</span> <span style=\"color:#FEEA8C\">$</span><span style=\"color:#FEEC95\">1</span><span style=\"color:#FEEE9F\">0</span> <span style=\"color:#FEEFA8\">G</span><span style=\"color:#FEF1B2\">i</span><span style=\"color:#FEF3BC\">f</span><span style=\"color:#FFF5C5\">t</span> <span style=\"color:#FFF6CF\">C</span><span style=\"color:#FFF8D9\">a</span><span style=\"color:#FFFAE2\">r</span><span style=\"color:#FFFCEC\">d</span> <span style=\"color:#FFFFFF\">/</span> <span style=\"color:#FFFCEC\">S</span><span style=\"color:#FFFAE2\">u</span><span style=\"color:#FFF8D9\">p</span><span style=\"color:#FFF6CF\">p</span><span style=\"color:#FFF5C5\">o</span><span style=\"color:#FEF3BC\">r</span><span style=\"color:#FEF1B2\">t</span><span style=\"color:#FEEFA8\">e</span><span style=\"color:#FEEE9F\">r</span> <span style=\"color:#FEEC95\">+</span> <span style=\"color:#FEEA8C\">C</span><span style=\"color:#FEE982\">u</span><span style=\"color:#FEE778\">s</span><span style=\"color:#FEE56F\">t</span><span style=\"color:#FEE365\">o</span><span style=\"color:#FEE25C\">m</span> <span style=\"color:#FEE052\">B</span><span style=\"color:#FEDE48\">a</span><span style=\"color:#FDDC3F\">n</span><span style=\"color:#FDDB35\">n</span><span style=\"color:#FDD92B\">e</span><span style=\"color:#FDD722\">r</span> <span style=\"color:#FDD518\">B</span><span style=\"color:#FDD40F\">a</span><span style=\"color:#FDD30A\">d</span><span style=\"color:#FDD205\">g</span><span style=\"color:#FDD205\">e</span></span><br/><span style=\"font-size:125%\"><span style=\"color:#FDD205\">2</span><span style=\"color:#FDD516\">n</span><span style=\"color:#FDD826\">d</span> <span style=\"color:#FDDB37\">P</span><span style=\"color:#FEDE48\">l</span><span style=\"color:#FEE158\">a</span><span style=\"color:#FEE469\">c</span><span style=\"color:#FEE77A\">e</span> <span style=\"color:#FEEA8A\">P</span><span style=\"color:#FEED9B\">r</span><span style=\"color:#FEF0AC\">i</span><span style=\"color:#FEF3BC\">z</span><span style=\"color:#FFF6CD\">e</span><span style=\"color:#FFF9DE\">:</span> <span style=\"color:#FFFCEE\">C</span><span style=\"color:#FFFFFF\">u</span><span style=\"color:#FFFCEE\">s</span><span style=\"color:#FFF9DE\">t</span><span style=\"color:#FFF6CD\">o</span><span style=\"color:#FEF3BC\">m</span> <span style=\"color:#FEF0AC\">B</span><span style=\"color:#FEED9B\">a</span><span style=\"color:#FEEA8A\">n</span><span style=\"color:#FEE77A\">n</span><span style=\"color:#FEE469\">e</span><span style=\"color:#FEE158\">r</span> <span style=\"color:#FEDE48\">B</span><span style=\"color:#FDDB37\">a</span><span style=\"color:#FDD826\">d</span><span style=\"color:#FDD516\">g</span><span style=\"color:#FDD205\">e</span></span><br/><span style=\"color:#FFFFFF\">3</span><span style=\"color:#FFFEF7\">r</span><span style=\"color:#FFFCEE\">d</span> <span style=\"color:#FFFBE6\">P</span><span style=\"color:#FFF9DE\">l</span><span style=\"color:#FFF8D5\">a</span><span style=\"color:#FFF6CD\">c</span><span style=\"color:#FFF5C5\">e</span> <span style=\"color:#FEF3BC\">P</span><span style=\"color:#FEF2B4\">r</span><span style=\"color:#FEF0AC\">i</span><span style=\"color:#FEEFA3\">z</span><span style=\"color:#FEED9B\">e</span><span style=\"color:#FEEC93\">:</span> <span style=\"color:#FEEA8A\">C</span><span style=\"color:#FEE982\">u</span><span style=\"color:#FEE77A\">s</span><span style=\"color:#FEE671\">t</span><span style=\"color:#FEE469\">o</span><span style=\"color:#FEE361\">m</span> <span style=\"color:#FEE158\">B</span><span style=\"color:#FEE050\">a</span><span style=\"color:#FEDE48\">n</span><span style=\"color:#FDDD3F\">n</span><span style=\"color:#FDDB37\">e</span><span style=\"color:#FDDA2F\">r</span> <span style=\"color:#FDD826\">B</span><span style=\"color:#FDD71E\">a</span><span style=\"color:#FDD516\">d</span><span style=\"color:#FDD40D\">g</span><span style=\"color:#FDD205\">e</span></strong></div></div><br/><div class=\"well\"><div class=\"bbcode__align-centre\"><h2><strong><u><span style=\"color:#FFFFFF\">D</span><span style=\"color:#FFFDF1\">a</span><span style=\"color:#FFFAE3\">t</span><span style=\"color:#FFF8D5\">e</span> <span style=\"color:#FFF5C7\">o</span><span style=\"color:#FFF3B9\">f</span> <span style=\"color:#FFF0AB\">t</span><span style=\"color:#FFEE9D\">h</span><span style=\"color:#FFEB8F\">e</span> <span style=\"color:#FEE982\">T</span><span style=\"color:#FEE674\">o</span><span style=\"color:#FEE466\">u</span><span style=\"color:#FEE158\">r</span><span style=\"color:#FEDF4A\">n</span><span style=\"color:#FEDC3C\">a</span><span style=\"color:#FDDA2E\">m</span><span style=\"color:#FDD720\">e</span><span style=\"color:#FDD513\">n</span><span style=\"color:#FDD205\">t</span></u></strong></h2><span style=\"font-size:150%\"><strong>The tournament will start in Feb. The tournament is still in development from early on.</strong></span></div></div><br/><div class=\"well\"><div class=\"bbcode__align-centre\"><h2><span style=\"font-size:200%\"><strong><em><u><span style=\"color:#FFFFFF\">S</span><span style=\"color:#FFF4C1\">T</span><span style=\"color:#FEE982\">A</span><span style=\"color:#FEDD44\">F</span><span style=\"color:#FDD205\">F</span></u></em></strong></span></h2><span style=\"font-size:150%\"><strong><span style=\"color:#FFFFFF\">➤</span> <span style=\"color:#FFFFFF\">H</span><span style=\"color:#FEF0AC\">o</span><span style=\"color:#FEE158\">s</span><span style=\"color:#FDD205\">t</span></strong></span><br/><span style=\"font-size:150%\"><strong><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/d22ef2a5003fedbf935c69f164041b552dcc0328/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f53412d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/> <a href=\"https://osu.ppy.sh/users/26779382\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#FFFFFF\">G</span><span style=\"color:#FFF8D5\">e</span><span style=\"color:#FEF0AC\">o</span><span style=\"color:#FEE982\">x</span><span style=\"color:#FEE158\">e</span><span style=\"color:#FDDA2F\">e</span><span style=\"color:#FDD205\">r</span></a></strong></span><br/><br/><span style=\"font-size:150%\"><strong><span style=\"color:#FFFFFF\">➤</span> <span style=\"color:#FFFFFF\">C</span><span style=\"color:#FFF8D5\">o</span><span style=\"color:#FEF0AC\">-</span><span style=\"color:#FEE982\">H</span><span style=\"color:#FEE158\">o</span><span style=\"color:#FDDA2F\">s</span><span style=\"color:#FDD205\">t</span></strong></span><br/><strong><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/72c22a24b47c619f2263449a44ecd7d1594c92b2/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f41452d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/> <a href=\"https://osu.ppy.sh/users/17959501\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#FFFFFF\">d</span><span style=\"color:#FFFDF6\">r</span><span style=\"color:#FFFCEE\">a</span><span style=\"color:#FFFAE5\">g</span><span style=\"color:#FFF9DD\">i</span><span style=\"color:#FFF7D4\">e</span><span style=\"color:#FFF6CB\">e</span></a> <span style=\"color:#FFF4C3\">-</span> <img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/6fd67a39285e8315d083b065835a15b8e20babb3/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f45472d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/> <a href=\"https://osu.ppy.sh/users/35847766\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#FEF3BA\">N</span><span style=\"color:#FEF1B1\">3</span><span style=\"color:#FEEFA9\">U</span><span style=\"color:#FEEEA0\">_</span><span style=\"color:#FEEC98\">3</span><span style=\"color:#FEEB8F\">W</span><span style=\"color:#FEE986\">Z</span></a> <span style=\"color:#FEE87E\">-</span> <img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/a93c45ab26f0284f47a5d1969a51fdcf1911d18e/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f53592d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/> <a href=\"https://osu.ppy.sh/users/28499404\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#FEE675\">y</span><span style=\"color:#FEE56C\">o</span><span style=\"color:#FEE364\">u</span><span style=\"color:#FEE25B\">s</span><span style=\"color:#FEE053\">e</span><span style=\"color:#FEDE4A\">f</span><span style=\"color:#FDDD41\">a</span><span style=\"color:#FDDB39\">b</span><span style=\"color:#FDDA30\">d</span><span style=\"color:#FDD827\">u</span><span style=\"color:#FDD71F\">l</span><span style=\"color:#FDD516\">l</span><span style=\"color:#FDD40E\">a</span><span style=\"color:#FDD205\">h</span></a></strong><br/><br/><span style=\"font-size:150%\"><strong><span style=\"color:#FFFFFF\">➤</span> <span style=\"color:#FFFFFF\">C</span><span style=\"color:#FFFBE6\">o</span><span style=\"color:#FFF6CD\">m</span><span style=\"color:#FFF2B4\">m</span><span style=\"color:#FEED9B\">e</span><span style=\"color:#FEE982\">n</span><span style=\"color:#FEE469\">t</span><span style=\"color:#FEE050\">a</span><span style=\"color:#FDDB37\">t</span><span style=\"color:#FDD71E\">o</span><span style=\"color:#FDD205\">r</span></strong></span><br/><strong><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/b37ab01509afd841604caf0fa03a8608305a68fc/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f55532d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/> <a href=\"https://osu.ppy.sh/users/35396410\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#FFFFFF\">4</span><span style=\"color:#FFFBE8\">b</span><span style=\"color:#FFF7D2\">l</span><span style=\"color:#FEF3BB\">i</span><span style=\"color:#FEEFA4\">t</span><span style=\"color:#FEEB8D\">s</span></a> <span style=\"color:#FEE677\">-</span> <img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/b37ab01509afd841604caf0fa03a8608305a68fc/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f55532d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/> <a href=\"https://osu.ppy.sh/users/26690747\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#FEE260\">a</span><span style=\"color:#FEDE49\">e</span><span style=\"color:#FDDA32\">r</span><span style=\"color:#FDD61C\">o</span><span style=\"color:#FDD205\">-</span></a></strong><br/><br/><span style=\"font-size:150%\"><strong><span style=\"color:#FFFFFF\">➤</span> <span style=\"color:#FFFFFF\">R</span><span style=\"color:#FFF8D5\">e</span><span style=\"color:#FEF0AC\">f</span><span style=\"color:#FEE982\">e</span><span style=\"color:#FEE158\">r</span><span style=\"color:#FDDA2F\">e</span><span style=\"color:#FDD205\">e</span></strong></span><br/><strong><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/b37ab01509afd841604caf0fa03a8608305a68fc/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f55532d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/> <a href=\"https://osu.ppy.sh/users/26690747\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#FFFFFF\">a</span><span style=\"color:#FFFCEC\">e</span><span style=\"color:#FFF8D9\">r</span><span style=\"color:#FFF5C5\">o</span><span style=\"color:#FEF1B2\">-</span></a> <span style=\"color:#FEEE9F\">-</span> <img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/22035faad277875212d27cb1df0e32ced39b2787/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f564e2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/> <a href=\"https://osu.ppy.sh/users/14827521\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#FEEA8C\">B</span><span style=\"color:#FEE778\">e</span><span style=\"color:#FEE365\">e</span><span style=\"color:#FEE052\">g</span><span style=\"color:#FDDC3F\">a</span><span style=\"color:#FDD92B\">m</span><span style=\"color:#FDD518\">e</span><span style=\"color:#FDD205\">r</span></a></strong><br/><br/><span style=\"font-size:150%\"><strong><span style=\"color:#FFFFFF\">➤</span> <span style=\"color:#FFFFFF\">S</span><span style=\"color:#FFF9DB\">t</span><span style=\"color:#FEF2B8\">r</span><span style=\"color:#FEEC94\">e</span><span style=\"color:#FEE570\">a</span><span style=\"color:#FEDF4C\">m</span><span style=\"color:#FDD829\">e</span><span style=\"color:#FDD205\">r</span></strong></span><br/><strong><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/b37ab01509afd841604caf0fa03a8608305a68fc/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f55532d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/> <a href=\"https://osu.ppy.sh/users/26690747\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#FFFFFF\">a</span><span style=\"color:#FFFBEA\">e</span><span style=\"color:#FFF8D5\">r</span><span style=\"color:#FFF4C1\">o</span><span style=\"color:#FEF0AC\">-</span></a> <span style=\"color:#FEEC97\">-</span> <img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/a5c85bf13e9749b89fffeab522d1d4f8f79a849e/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f41552d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/> <a href=\"https://osu.ppy.sh/users/33957777\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#FEE982\">n</span> <span style=\"color:#FEE56D\">a</span> <span style=\"color:#FEE158\">n</span> <span style=\"color:#FEDD44\">a</span> <span style=\"color:#FDDA2F\">c</span> <span style=\"color:#FDD61A\">h</span> <span style=\"color:#FDD205\">i</span></a></strong><br/><br/><span style=\"font-size:150%\"><strong><span style=\"color:#FFFFFF\">➤</span> <span style=\"color:#FFFFFF\">G</span><span style=\"color:#FEE982\">F</span><span style=\"color:#FDD205\">X</span></strong></span><br/><strong><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/ead69d1d67645cb3064ad833c37645b8ca4d29d9/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f484e2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/> <a href=\"https://osu.ppy.sh/users/18598835\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#FFFFFF\">E</span><span style=\"color:#FFFEF7\">R</span><span style=\"color:#FFFCEF\">A</span> <span style=\"color:#FFFBE8\">T</span><span style=\"color:#FFF9E0\">e</span><span style=\"color:#FFF8D8\">r</span><span style=\"color:#FFF7D0\">r</span><span style=\"color:#FFF5C8\">a</span></a> <span style=\"color:#FFF4C1\">-</span> <img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/17eb44be626630beac9a03fe4d60519b77c248bc/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f52552d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/> <a href=\"https://osu.ppy.sh/users/18171966\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#FEF2B9\">M</span><span style=\"color:#FEF1B1\">e</span><span style=\"color:#FEF0A9\">m</span><span style=\"color:#FEEEA1\">e</span><span style=\"color:#FEED99\">B</span><span style=\"color:#FEEB92\">e</span><span style=\"color:#FEEA8A\">n</span></a> <span style=\"color:#FEE982\">-</span> <img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/6fd67a39285e8315d083b065835a15b8e20babb3/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f45472d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/> <a href=\"https://osu.ppy.sh/users/35847766\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#FEE77A\">N</span><span style=\"color:#FEE672\">3</span><span style=\"color:#FEE46B\">U</span><span style=\"color:#FEE363\">_</span><span style=\"color:#FEE15B\">3</span><span style=\"color:#FEE053\">W</span><span style=\"color:#FEDF4B\">Z</span></a> <span style=\"color:#FEDD44\">-</span> <img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/d22ef2a5003fedbf935c69f164041b552dcc0328/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f53412d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/> <a href=\"https://osu.ppy.sh/users/23656807\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#FDDC3C\">s</span><span style=\"color:#FDDA34\">h</span><span style=\"color:#FDD92C\">o</span><span style=\"color:#FDD824\">r</span><span style=\"color:#FDD61C\">t</span><span style=\"color:#FDD515\">a</span><span style=\"color:#FDD30D\">n</span><span style=\"color:#FDD205\">t</span></a></strong><br/><br/><span style=\"font-size:150%\"><strong><span style=\"color:#FFFFFF\">➤</span> <span style=\"color:#FFFFFF\">S</span><span style=\"color:#FFF8D5\">h</span><span style=\"color:#FEF0AC\">e</span><span style=\"color:#FEE982\">e</span><span style=\"color:#FEE158\">t</span><span style=\"color:#FDDA2F\">e</span><span style=\"color:#FDD205\">r</span></strong></span><br/><strong><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/72c22a24b47c619f2263449a44ecd7d1594c92b2/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f41452d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/> <a href=\"https://osu.ppy.sh/users/17959501\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#FFFFFF\">d</span><span style=\"color:#FFFCEE\">r</span><span style=\"color:#FFF9DE\">a</span><span style=\"color:#FFF6CD\">g</span><span style=\"color:#FEF3BC\">i</span><span style=\"color:#FEF0AC\">e</span><span style=\"color:#FEED9B\">e</span></a> <span style=\"color:#FEEA8A\">-</span> <img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/ee410d92605ae93db29a7d685635013880f21887/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f41522d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/> <a href=\"https://osu.ppy.sh/users/18566390\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#FEE77A\">N</span><span style=\"color:#FEE469\">u</span><span style=\"color:#FEE158\">b</span><span style=\"color:#FEDE48\">b</span><span style=\"color:#FDDB37\">o</span><span style=\"color:#FDD826\">1</span><span style=\"color:#FDD516\">2</span><span style=\"color:#FDD205\">3</span></a></strong><br/><br/><span style=\"font-size:150%\"><strong><span style=\"color:#FFFFFF\">➤</span> <span style=\"color:#FFFFFF\">M</span><span style=\"color:#FFF9E0\">a</span><span style=\"color:#FFF4C1\">p</span><span style=\"color:#FEEEA1\">p</span><span style=\"color:#FEE982\">o</span><span style=\"color:#FEE363\">o</span><span style=\"color:#FEDD44\">l</span><span style=\"color:#FDD824\">e</span><span style=\"color:#FDD205\">r</span></strong></span><br/><strong><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/b37ab01509afd841604caf0fa03a8608305a68fc/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f55532d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/> <a href=\"https://osu.ppy.sh/users/26690747\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#FFFFFF\">a</span><span style=\"color:#FFFDF6\">e</span><span style=\"color:#FFFCEC\">r</span><span style=\"color:#FFFAE3\">o</span><span style=\"color:#FFF8DA\">-</span></a> <span style=\"color:#FFF7D1\">-</span> <img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/8a38e0b6b7c9672eb2d37dd2405e1ce7f12df195/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f504b2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/> <a href=\"https://osu.ppy.sh/users/33332515\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#FFF5C7\">e</span><span style=\"color:#FEF3BE\">l</span><span style=\"color:#FEF2B5\">e</span><span style=\"color:#FEF0AC\">k</span><span style=\"color:#FEEEA2\">t</span><span style=\"color:#FEED99\">r</span><span style=\"color:#FEEB90\">o</span><span style=\"color:#FEE987\">n</span></a> <span style=\"color:#FEE87D\">-</span> <img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/b29c9786397bcc906b685ff26594ae5f3aa0fe22/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f49542d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/> <a href=\"https://osu.ppy.sh/users/25566046\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#FEE674\">N</span><span style=\"color:#FEE46B\">o</span><span style=\"color:#FEE362\">i</span><span style=\"color:#FEE158\">o</span></a> <span style=\"color:#FEDF4F\">-</span> <img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/d22ef2a5003fedbf935c69f164041b552dcc0328/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f53412d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/> <a href=\"https://osu.ppy.sh/users/23656807\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#FEDE46\">s</span><span style=\"color:#FDDC3D\">h</span><span style=\"color:#FDDA33\">o</span><span style=\"color:#FDD92A\">r</span><span style=\"color:#FDD721\">t</span><span style=\"color:#FDD518\">a</span><span style=\"color:#FDD40E\">n</span><span style=\"color:#FDD205\">t</span></a></strong><br/><br/><span style=\"font-size:150%\"><strong><span style=\"color:#FFFFFF\">➤</span> <span style=\"color:#FFFFFF\">M</span><span style=\"color:#FFF6CD\">a</span><span style=\"color:#FEED9B\">p</span><span style=\"color:#FEE469\">p</span><span style=\"color:#FDDB37\">e</span><span style=\"color:#FDD205\">r</span></strong></span><br/><strong><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/b37ab01509afd841604caf0fa03a8608305a68fc/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f55532d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/> <a href=\"https://osu.ppy.sh/users/26690747\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#FFFFFF\">a</span><span style=\"color:#FFFDF4\">e</span><span style=\"color:#FFFBE8\">r</span><span style=\"color:#FFF9DD\">o</span><span style=\"color:#FFF7D2\">-</span></a> <span style=\"color:#FFF5C6\">-</span> <img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/8a38e0b6b7c9672eb2d37dd2405e1ce7f12df195/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f504b2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/> <a href=\"https://osu.ppy.sh/users/33332515\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#FEF3BB\">e</span><span style=\"color:#FEF1AF\">l</span><span style=\"color:#FEEFA4\">e</span><span style=\"color:#FEED99\">k</span><span style=\"color:#FEEB8D\">t</span><span style=\"color:#FEE982\">r</span><span style=\"color:#FEE677\">o</span><span style=\"color:#FEE46B\">n</span></a> <span style=\"color:#FEE260\">-</span> <img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/d22ef2a5003fedbf935c69f164041b552dcc0328/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f53412d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/> <a href=\"https://osu.ppy.sh/users/23656807\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#FEE055\">s</span><span style=\"color:#FEDE49\">h</span><span style=\"color:#FDDC3E\">o</span><span style=\"color:#FDDA32\">r</span><span style=\"color:#FDD827\">t</span><span style=\"color:#FDD61C\">a</span><span style=\"color:#FDD410\">n</span><span style=\"color:#FDD205\">t</span></a></strong><br/><br/><span style=\"font-size:150%\"><strong><span style=\"color:#FFFFFF\">➤</span> <span style=\"color:#FFFFFF\">P</span><span style=\"color:#FFFAE3\">l</span><span style=\"color:#FFF5C7\">a</span><span style=\"color:#FEF0AB\">y</span><span style=\"color:#FEEB90\">T</span><span style=\"color:#FEE674\">e</span><span style=\"color:#FEE158\">s</span><span style=\"color:#FDDC3D\">t</span><span style=\"color:#FDD721\">e</span><span style=\"color:#FDD205\">r</span></strong></span><br/><strong><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/b37ab01509afd841604caf0fa03a8608305a68fc/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f55532d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/> <a href=\"https://osu.ppy.sh/users/26690747\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#FFFFFF\">a</span><span style=\"color:#FFFEF9\">e</span><span style=\"color:#FFFDF3\">r</span><span style=\"color:#FFFCED\">o</span><span style=\"color:#FFFBE7\">-</span></a> <span style=\"color:#FFFAE1\">-</span> <img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/ad932bfec429d17e98744e3110b9cfdcd56589ea/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f44452d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/> <a href=\"https://osu.ppy.sh/users/35368758\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#FFF9DB\">A</span><span style=\"color:#FFF8D5\">n</span><span style=\"color:#FFF6CF\">d</span><span style=\"color:#FFF5C9\">r</span><span style=\"color:#FFF4C3\">z</span><span style=\"color:#FEF3BE\">e</span><span style=\"color:#FEF2B8\">j</span><span style=\"color:#FEF1B2\">e</span><span style=\"color:#FEF0AC\">k</span><span style=\"color:#FEEFA6\">e</span><span style=\"color:#FEEEA0\">k</span></a> <span style=\"color:#FEED9A\">-</span> <img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/d22ef2a5003fedbf935c69f164041b552dcc0328/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f53412d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/> <a href=\"https://osu.ppy.sh/users/23656807\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#FEEC94\">s</span><span style=\"color:#FEEB8E\">h</span><span style=\"color:#FEEA88\">o</span><span style=\"color:#FEE982\">r</span><span style=\"color:#FEE77C\">t</span><span style=\"color:#FEE676\">a</span><span style=\"color:#FEE570\">n</span><span style=\"color:#FEE46A\">t</span></a> <span style=\"color:#FEE364\">-</span> <img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/3fc288b775d1e0814f90a28597d51a3bf49a92ab/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f49512d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/> <a href=\"https://osu.ppy.sh/users/29613861\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#FEE25E\">T</span><span style=\"color:#FEE158\">h</span><span style=\"color:#FEE052\">e</span> <span style=\"color:#FEDF4C\">S</span><span style=\"color:#FEDE46\">m</span><span style=\"color:#FDDD41\">a</span><span style=\"color:#FDDC3B\">s</span><span style=\"color:#FDDB35\">h</span><span style=\"color:#FDDA2F\">e</span><span style=\"color:#FDD829\">r</span></a> <span style=\"color:#FDD723\">-</span> <img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/d22ef2a5003fedbf935c69f164041b552dcc0328/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f53412d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/> <a href=\"https://osu.ppy.sh/users/30564092\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#FDD61D\">X</span><span style=\"color:#FDD517\">y</span><span style=\"color:#FDD411\">n</span><span style=\"color:#FDD30B\">e</span><span style=\"color:#FDD205\">r</span></a></strong></div></div></div>",
       "created_at": null,
       "deadline_iso": null,
       "deadline_raw": null,
       "decision": "include",
-      "details_fetched_at": "2026-11-26T02:31:23+00:00",
-      "discord": "https://discord.gg/talvsrg",
-      "draft_sha": "056767980a30905c440c6491c9f2b11ca62358633f7c19cf29205c6ea078a881",
-      "excerpt": "T A L 4 K 2 6 H O S T E D B Y [ E G ] G e o xe e r Ko-fi | Main sheet (not ready yet) | Discord | Staff regs | player regs (not opened) Information: TAL4K is a self hosted…",
+      "details_fetched_at": "2026-11-29T09:34:14+00:00",
+      "discord": "https://discord.gg/bUydePD3YH",
+      "draft_sha": "3af4c48520ca90f2cb8aeb34cade5ccff48a83c351f6da6daebd47fdb5cb8915",
+      "excerpt": "T A L 4 K 2 6 H O S T E D B Y [ E G ] G E O X E E R Ko-fi | Main sheet (not ready yet) | Discord | Staff regs | Player regs (not opened) I N F O R M A T I O N TAL4K is a…",
       "first_seen_utc": "2026-11-19T21:53:55+00:00",
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-11-27T09:36:41Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "low",
@@ -4262,7 +4262,7 @@
         "[O!M4K] TAL4K26 (1v1) FUN TOURNAMENT (STAFF REGS OPEN)"
       ],
       "topic_id": 2264580,
-      "views": 822
+      "views": 831
     },
     "2264912": {
       "author": "aero-",
@@ -4280,7 +4280,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-11-25T15:29:41Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": 4,
       "mode": "mania",
       "mode_confidence": "high",
@@ -4305,7 +4305,7 @@
         "[o!m 4K | 1v1 TS2 | STAFF REGS OPEN] Moon Cup"
       ],
       "topic_id": 2264912,
-      "views": 1239
+      "views": 1260
     },
     "2265535": {
       "author": "App 2",
@@ -4322,14 +4322,14 @@
       "first_seen_utc": "2026-11-23T09:55:32+00:00",
       "is_staff_topic": false,
       "kind": "player",
-      "last_reply_at": "2026-11-26T16:07:10Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_reply_at": "2026-11-29T03:14:16Z",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
       "mode_label": "osu!standard",
       "name": "5ac 5 Digit Apple Cup $500 prize pool",
-      "posts": 11,
+      "posts": 12,
       "rank": [
         10000,
         99000
@@ -4351,7 +4351,7 @@
         "[STD] 5ac | 5 Digit Apple Cup | 10k - 99k | 2v2 TS3 | $500 prize pool"
       ],
       "topic_id": 2265535,
-      "views": 2685
+      "views": 2798
     },
     "2265716": {
       "author": "Koyanagi Kaho",
@@ -4369,7 +4369,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-11-28T07:12:43Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -4395,7 +4395,7 @@
         "[STD][6DCC] 6 DIGIT CRASHOUT CUP [1v1][100K-999K] REGS OPEN"
       ],
       "topic_id": 2265716,
-      "views": 1462
+      "views": 1497
     },
     "2266075": {
       "author": "THE IDOLMASTER",
@@ -4413,7 +4413,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-11-28T13:27:33Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -4434,7 +4434,7 @@
         "o!std | Torneo Fugaz Argentino 8: Filler Episode | TV Size Pools | 2vs2 | 2 Divisiones"
       ],
       "topic_id": 2266075,
-      "views": 595
+      "views": 615
     },
     "2266140": {
       "author": "G_W_F",
@@ -4452,7 +4452,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-11-27T14:24:19Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -4475,7 +4475,7 @@
         "[STD]TourDeMK CUP [2v2] REGS OPEN"
       ],
       "topic_id": 2266140,
-      "views": 521
+      "views": 542
     },
     "2266645": {
       "author": "Vela_12367",
@@ -4492,7 +4492,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-11-28T07:34:24Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -4518,7 +4518,7 @@
         "[STD | TS2 2vs2][MX ONLY] 6 Digits Mexican Blitz Tournament #2 Edición 100k-999k"
       ],
       "topic_id": 2266645,
-      "views": 165
+      "views": 171
     },
     "2266686": {
       "author": "Sinaeb",
@@ -4535,14 +4535,14 @@
       "first_seen_utc": "2026-11-27T12:50:57+00:00",
       "is_staff_topic": false,
       "kind": "player",
-      "last_reply_at": "2026-11-28T21:00:45Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_reply_at": "2026-11-29T06:56:16Z",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
       "mode_label": "osu!standard",
       "name": "SMST 86",
-      "posts": 21,
+      "posts": 22,
       "rank": [
         100000,
         null
@@ -4560,7 +4560,7 @@
         "[STD]SMST 86 100K-Infinity [Open]"
       ],
       "topic_id": 2266686,
-      "views": 261
+      "views": 287
     },
     "2266769": {
       "author": "Lunexia",
@@ -4578,7 +4578,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-11-28T21:01:14Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -4606,7 +4606,7 @@
         "[STD] OPEN | OOPS! | Oops, All Lunexia! | #85,750 - 999K | 2v2 (TS14)"
       ],
       "topic_id": 2266769,
-      "views": 1026
+      "views": 1096
     },
     "2267098": {
       "author": "nwd",
@@ -4624,7 +4624,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-11-28T20:16:15Z",
-      "last_seen_utc": "2026-11-29T01:43:42+00:00",
+      "last_seen_utc": "2026-11-29T09:34:14+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -4649,7 +4649,7 @@
         "[osu!std] miinr's rented tournament 4 | Open Rank, 1v1 (TS1)"
       ],
       "topic_id": 2267098,
-      "views": 254
+      "views": 348
     }
   }
 }
