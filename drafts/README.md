@@ -1,7 +1,8 @@
 # 待發送的貼文草稿
 
-共 61 筆（收錄 52／待確認 9）
+共 62 筆（收錄 53／待確認 9）
 
+- [4 Digit osu!mania World Cup 2027: The Last Calling](2266894.md) — osu!mania 4K｜報名開放中
 - [OPEN OOPS! Oops, All Lunexia](2266769.md) — osu!standard｜報名開放中
 - [SMST 86](2266686.md) — osu!standard｜報名開放中
 - [TourDeMK CUP](2266140.md) — osu!standard｜報名開放中
