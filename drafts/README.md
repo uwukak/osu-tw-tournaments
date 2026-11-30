@@ -1,6 +1,6 @@
 # 待發送的貼文草稿
 
-共 62 筆（收錄 53／待確認 9）
+共 63 筆（收錄 53／待確認 10）
 
 - [4 Digit osu!mania World Cup 2027: The Last Calling](2266894.md) — osu!mania 4K｜報名開放中
 - [OPEN OOPS! Oops, All Lunexia](2266769.md) — osu!standard｜報名開放中
@@ -42,6 +42,7 @@
 - [Fast Food Cup](2250321.md) — osu!standard｜報名狀態未標明
 - [Mavo's Blitz Brawl Rewind](2246985.md) — osu!standard｜報名狀態未標明
 - [Newcomers Mania World Cup 2026](2246833.md) — osu!mania 4K｜報名狀態未標明
+- ⚠️ [Cyberoni's All-Star Americas Showdown 2](2267590.md) — osu!standard｜報名狀態未標明
 - ⚠️ [o!std Torneo Fugaz Argentino 8: Filler Episode TV Size Pools 2vs2 2 Divisiones](2266075.md) — osu!standard｜報名狀態未標明
 - ⚠️ [PIVO CUP 4 STAFF REG RU/ENG](2264129.md) — osu!standard｜報名狀態未標明
 - ⚠️ [Staff wanted Tournament 5 digits](2255550.md) — osu!standard｜報名狀態未標明
