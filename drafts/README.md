@@ -1,14 +1,15 @@
 # 待發送的貼文草稿
 
-共 66 筆（收錄 53／待確認 13）
+共 65 筆（收錄 51／待確認 14）
 
+- [Nordic Winter Duels NORDICS ONLY](2268065.md) — osu!standard｜報名開放中
 - [4 Digit osu!mania World Cup 2027: The Last Calling](2266894.md) — osu!mania 4K｜報名開放中
 - [OPEN OOPS! Oops, All Lunexia](2266769.md) — osu!standard｜報名開放中
 - [SMST 86](2266686.md) — osu!standard｜報名開放中
 - [TourDeMK CUP](2266140.md) — osu!standard｜報名開放中
 - [6 DIGIT CRASHOUT CUP](2265716.md) — osu!standard｜報名開放中
 - [Moon Cup](2264912.md) — osu!mania 4K｜報名開放中
-- [TAL4K26 FUN TOURNAMENT](2264580.md) — osu!standard｜報名開放中
+- [TAL4K27 FUN TOURNAMENT](2264580.md) — osu!standard｜報名開放中
 - 🙋 [Baltic Duoiji Duo Sign-ups](2264443.md) — osu!standard｜報名開放中
 - [Schedule Hell 2 International](2263367.md) — osu!standard｜報名開放中
 - [DLC Season 0](2261026.md) — osu!standard｜報名開放中
@@ -22,7 +23,7 @@
 - [Beginner's Taiko Tournament 10](2251298.md) — osu!taiko｜報名開放中
 - [Teirin's Super Gacha Experience](2250173.md) — osu!standard｜報名開放中
 - [purl's interstellar tales](2249349.md) — osu!standard｜報名開放中
-- ⚠️ [Nordic Baltic All-Stars](2267850.md) — osu!standard｜報名開放中
+- ⚠️ [Nordic & Baltic All-Stars](2267850.md) — osu!standard｜報名開放中
 - ⚠️ [I have a Headache](2260641.md) — osu!standard｜報名開放中
 - ⚠️ [HongLongCup-First voyage](2258972.md) — osu!standard｜報名開放中
 - ⚠️ 🙋 [RE:Legacy Invitational 6WC Player Invitational](2250369.md) — osu!standard｜報名開放中
@@ -41,8 +42,7 @@
 - [European Bounty Hunters ~500€ pricepool](2253464.md) — osu!standard｜報名狀態未標明
 - [Kaga Sumire Championship](2250673.md) — osu!standard｜報名狀態未標明
 - [Fast Food Cup](2250321.md) — osu!standard｜報名狀態未標明
-- [Mavo's Blitz Brawl Rewind](2246985.md) — osu!standard｜報名狀態未標明
-- [Newcomers Mania World Cup 2026](2246833.md) — osu!mania 4K｜報名狀態未標明
+- ⚠️ [any 5 digit 4k world cups or tournaments in general?](2268187.md) — osu!standard｜報名狀態未標明
 - ⚠️ [Jeong's Asia Tournament](2267900.md) — osu!standard｜報名狀態未標明
 - ⚠️ [International Convert Cup 3](2267849.md) — osu!catch｜報名狀態未標明
 - ⚠️ [o!std Torneo Fugaz Argentino 8: Filler Episode TV Size Pools 2vs2 2 Divisiones](2266075.md) — osu!standard｜報名狀態未標明
@@ -63,7 +63,6 @@
 - [Setsukue's Coupling Tournament Duo Draft](2249559.md) — osu!standard｜報名已截止
 - [Advanced TCT](2248645.md) — osu!taiko｜表定已截止
 - 🙋 [Hidden Cup: Chapter Golden Lily](2248268.md) — osu!standard｜報名已截止
-- [Sonus Scope 2](2247819.md) — osu!standard｜報名已截止
 - ⚠️ [Cyberoni's All-Star Americas Showdown 2](2267590.md) — osu!standard｜表定已截止
 - ⚠️ [Oklahoma LAN Tournament 4](2255940.md) — osu!standard｜報名已截止
 - ⚠️ [Sparxe's Two Key Event 2](2255100.md) — osu!standard｜報名已截止
