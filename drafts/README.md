@@ -1,6 +1,6 @@
 # 待發送的貼文草稿
 
-共 65 筆（收錄 51／待確認 14）
+共 64 筆（收錄 50／待確認 14）
 
 - [Nordic Winter Duels NORDICS ONLY](2268065.md) — osu!standard｜報名開放中
 - [4 Digit osu!mania World Cup 2027: The Last Calling](2266894.md) — osu!mania 4K｜報名開放中
@@ -62,7 +62,6 @@
 - [The Aphelion 2026](2249574.md) — osu!mania 4K｜表定已截止
 - [Setsukue's Coupling Tournament Duo Draft](2249559.md) — osu!standard｜報名已截止
 - [Advanced TCT](2248645.md) — osu!taiko｜表定已截止
-- 🙋 [Hidden Cup: Chapter Golden Lily](2248268.md) — osu!standard｜報名已截止
 - ⚠️ [Cyberoni's All-Star Americas Showdown 2](2267590.md) — osu!standard｜表定已截止
 - ⚠️ [Oklahoma LAN Tournament 4](2255940.md) — osu!standard｜報名已截止
 - ⚠️ [Sparxe's Two Key Event 2](2255100.md) — osu!standard｜報名已截止
