@@ -1,6 +1,6 @@
 # 待發送的貼文草稿
 
-共 66 筆（收錄 51／待確認 15）
+共 67 筆（收錄 52／待確認 15）
 
 - [SMST 86](2268598.md) — osu!standard｜報名開放中
 - [osu! Love Live! Tournament 3](2268527.md) — osu!standard｜報名開放中
@@ -29,6 +29,7 @@
 - ⚠️ [I have a Headache](2260641.md) — osu!standard｜報名開放中
 - ⚠️ [HongLongCup-First voyage](2258972.md) — osu!standard｜報名開放中
 - ⚠️ 🙋 [RE:Legacy Invitational 6WC Player Invitational](2250369.md) — osu!standard｜報名開放中
+- [Che Sfondo Cup 2](2268764.md) — osu!standard｜報名狀態未標明
 - [miinr's rented tournament 4](2267098.md) — osu!standard｜報名狀態未標明
 - [5ac 5 Digit Apple Cup $500 prize pool](2265535.md) — osu!standard｜報名狀態未標明
 - [Staff Application NGT5 Non-Gimmick Tournament 5](2263795.md) — osu!standard｜報名狀態未標明
