@@ -1,13 +1,12 @@
 # 待發送的貼文草稿
 
-共 67 筆（收錄 52／待確認 15）
+共 68 筆（收錄 52／待確認 16）
 
 - [SMST 86](2268598.md) — osu!standard｜報名開放中
 - [osu! Love Live! Tournament 3](2268527.md) — osu!standard｜報名開放中
 - [Nordic Winter Duels NORDICS ONLY](2268065.md) — osu!standard｜報名開放中
 - [4 Digit osu!mania World Cup 2027: The Last Calling](2266894.md) — osu!mania 4K｜報名開放中
 - [OPEN OOPS! Oops, All Lunexia](2266769.md) — osu!standard｜報名開放中
-- [SMST 86](2266686.md) — osu!standard｜報名開放中
 - [TourDeMK CUP](2266140.md) — osu!standard｜報名開放中
 - [6 DIGIT CRASHOUT CUP](2265716.md) — osu!standard｜報名開放中
 - [Moon Cup](2264912.md) — osu!mania 4K｜報名開放中
@@ -27,7 +26,6 @@
 - [purl's interstellar tales](2249349.md) — osu!standard｜報名開放中
 - ⚠️ [Nordic & Baltic All-Stars](2267850.md) — osu!standard｜報名開放中
 - ⚠️ [I have a Headache](2260641.md) — osu!standard｜報名開放中
-- ⚠️ [HongLongCup-First voyage](2258972.md) — osu!standard｜報名開放中
 - ⚠️ 🙋 [RE:Legacy Invitational 6WC Player Invitational](2250369.md) — osu!standard｜報名開放中
 - [Che Sfondo Cup 2](2268764.md) — osu!standard｜報名狀態未標明
 - [miinr's rented tournament 4](2267098.md) — osu!standard｜報名狀態未標明
@@ -45,6 +43,7 @@
 - [European Bounty Hunters ~500€ pricepool](2253464.md) — osu!standard｜報名狀態未標明
 - [Kaga Sumire Championship](2250673.md) — osu!standard｜報名狀態未標明
 - [Fast Food Cup](2250321.md) — osu!standard｜報名狀態未標明
+- ⚠️ [Lazer Community Showdown Draft Derby](2269079.md) — osu!standard｜報名狀態未標明
 - ⚠️ [osu! Emirates Cup 2027](2268483.md) — osu!standard｜報名狀態未標明
 - ⚠️ [any 5 digit 4k world cups or tournaments in general?](2268187.md) — osu!standard｜報名狀態未標明
 - ⚠️ [Jeong's Asia Tournament](2267900.md) — osu!standard｜報名狀態未標明
@@ -52,6 +51,7 @@
 - ⚠️ [o!std Torneo Fugaz Argentino 8: Filler Episode TV Size Pools 2vs2 2 Divisiones](2266075.md) — osu!standard｜報名狀態未標明
 - ⚠️ [PIVO CUP 4 STAFF REG RU/ENG](2264129.md) — osu!standard｜報名狀態未標明
 - ⚠️ [Staff wanted Tournament 5 digits](2255550.md) — osu!standard｜報名狀態未標明
+- [SMST 86](2266686.md) — osu!standard｜報名已截止
 - [SMST 85](2264467.md) — osu!standard｜報名已截止
 - [SMST 85](2262425.md) — osu!standard｜報名已截止
 - [SMST 85](2260887.md) — osu!standard｜報名已截止
@@ -66,6 +66,7 @@
 - [The Aphelion 2026](2249574.md) — osu!mania 4K｜表定已截止
 - [Setsukue's Coupling Tournament Duo Draft](2249559.md) — osu!standard｜報名已截止
 - ⚠️ [Cyberoni's All-Star Americas Showdown 2](2267590.md) — osu!standard｜表定已截止
+- ⚠️ [HongLongCup-First voyage](2258972.md) — osu!standard｜報名已截止
 - ⚠️ [Oklahoma LAN Tournament 4](2255940.md) — osu!standard｜報名已截止
 - ⚠️ [Sparxe's Two Key Event 2](2255100.md) — osu!standard｜報名已截止
 - ⚠️ [YuniCup 2026 - LAN tournament in Austria](2253419.md) — osu!standard｜報名已截止
