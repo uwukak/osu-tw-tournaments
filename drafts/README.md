@@ -1,7 +1,8 @@
 # 待發送的貼文草稿
 
-共 68 筆（收錄 52／待確認 16）
+共 69 筆（收錄 53／待確認 16）
 
+- [6 Digit European Cup 2027](2269416.md) — osu!standard｜報名開放中
 - [SMST 86](2268598.md) — osu!standard｜報名開放中
 - [osu! Love Live! Tournament 3](2268527.md) — osu!standard｜報名開放中
 - [Nordic Winter Duels NORDICS ONLY](2268065.md) — osu!standard｜報名開放中
