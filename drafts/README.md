@@ -7,7 +7,6 @@
 - [osu! Love Live! Tournament 3](2268527.md) — osu!standard｜報名開放中
 - [Nordic Winter Duels NORDICS ONLY](2268065.md) — osu!standard｜報名開放中
 - [4 Digit osu!mania World Cup 2027: The Last Calling](2266894.md) — osu!mania 4K｜報名開放中
-- [OPEN OOPS! Oops, All Lunexia](2266769.md) — osu!standard｜報名開放中
 - [TourDeMK CUP](2266140.md) — osu!standard｜報名開放中
 - [6 DIGIT CRASHOUT CUP](2265716.md) — osu!standard｜報名開放中
 - [Moon Cup](2264912.md) — osu!mania 4K｜報名開放中
@@ -30,6 +29,7 @@
 - ⚠️ 🙋 [RE:Legacy Invitational 6WC Player Invitational](2250369.md) — osu!standard｜報名開放中
 - [Che Sfondo Cup 2](2268764.md) — osu!standard｜報名狀態未標明
 - [miinr's rented tournament 4](2267098.md) — osu!standard｜報名狀態未標明
+- [ONGOING OOPS! Oops, All Lunexia](2266769.md) — osu!standard｜報名狀態未標明
 - [5ac 5 Digit Apple Cup $500 prize pool](2265535.md) — osu!standard｜報名狀態未標明
 - [Staff Application NGT5 Non-Gimmick Tournament 5](2263795.md) — osu!standard｜報名狀態未標明
 - [osu! MIR Cup](2263425.md) — osu!standard｜報名狀態未標明
