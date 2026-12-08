@@ -48,7 +48,6 @@
 - ⚠️ [osu! Emirates Cup 2027](2268483.md) — osu!standard｜報名狀態未標明
 - ⚠️ [any 5 digit 4k world cups or tournaments in general?](2268187.md) — osu!standard｜報名狀態未標明
 - ⚠️ [Jeong's Asia Tournament](2267900.md) — osu!standard｜報名狀態未標明
-- ⚠️ [International Convert Cup 3](2267849.md) — osu!catch｜報名狀態未標明
 - ⚠️ [o!std Torneo Fugaz Argentino 8: Filler Episode TV Size Pools 2vs2 2 Divisiones](2266075.md) — osu!standard｜報名狀態未標明
 - ⚠️ [PIVO CUP 4 STAFF REG RU/ENG](2264129.md) — osu!standard｜報名狀態未標明
 - ⚠️ [Staff wanted Tournament 5 digits](2255550.md) — osu!standard｜報名狀態未標明
@@ -66,6 +65,7 @@
 - [SMST 84](2252361.md) — osu!standard｜報名已截止
 - [The Aphelion 2026](2249574.md) — osu!mania 4K｜表定已截止
 - [Setsukue's Coupling Tournament Duo Draft](2249559.md) — osu!standard｜報名已截止
+- ⚠️ [International Convert Cup 3](2267849.md) — osu!catch｜表定已截止
 - ⚠️ [Cyberoni's All-Star Americas Showdown 2](2267590.md) — osu!standard｜表定已截止
 - ⚠️ [HongLongCup-First voyage](2258972.md) — osu!standard｜報名已截止
 - ⚠️ [Oklahoma LAN Tournament 4](2255940.md) — osu!standard｜報名已截止
