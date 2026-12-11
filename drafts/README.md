@@ -1,7 +1,9 @@
 # 待發送的貼文草稿
 
-共 69 筆（收錄 53／待確認 16）
+共 71 筆（收錄 55／待確認 16）
 
+- [Ephemeral Taiko Tournament](2270569.md) — osu!taiko｜報名開放中
+- [中文 友谊娱乐赛 Ledeau Cup S2](2270478.md) — osu!standard｜報名開放中
 - [Sentakki CHAMPiONS](2270071.md) — osu!standard｜報名開放中
 - [6 Digit European Cup 2027](2269416.md) — osu!standard｜報名開放中
 - [SMST 86](2268598.md) — osu!standard｜報名開放中
