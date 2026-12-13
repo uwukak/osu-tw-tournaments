@@ -1,12 +1,11 @@
 # 待發送的貼文草稿
 
-共 72 筆（收錄 55／待確認 17）
+共 71 筆（收錄 54／待確認 17）
 
 - [SMST 86](2270867.md) — osu!standard｜報名開放中
 - [Ephemeral Taiko Tournament](2270569.md) — osu!taiko｜報名開放中
 - [中文 友谊娱乐赛 Ledeau Cup S2](2270478.md) — osu!standard｜報名開放中
 - [6 Digit European Cup 2027](2269416.md) — osu!standard｜報名開放中
-- [SMST 86](2268598.md) — osu!standard｜報名開放中
 - [osu! Love Live! Tournament 3](2268527.md) — osu!standard｜報名開放中
 - [Nordic Winter Duels NORDICS ONLY](2268065.md) — osu!standard｜報名開放中
 - [4 Digit osu!mania World Cup 2027: The Last Calling](2266894.md) — osu!mania 4K｜報名開放中
@@ -55,6 +54,7 @@
 - ⚠️ [PIVO CUP 4 STAFF REG RU/ENG](2264129.md) — osu!standard｜報名狀態未標明
 - ⚠️ [Staff wanted Tournament 5 digits](2255550.md) — osu!standard｜報名狀態未標明
 - ⚠️ 🙋 [RE:Legacy Invitational 6WC Player Invitational Staff Registrations & Invites Closed](2250369.md) — osu!standard｜報名狀態未標明
+- [SMST 86](2268598.md) — osu!standard｜報名已截止
 - [SMST 86](2266686.md) — osu!standard｜報名已截止
 - [SMST 85](2264467.md) — osu!standard｜報名已截止
 - [SMST 85](2262425.md) — osu!standard｜報名已截止
@@ -67,7 +67,6 @@
 - [SMST 84](2254678.md) — osu!standard｜報名已截止
 - [Frost Night Cup](2252781.md) — osu!standard｜報名已截止
 - [SMST 84](2252361.md) — osu!standard｜報名已截止
-- [The Aphelion 2026](2249574.md) — osu!mania 4K｜表定已截止
 - ⚠️ [International Convert Cup 3](2267849.md) — osu!catch｜表定已截止
 - ⚠️ [Cyberoni's All-Star Americas Showdown 2](2267590.md) — osu!standard｜表定已截止
 - ⚠️ [HongLongCup-First voyage](2258972.md) — osu!standard｜報名已截止
