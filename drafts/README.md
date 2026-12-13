@@ -1,6 +1,6 @@
 # 待發送的貼文草稿
 
-共 71 筆（收錄 54／待確認 17）
+共 72 筆（收錄 54／待確認 18）
 
 - [SMST 86](2270867.md) — osu!standard｜報名開放中
 - [Ephemeral Taiko Tournament](2270569.md) — osu!taiko｜報名開放中
@@ -46,6 +46,7 @@
 - [European Bounty Hunters ~500€ pricepool](2253464.md) — osu!standard｜報名狀態未標明
 - [Kaga Sumire Championship](2250673.md) — osu!standard｜報名狀態未標明
 - [Fast Food Cup](2250321.md) — osu!standard｜報名狀態未標明
+- ⚠️ [Frostfire osu! LAN 2027](2271203.md) — osu!standard｜報名狀態未標明
 - ⚠️ [Lazer Community Showdown Draft Derby](2269079.md) — osu!standard｜報名狀態未標明
 - ⚠️ [osu! Emirates Cup 2027](2268483.md) — osu!standard｜報名狀態未標明
 - ⚠️ [any 5 digit 4k world cups or tournaments in general?](2268187.md) — osu!standard｜報名狀態未標明
