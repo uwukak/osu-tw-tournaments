@@ -1,7 +1,8 @@
 # 待發送的貼文草稿
 
-共 72 筆（收錄 54／待確認 18）
+共 74 筆（收錄 55／待確認 19）
 
+- [Bens' Exchange Program](2271368.md) — osu!standard｜報名開放中
 - [SMST 86](2270867.md) — osu!standard｜報名開放中
 - [Ephemeral Taiko Tournament](2270569.md) — osu!taiko｜報名開放中
 - [中文 友谊娱乐赛 Ledeau Cup S2](2270478.md) — osu!standard｜報名開放中
@@ -46,9 +47,9 @@
 - [European Bounty Hunters ~500€ pricepool](2253464.md) — osu!standard｜報名狀態未標明
 - [Kaga Sumire Championship](2250673.md) — osu!standard｜報名狀態未標明
 - [Fast Food Cup](2250321.md) — osu!standard｜報名狀態未標明
+- ⚠️ [112'nin Son Kiş Turnuvası](2271367.md) — osu!standard｜報名狀態未標明
 - ⚠️ [Frostfire osu! LAN 2027](2271203.md) — osu!standard｜報名狀態未標明
 - ⚠️ [Lazer Community Showdown Draft Derby](2269079.md) — osu!standard｜報名狀態未標明
-- ⚠️ [osu! Emirates Cup 2027](2268483.md) — osu!standard｜報名狀態未標明
 - ⚠️ [any 5 digit 4k world cups or tournaments in general?](2268187.md) — osu!standard｜報名狀態未標明
 - ⚠️ [Jeong's Asia Tournament](2267900.md) — osu!standard｜報名狀態未標明
 - ⚠️ [o!std Torneo Fugaz Argentino 8: Filler Episode TV Size Pools 2vs2 2 Divisiones](2266075.md) — osu!standard｜報名狀態未標明
@@ -68,6 +69,7 @@
 - [SMST 84](2254678.md) — osu!standard｜報名已截止
 - [Frost Night Cup](2252781.md) — osu!standard｜報名已截止
 - [SMST 84](2252361.md) — osu!standard｜報名已截止
+- ⚠️ [osu! Emirates Cup 2027](2268483.md) — osu!standard｜表定已截止
 - ⚠️ [International Convert Cup 3](2267849.md) — osu!catch｜表定已截止
 - ⚠️ [Cyberoni's All-Star Americas Showdown 2](2267590.md) — osu!standard｜表定已截止
 - ⚠️ [HongLongCup-First voyage](2258972.md) — osu!standard｜報名已截止
