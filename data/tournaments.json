@@ -1,9 +1,9 @@
 {
   "custom_draft_sha": {},
-  "dashboard_sha": "de697f53b2f82db960e93cfabdb7f962f63e7e2f86ec07a5daadfd2d05c5e2a0",
+  "dashboard_sha": "108c4cb6d5b326fa99c6d91f82527240766f2889de9c211068ca45fbbff523ce",
   "draft_baseline_topic_id": null,
-  "heartbeat_date": "2026-12-15",
-  "last_run_utc": "2026-12-15T15:49:35+00:00",
+  "heartbeat_date": "2026-12-16",
+  "last_run_utc": "2026-12-16T07:32:45+00:00",
   "schema_version": 1,
   "tournaments": {
     "2246109": {
@@ -3849,6 +3849,7 @@
       "mode_confidence": "high",
       "mode_label": "osu!standard",
       "name": "대한민국 지역대항전",
+      "off_listing_since": "2026-12-16T07:32:45+00:00",
       "posts": 3,
       "rank": null,
       "rank_compact": "",
@@ -3885,7 +3886,7 @@
       "is_staff_topic": false,
       "kind": "both",
       "last_reply_at": "2026-11-24T16:39:53Z",
-      "last_seen_utc": "2026-12-15T15:49:35+00:00",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -3907,7 +3908,7 @@
         "[STD][BR ONLY][OPEN RANK] FDC - FabrilGOAT Draft cup 2026 [PLAYERS REGS CLOSED][STAFF REGS OPEN]"
       ],
       "topic_id": 2263144,
-      "views": 1771
+      "views": 1785
     },
     "2263367": {
       "author": "Stofzoggoe",
@@ -3925,7 +3926,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-11-25T07:55:54Z",
-      "last_seen_utc": "2026-12-15T15:49:35+00:00",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -3952,7 +3953,7 @@
         "[STD] Schedule Hell 2 | 2v2 | #70,000 - #300,000 | International | [STAFF REGS OPEN]"
       ],
       "topic_id": 2263367,
-      "views": 3071
+      "views": 3127
     },
     "2263424": {
       "author": "Raine Shimizu",
@@ -4017,7 +4018,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-11-17T10:48:06Z",
-      "last_seen_utc": "2026-12-15T15:49:35+00:00",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -4041,7 +4042,7 @@
         "[STD][ITA ONLY]osu! MIR Cup (MIR) [1v1][OPEN RANK]"
       ],
       "topic_id": 2263425,
-      "views": 851
+      "views": 858
     },
     "2263795": {
       "author": "Lunexia",
@@ -4059,7 +4060,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-11-28T17:20:23Z",
-      "last_seen_utc": "2026-12-15T15:49:35+00:00",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -4087,7 +4088,7 @@
         "[STD] Staff Application | NGT5 | Non-Gimmick Tournament 5 | 110k - 999k | 2v2 (TS4)"
       ],
       "topic_id": 2263795,
-      "views": 1464
+      "views": 1479
     },
     "2263918": {
       "author": "PapitasTnT",
@@ -4104,7 +4105,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-03T01:24:24Z",
-      "last_seen_utc": "2026-12-15T15:49:35+00:00",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -4130,7 +4131,7 @@
         "[STD] Papitas Aura Cup | 1v1 | 10k-99,9k  | CL only  ( Regs Open )  ( Staff Regs Open )"
       ],
       "topic_id": 2263918,
-      "views": 2033
+      "views": 2049
     },
     "2264129": {
       "author": "Capricciosa",
@@ -4147,7 +4148,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-11-28T14:11:02Z",
-      "last_seen_utc": "2026-12-15T15:49:35+00:00",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -4168,7 +4169,7 @@
         "[STD] PIVO CUP 4 STAFF REG RU/ENG"
       ],
       "topic_id": 2264129,
-      "views": 1395
+      "views": 1407
     },
     "2264443": {
       "author": "kamalite",
@@ -4186,7 +4187,7 @@
       "is_staff_topic": false,
       "kind": "both",
       "last_reply_at": "2026-12-14T04:04:30Z",
-      "last_seen_utc": "2026-12-15T15:49:35+00:00",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -4214,7 +4215,7 @@
         "[STD] [PLAYER & STAFF SIGN-UPS OPEN] Baltic Duoiji [10k-99.9k BWS] | Duo Sign-ups | [TS4] [3V3]"
       ],
       "topic_id": 2264443,
-      "views": 1939
+      "views": 1971
     },
     "2264467": {
       "author": "Sinaeb",
@@ -4232,7 +4233,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-11-26T16:28:32Z",
-      "last_seen_utc": "2026-12-15T15:49:35+00:00",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -4257,7 +4258,7 @@
         "[STD]SMST 85 1-10K [Closed]"
       ],
       "topic_id": 2264467,
-      "views": 923
+      "views": 925
     },
     "2264580": {
       "author": "N3U_3WZ",
@@ -4275,7 +4276,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-06T02:42:01Z",
-      "last_seen_utc": "2026-12-15T15:49:35+00:00",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "low",
@@ -4299,7 +4300,7 @@
         "[O!M4K] TAL4K27 (1v1) FUN TOURNAMENT (STAFF REGS OPEN)"
       ],
       "topic_id": 2264580,
-      "views": 1522
+      "views": 1532
     },
     "2264912": {
       "author": "aero-",
@@ -4317,7 +4318,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-11-25T15:29:41Z",
-      "last_seen_utc": "2026-12-15T15:49:35+00:00",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
       "mania_keys": 4,
       "mode": "mania",
       "mode_confidence": "high",
@@ -4342,7 +4343,7 @@
         "[o!m 4K | 1v1 TS2 | STAFF REGS OPEN] Moon Cup"
       ],
       "topic_id": 2264912,
-      "views": 1870
+      "views": 1885
     },
     "2265535": {
       "author": "App 2",
@@ -4360,7 +4361,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-11-30T22:04:20Z",
-      "last_seen_utc": "2026-12-15T15:49:35+00:00",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -4388,7 +4389,7 @@
         "[STD] 5ac | 5 Digit Apple Cup | 10k - 99k | 2v2 TS3 | $500 prize pool"
       ],
       "topic_id": 2265535,
-      "views": 6245
+      "views": 6303
     },
     "2265716": {
       "author": "Koyanagi Kaho",
@@ -4406,7 +4407,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-15T06:36:28Z",
-      "last_seen_utc": "2026-12-15T15:49:35+00:00",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -4432,7 +4433,7 @@
         "[STD][6DCC] 6 DIGIT CRASHOUT CUP [1v1][100K-999K] REGS OPEN"
       ],
       "topic_id": 2265716,
-      "views": 3283
+      "views": 3355
     },
     "2266075": {
       "author": "THE IDOLMASTER",
@@ -4450,7 +4451,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-11-28T13:27:33Z",
-      "last_seen_utc": "2026-12-15T15:49:35+00:00",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -4471,7 +4472,7 @@
         "o!std | Torneo Fugaz Argentino 8: Filler Episode | TV Size Pools | 2vs2 | 2 Divisiones"
       ],
       "topic_id": 2266075,
-      "views": 1096
+      "views": 1102
     },
     "2266140": {
       "author": "G_W_F",
@@ -4489,7 +4490,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-11-27T14:24:19Z",
-      "last_seen_utc": "2026-12-15T15:49:35+00:00",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -4512,7 +4513,7 @@
         "[STD]TourDeMK CUP [2v2] REGS OPEN"
       ],
       "topic_id": 2266140,
-      "views": 1061
+      "views": 1070
     },
     "2266645": {
       "author": "Vela_12367",
@@ -4529,7 +4530,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-13T09:18:15Z",
-      "last_seen_utc": "2026-12-15T15:49:35+00:00",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -4555,7 +4556,7 @@
         "[STD | TS2 2vs2][MX ONLY] 6 Digits Mexican Blitz Tournament #2 Edición 100k-999k"
       ],
       "topic_id": 2266645,
-      "views": 513
+      "views": 523
     },
     "2266686": {
       "author": "Sinaeb",
@@ -4573,7 +4574,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-04T19:34:12Z",
-      "last_seen_utc": "2026-12-15T15:49:35+00:00",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -4598,7 +4599,7 @@
         "[STD]SMST 86 100K-Infinity [Closed]"
       ],
       "topic_id": 2266686,
-      "views": 1332
+      "views": 1337
     },
     "2266769": {
       "author": "Lunexia",
@@ -4616,7 +4617,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-08T18:12:42Z",
-      "last_seen_utc": "2026-12-15T15:49:35+00:00",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -4645,7 +4646,7 @@
         "[STD] ONGOING | OOPS! | Oops, All Lunexia! | #85,750 - 999K | 2v2 (TS14)"
       ],
       "topic_id": 2266769,
-      "views": 3758
+      "views": 3809
     },
     "2266894": {
       "author": "DannyPX",
@@ -4663,7 +4664,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-13T14:05:17Z",
-      "last_seen_utc": "2026-12-15T15:49:35+00:00",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
       "mania_keys": 4,
       "mode": "mania",
       "mode_confidence": "high",
@@ -4684,7 +4685,7 @@
         "[o!m 4K] 4 Digit osu!mania World Cup 2027: The Last Calling [Registrations Open]"
       ],
       "topic_id": 2266894,
-      "views": 2481
+      "views": 2533
     },
     "2267098": {
       "author": "nwd",
@@ -4702,7 +4703,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-06T18:37:50Z",
-      "last_seen_utc": "2026-12-15T15:49:35+00:00",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -4727,7 +4728,7 @@
         "[osu!std] miinr's rented tournament 4 | Open Rank, 1v1 (TS1)"
       ],
       "topic_id": 2267098,
-      "views": 2021
+      "views": 2065
     },
     "2267590": {
       "author": "CyberOni",
@@ -4745,7 +4746,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-11T07:17:33Z",
-      "last_seen_utc": "2026-12-15T15:49:35+00:00",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -4767,7 +4768,7 @@
         "[AMERICAS, STD, Open Rank] Cyberoni's All-Star Americas Showdown 2 [REGS OPEN]"
       ],
       "topic_id": 2267590,
-      "views": 2272
+      "views": 2305
     },
     "2267849": {
       "author": "Underscorebaka",
@@ -4785,7 +4786,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-05T17:58:46Z",
-      "last_seen_utc": "2026-12-15T15:49:35+00:00",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
       "mania_keys": null,
       "mode": "catch",
       "mode_confidence": "high",
@@ -4806,7 +4807,7 @@
         "[CTB] International Convert Cup 3"
       ],
       "topic_id": 2267849,
-      "views": 677
+      "views": 686
     },
     "2267850": {
       "author": "kimi321",
@@ -4824,7 +4825,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-12T22:43:25Z",
-      "last_seen_utc": "2026-12-15T15:49:35+00:00",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -4846,7 +4847,7 @@
         "[STD] Nordic & Baltic All-Stars (Signups open)"
       ],
       "topic_id": 2267850,
-      "views": 1215
+      "views": 1234
     },
     "2267900": {
       "author": "ronipan",
@@ -4864,7 +4865,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-10T22:06:15Z",
-      "last_seen_utc": "2026-12-15T15:49:35+00:00",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -4885,7 +4886,7 @@
         "[STD][SUIJI]Jeong's Asia Tournament | Open Rank"
       ],
       "topic_id": 2267900,
-      "views": 1375
+      "views": 1389
     },
     "2268044": {
       "author": "Pilot_BFFRI",
@@ -4902,7 +4903,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-09T05:50:42Z",
-      "last_seen_utc": "2026-12-15T15:49:35+00:00",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -4928,7 +4929,7 @@
         "[STD] osu!India Winter Tournament 2027 | 10k-99k | 100k+ | 1v1 | Registrations OPEN"
       ],
       "topic_id": 2268044,
-      "views": 1123
+      "views": 1140
     },
     "2268053": {
       "author": "Yoshi_green",
@@ -4945,7 +4946,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-09T23:36:01Z",
-      "last_seen_utc": "2026-12-15T15:49:35+00:00",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
       "mania_keys": null,
       "mode": "catch",
       "mode_confidence": "high",
@@ -4966,7 +4967,7 @@
         "[osu!catch] Canada Catch Cup 5 [Registrations open!]"
       ],
       "topic_id": 2268053,
-      "views": 368
+      "views": 377
     },
     "2268065": {
       "author": "Egg06",
@@ -4984,7 +4985,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-04T04:16:26Z",
-      "last_seen_utc": "2026-12-15T15:49:35+00:00",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -5010,7 +5011,7 @@
         "[STD] Nordic Winter Duels | 70k-999k | NORDICS ONLY | 1v1 [Regs Open]"
       ],
       "topic_id": 2268065,
-      "views": 607
+      "views": 621
     },
     "2268186": {
       "author": "KonKonKinakoN",
@@ -5027,7 +5028,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-07T06:44:54Z",
-      "last_seen_utc": "2026-12-15T15:49:35+00:00",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "low",
@@ -5052,7 +5053,7 @@
         "osu! Japan Tournament 2027 [2v2, Team size 2 / Open Rank / JP Captain required]"
       ],
       "topic_id": 2268186,
-      "views": 2689
+      "views": 2718
     },
     "2268187": {
       "author": "nyrohpi",
@@ -5070,7 +5071,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-06T12:09:05Z",
-      "last_seen_utc": "2026-12-15T15:49:35+00:00",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "low",
@@ -5091,7 +5092,7 @@
         "any 5 digit 4k world cups or tournaments in general?"
       ],
       "topic_id": 2268187,
-      "views": 499
+      "views": 510
     },
     "2268483": {
       "author": "lavash baby",
@@ -5109,7 +5110,7 @@
       "is_staff_topic": false,
       "kind": "both",
       "last_reply_at": "2026-12-10T04:16:13Z",
-      "last_seen_utc": "2026-12-15T15:49:35+00:00",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -5131,7 +5132,7 @@
         "[osu!std // UAE ONLY // LAN] osu! Emirates Cup 2027 (Player Regs closed, Staff Regs open)"
       ],
       "topic_id": 2268483,
-      "views": 623
+      "views": 631
     },
     "2268527": {
       "author": "Hinoshita Kaho",
@@ -5149,7 +5150,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-15T03:04:27Z",
-      "last_seen_utc": "2026-12-15T15:49:35+00:00",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -5175,7 +5176,7 @@
         "[REGS OPEN] osu! Love Live! Tournament 3 [STD, 10,000 - 99,999 BWS, 1v1]"
       ],
       "topic_id": 2268527,
-      "views": 1800
+      "views": 1866
     },
     "2268598": {
       "author": "Sinaeb",
@@ -5193,7 +5194,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-12T01:09:22Z",
-      "last_seen_utc": "2026-12-15T15:49:35+00:00",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -5218,7 +5219,7 @@
         "[STD]SMST 86 50K-100K [Closed]"
       ],
       "topic_id": 2268598,
-      "views": 881
+      "views": 900
     },
     "2268764": {
       "author": "Helyana",
@@ -5236,7 +5237,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-07T22:01:21Z",
-      "last_seen_utc": "2026-12-15T15:49:35+00:00",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -5264,7 +5265,7 @@
         "[STD] Che Sfondo Cup 2 | [Tech Tournament] | [2v2 TS3] | [#7,777-#77,777 BWS]"
       ],
       "topic_id": 2268764,
-      "views": 2425
+      "views": 2468
     },
     "2269079": {
       "author": "dGeist",
@@ -5282,7 +5283,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-09T10:52:31Z",
-      "last_seen_utc": "2026-12-15T15:49:35+00:00",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -5303,30 +5304,30 @@
         "[osu!lazer] Lazer Community Showdown Draft Derby (Looking for Staff)"
       ],
       "topic_id": 2269079,
-      "views": 797
+      "views": 815
     },
     "2269319": {
       "author": "Oceanus",
-      "body_css": "https://osu.ppy.sh/assets/css/app.f93ad52e.css",
+      "body_css": "https://osu.ppy.sh/assets/css/app.de38b9f1.css",
       "body_html": "<div class=\"bbcode\">wip</div>",
       "created_at": null,
       "deadline_iso": null,
       "deadline_raw": null,
       "decision": "exclude",
-      "details_fetched_at": "2026-12-06T19:25:04+00:00",
+      "details_fetched_at": "2026-12-16T07:32:45+00:00",
       "discord": null,
       "excerpt": "wip",
       "first_seen_utc": "2026-12-06T19:25:04+00:00",
       "is_staff_topic": false,
       "kind": "player",
-      "last_reply_at": "2026-12-13T07:20:26Z",
-      "last_seen_utc": "2026-12-15T15:49:35+00:00",
+      "last_reply_at": "2026-12-16T07:19:45Z",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
       "mania_keys": 4,
       "mode": "mania",
       "mode_confidence": "high",
       "mode_label": "osu!mania 4K",
       "name": "Korean Extraterrestrials Tournament 3 / ~",
-      "posts": 14,
+      "posts": 15,
       "rank": [
         2027,
         7
@@ -5344,7 +5345,7 @@
         "[KR] | [o!m 4k] | Korean Extraterrestrials Tournament 3 / 2027-7 ~"
       ],
       "topic_id": 2269319,
-      "views": 525
+      "views": 540
     },
     "2269416": {
       "author": "Zixx4",
@@ -5361,7 +5362,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-14T21:05:35Z",
-      "last_seen_utc": "2026-12-15T15:49:35+00:00",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -5385,7 +5386,7 @@
         "[STD] 6 Digit European Cup 2027 | 100k-999k | REGS OPEN"
       ],
       "topic_id": 2269416,
-      "views": 2513
+      "views": 2632
     },
     "2270071": {
       "author": "ziv_vy",
@@ -5403,7 +5404,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-13T09:53:51Z",
-      "last_seen_utc": "2026-12-15T15:49:35+00:00",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "low",
@@ -5426,7 +5427,7 @@
         "[stki] Sentakki CHAMPiONS | Open Rank | Regs OPEN!!"
       ],
       "topic_id": 2270071,
-      "views": 1086
+      "views": 1119
     },
     "2270094": {
       "author": "Chonker",
@@ -5443,7 +5444,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-10T21:12:30Z",
-      "last_seen_utc": "2026-12-15T15:49:35+00:00",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -5466,7 +5467,7 @@
         "[std] osu! Argentina Tournament 2026 | Open Rank | 1v1"
       ],
       "topic_id": 2270094,
-      "views": 444
+      "views": 462
     },
     "2270478": {
       "author": "Kieost",
@@ -5484,7 +5485,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-11T00:46:51Z",
-      "last_seen_utc": "2026-12-15T15:49:35+00:00",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -5510,7 +5511,7 @@
         "[STD][Open Rank 4v4][ScoreV2][6.4-7.0*][分数倍率][Draft] 中文 | 友谊娱乐赛 | Ledeau Cup S2 (Staff Reg Open)"
       ],
       "topic_id": 2270478,
-      "views": 577
+      "views": 598
     },
     "2270569": {
       "author": "Escocyan",
@@ -5528,7 +5529,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-11T00:46:29Z",
-      "last_seen_utc": "2026-12-15T15:49:35+00:00",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
       "mania_keys": null,
       "mode": "taiko",
       "mode_confidence": "high",
@@ -5551,7 +5552,7 @@
         "[Taiko, Open-Rank, 1v1] Ephemeral Taiko Tournament"
       ],
       "topic_id": 2270569,
-      "views": 297
+      "views": 314
     },
     "2270775": {
       "author": "lofkesHAHA",
@@ -5568,7 +5569,7 @@
       "is_staff_topic": false,
       "kind": "both",
       "last_reply_at": "2026-12-13T15:28:56Z",
-      "last_seen_utc": "2026-12-15T15:49:35+00:00",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -5589,7 +5590,7 @@
         "[STD] Bloom Dushevno Tournament | Open Rank | Russian Speaking Only [PLAYER & STAFF REGS OPEN]"
       ],
       "topic_id": 2270775,
-      "views": 893
+      "views": 937
     },
     "2270867": {
       "author": "Sinaeb",
@@ -5606,14 +5607,14 @@
       "first_seen_utc": "2026-12-12T08:53:12+00:00",
       "is_staff_topic": false,
       "kind": "player",
-      "last_reply_at": "2026-12-15T05:20:02Z",
-      "last_seen_utc": "2026-12-15T15:49:35+00:00",
+      "last_reply_at": "2026-12-15T17:58:47Z",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
       "mode_label": "osu!standard",
       "name": "SMST 86",
-      "posts": 14,
+      "posts": 15,
       "rank": [
         10000,
         50000
@@ -5631,7 +5632,7 @@
         "[STD]SMST 86 10K-50K [Open]"
       ],
       "topic_id": 2270867,
-      "views": 345
+      "views": 396
     },
     "2271203": {
       "author": "Gordon",
@@ -5648,14 +5649,14 @@
       "first_seen_utc": "2026-12-13T13:57:52+00:00",
       "is_staff_topic": false,
       "kind": "player",
-      "last_reply_at": "2026-12-15T12:06:27Z",
-      "last_seen_utc": "2026-12-15T15:49:35+00:00",
+      "last_reply_at": "2026-12-15T22:22:16Z",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "low",
       "mode_label": "osu!standard",
       "name": "Frostfire osu! LAN 2027",
-      "posts": 8,
+      "posts": 10,
       "rank": null,
       "rank_compact": "",
       "rank_full": "",
@@ -5670,7 +5671,7 @@
         "Frostfire osu! LAN 2027"
       ],
       "topic_id": 2271203,
-      "views": 468
+      "views": 558
     },
     "2271360": {
       "author": "yuizinho",
@@ -5686,14 +5687,14 @@
       "first_seen_utc": "2026-12-15T15:49:35+00:00",
       "is_staff_topic": false,
       "kind": "player",
-      "last_reply_at": "2026-12-13T15:49:45Z",
-      "last_seen_utc": "2026-12-15T15:49:35+00:00",
+      "last_reply_at": "2026-12-16T07:02:46Z",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
       "mode_label": "osu!standard",
       "name": "2 Edição do Torneio Osu! BR / Random Teams",
-      "posts": 1,
+      "posts": 3,
       "rank": [
         1000,
         90000
@@ -5713,7 +5714,7 @@
         "[STD] [BR] [3v3] 2 Edição do Torneio Osu! BR | 1k–90k / 90k–500k | Random Teams | REGS OPEN"
       ],
       "topic_id": 2271360,
-      "views": 104
+      "views": 160
     },
     "2271367": {
       "author": "112servis",
@@ -5731,7 +5732,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-13T16:32:24Z",
-      "last_seen_utc": "2026-12-15T15:49:35+00:00",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -5752,7 +5753,7 @@
         "[TR/STD] 112'nin Son Kiş Turnuvası [Kayıtlar Acık]"
       ],
       "topic_id": 2271367,
-      "views": 274
+      "views": 295
     },
     "2271368": {
       "author": "AliceMargatroid",
@@ -5770,7 +5771,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-13T16:32:09Z",
-      "last_seen_utc": "2026-12-15T15:49:35+00:00",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -5798,7 +5799,7 @@
         "[STD][PH/SG/AU/JP] Bens' Exchange Program | 10k - 99.9k | 2v2 TS2 | Player Registrations Open!"
       ],
       "topic_id": 2271368,
-      "views": 934
+      "views": 984
     },
     "2271675": {
       "author": "Arcueid",
@@ -5815,7 +5816,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-14T20:58:49Z",
-      "last_seen_utc": "2026-12-15T15:49:35+00:00",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -5841,7 +5842,7 @@
         "[STD][1v1][ITA ONLY] 5 Digit Italian Cup 2027 | [10k - 99,999 NO BWS]"
       ],
       "topic_id": 2271675,
-      "views": 192
+      "views": 217
     },
     "2271714": {
       "author": "Underscorebaka",
@@ -5859,7 +5860,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-14T20:57:42Z",
-      "last_seen_utc": "2026-12-15T15:49:35+00:00",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
       "mania_keys": null,
       "mode": "catch",
       "mode_confidence": "high",
@@ -5880,7 +5881,7 @@
         "[CTB] Catch Carnelian | osu!lazer ranked play tournament."
       ],
       "topic_id": 2271714,
-      "views": 174
+      "views": 212
     },
     "2271936": {
       "author": "airiest",
@@ -5897,14 +5898,14 @@
       "first_seen_utc": "2026-12-15T15:49:35+00:00",
       "is_staff_topic": false,
       "kind": "player",
-      "last_reply_at": "2026-12-15T14:28:36Z",
-      "last_seen_utc": "2026-12-15T15:49:35+00:00",
+      "last_reply_at": "2026-12-16T00:39:10Z",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
       "mode_label": "osu!standard",
       "name": "the wuaffle house REGS &",
-      "posts": 3,
+      "posts": 7,
       "rank": [
         500,
         null
@@ -5924,7 +5925,7 @@
         "[STD][NA ONLY] the wuaffle house [1v1][500-inf] REGS & STAFF REGS OPEN"
       ],
       "topic_id": 2271936,
-      "views": 62
+      "views": 330
     },
     "2271985": {
       "author": "AndrewAndik",
@@ -5933,7 +5934,7 @@
       "created_at": null,
       "deadline_iso": null,
       "deadline_raw": null,
-      "decision": "include",
+      "decision": "exclude",
       "details_fetched_at": "2026-12-15T15:49:35+00:00",
       "discord": "https://discord.gg/KZZHXUR2V",
       "draft_sha": "de650aa16b5de251a7c070361c46a123e7e1214adec83aaf18c9ec7937b38373",
@@ -5941,34 +5942,77 @@
       "first_seen_utc": "2026-12-15T15:49:35+00:00",
       "is_staff_topic": false,
       "kind": "player",
-      "last_reply_at": "2026-12-15T15:02:33Z",
-      "last_seen_utc": "2026-12-15T15:49:35+00:00",
+      "last_reply_at": "2026-12-16T07:31:47Z",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
       "mode_label": "osu!standard",
       "name": "ORSC! 2026/2027",
-      "posts": 1,
+      "posts": 6,
       "rank": [
         5000,
         999000
       ],
       "rank_compact": "5K–999K",
       "rank_full": "5,000 – 999,000",
-      "reason": "no-region",
+      "reason": "language-gate",
       "signup_form": "https://docs.google.com/spreadsheets/d/10oOndAW7bLuaAfyC6ll0j3XPBmeA9g-nH7LOPT-8vk8/edit?gid=0#gid=0",
       "status": "open",
       "stream": "https://www.twitch.tv/andrewandik",
       "team_sizes": [],
       "teams": [
-        "1v1"
+        "2v2"
       ],
-      "title": "[STD] ORSC! 2026/2027 [1v1][5k-999k] REGS OPEN",
+      "title": "[STD][RU-speaking] ORSC! (Fun cup) 2026/2027 [2v2][5k-999k] REGS OPEN",
       "title_history": [
-        "[STD] ORSC! 2026/2027 [1v1][5k-999k] REGS OPEN"
+        "[STD] ORSC! 2026/2027 [1v1][5k-999k] REGS OPEN",
+        "[STD][RU-speaking] ORSC! (Fun cup) 2026/2027 [2v2][5k-999k] REGS OPEN"
       ],
       "topic_id": 2271985,
-      "views": 28
+      "views": 204
+    },
+    "2272072": {
+      "author": "im bad yey",
+      "body_css": "https://osu.ppy.sh/assets/css/app.de38b9f1.css",
+      "body_html": "<div class=\"bbcode\"><div class=\"bbcode__align-centre\"><span style=\"font-size:200%\"><strong><span style=\"color:#6b63a9\">welcome to moosu!winter summit 2027!</span></strong></span><br/><br/></div><div class=\"well\"><div class=\"bbcode__align-centre\"><strong><span style=\"font-size:120%\"><span style=\"color:#96a4d1\">Main Sheet (WIP)</span> | <a href=\"https://forms.gle/c5CiGwTA5tjw9mzM7\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#96a4d1\">Player Signups</span></a></span></strong><strong><span style=\"font-size:120%\"> | </span></strong><strong><span style=\"font-size:120%\"><a href=\"https://forms.gle/nj4eygQaf7SF83Xn9\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#96a4d1\">Staff Signups</span></a></span></strong><strong><span style=\"font-size:120%\"> | </span></strong><strong><span style=\"font-size:120%\"><a href=\"https://discord.gg/qU3hwV5aZ6\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#96a4d1\">Discord</span></a></span></strong><strong><span style=\"font-size:120%\"> | </span></strong><strong><span style=\"font-size:120%\"><a href=\"https://www.twitch.tv/rhythmgamesucd\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#96a4d1\">Twitch</span></a></span></strong><br/></div></div><br/><div class=\"bbcode__align-centre\"><span style=\"font-size:200%\"><strong><span style=\"color:#6b63a9\">General Info</span></strong></span><br/><br/></div><div class=\"well\"><span style=\"color:#94bfdf\">moosu!winter summit</span> is an <span style=\"color:#94bfdf\">osu!mania tournament</span> (badge pending) taking place at the <span style=\"color:#94bfdf\">University of California, Davis</span>! It is run by the <span style=\"color:#94bfdf\">Rhythm Games Club @ UC Davis</span>, featuring hosts <span style=\"color:#94bfdf\">awd_awd, jzky, and im bad yey</span>. <br/><br/>This event is taking place on <span style=\"color:#94bfdf\">Sunday, January 17th 2027</span>! There’s plenty of outlets, desk space, projectors, and whiteboards we’ll be using for our LAN!<br/><br/>This is an <span style=\"color:#94bfdf\">in-person BYOC</span> (so make sure to bring everything you need for setup! (<strong>charger, power strips, wifi antenna, internet adapter, HDMI / DP cable, etc. </strong>) The school provides WiFi through the eduroam network and guest WiFi. As of right now <strong>there is no ethernet access</strong>. (any network / hardware concerns? let us know!)<br/><br/>We'll be streaming this LAN on our twitch! <span style=\"color:#94bfdf\">twitch.tv/rhythmgamesucd</span>!<br/><br/>Interested in going? <span style=\"color:#94bfdf\">Join our Discord server</span>!<br/><br/>See our previous LANs here: <a href=\"https://osu.ppy.sh/community/forums/topics/2244937?n=1\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#94bfdf\"><strong>moosu!fall harvest 2026</strong></span></a>, <a href=\"https://osu.ppy.sh/community/forums/topics/2202359?n=1\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#94bfdf\"><strong>moosu!spring slop 2026</strong></span></a>, <a href=\"https://osu.ppy.sh/community/forums/topics/2162272?n=1\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#94bfdf\"><strong>moosu!winter 2026</strong></span></a></div><br/><div class=\"bbcode__align-centre\"><span style=\"font-size:200%\"><strong><span style=\"color:#6b63a9\">Parking / Venue / Food</span></strong></span><br/><br/></div><div class=\"well\"><span style=\"color:#94bfdf\"><strong>Date:</strong></span> Sunday, January 17, 2027 (1/17/2027)<br/><span style=\"color:#94bfdf\"><strong>Venue:</strong></span> Teaching and Learning Center Room 2215 at UC Davis, California (<span style=\"color:#9fc5e8\">marked in blue</span>)<br/><span style=\"color:#94bfdf\"><strong>Parking:</strong></span> Pavilion Structure, or Lot 41 (Address: 2 Dairy Rd, Davis, CA 95616) (<span style=\"color:#ea9999\">marked in red</span>)<br/><span style=\"color:#94bfdf\"><strong>Food:</strong></span> We’ll have snacks during lunch at 1:30PM - 2:30PM. After we wrap up at 8PM - 9PM, we’ll head to downtown Davis for dinner! <br/><br/><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/e616a2a69ff2bb606b3282bae37e23c49f1c5d53/68747470733a2f2f692e6962622e636f2f5a7a4c34515048372f7563646d6170736d616c6c2e706e67\" style=\"aspect-ratio:1.5146;width:468px\"/><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/da7040ca271489cf9f22a3469ecdda01aa2b8691/68747470733a2f2f692e6962622e636f2f524758476a5030422f746c63726f6f6d736d616c6c2e706e67\" style=\"aspect-ratio:1.3346;width:363px\"/></div><br/><div class=\"bbcode__align-centre\"><span style=\"font-size:200%\"><strong><span style=\"color:#6b63a9\">Schedule</span></strong></span><br/><br/></div><div class=\"well\"><strong><span style=\"color:#94bfdf\">(Times below in PDT/PST)</span></strong> <br/><strong><span style=\"color:#94bfdf\">Signups:</span></strong> December 15th - December 31st (11:59PM PST)<br/><strong><span style=\"color:#94bfdf\">Screening:</span></strong> January 1st - January 12th<br/><strong><span style=\"color:#94bfdf\">Qualifiers:</span></strong> January 4th - January 15th (11:59PM PST)<br/><strong><span style=\"color:#94bfdf\">LAN:</span></strong> January 17th<br/><br/><div class=\"bbcode__align-centre\"><strong><span style=\"color:#94bfdf\"><span style=\"font-size:150%\">LAN Schedule: January 17th, 2027</span></span></strong><br/></div><strong><span style=\"color:#94bfdf\">(Times below in PST)</span></strong> <br/><strong><span style=\"color:#94bfdf\">Important Times</span></strong><br/><ol class=\"unordered\"><li><strong>8:30 AM:</strong> Doors open (Try to arrive early for check-in and setup)</li><li><strong>10:00 AM:</strong> Matches start (starting Quarterfinals)</li><li><strong>1:30 PM:</strong> Lunch (group picture and food!)</li><li><strong>2:30 PM:</strong> Matches resume (starting Finals)</li><li><strong>8:30 PM:</strong> Wrapping up</li><li><strong>9:00 PM:</strong> Dinner (trip to downtown Davis)</li></ol><strong><span style=\"color:#94bfdf\">Tentative Match Schedule</span></strong><br/><ol class=\"unordered\"><li><strong>10:00 AM:</strong> Quarterfinals (bo7)</li><li><strong>11:30 AM:</strong> Winners + Losers Semifinals (bo7)</li><li><strong>1:30 PM:</strong> Lunch</li><li><strong>2:30 PM:</strong> Losers Finals (bo9)</li><li><strong>3:30 PM:</strong> Winners Finals (bo9)</li><li><strong>4:30 PM:</strong> Losers Grand Finals (bo11)</li><li><strong>5:45 PM:</strong> Break</li><li><strong>6:00PM:</strong> Grand Finals (bo11)</li><li><strong>7:15PM:</strong> Grand Finals Reset (bo11)</li></ol>You can find our live broadcast on <span style=\"color:#94bfdf\">twitch.tv/rhythmgamesucd!</span></div><br/><div class=\"bbcode__align-centre\"><span style=\"font-size:200%\"><strong><span style=\"color:#6b63a9\">Prizes</span></strong></span><br/><br/></div><div class=\"well\"><span style=\"font-size:150%\"><strong><span style=\"color:#ffd700\">1st Place</span></strong></span><br/><ol class=\"unordered\"><li>Badge (Pending) + $40 + Plushie + Miku Figurine + RGC shirt</li></ol><span style=\"font-size:150%\"><strong><span style=\"color:#c0c0c0\">2nd Place</span></strong></span><br/><ol class=\"unordered\"><li>$20 + Plushie + RGC shirt</li></ol><span style=\"font-size:150%\"><strong><span style=\"color:#cd7f32\">3rd Place</span></strong></span><br/><ol class=\"unordered\"><li>$10 + Plushie + RGC shirt</li></ol><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/dfe07759f3f69015ee1622b3c196629473c5b293/68747470733a2f2f692e6962622e636f2f73707678545962632f7563647267637368697274736d616c6c2e706e67\" style=\"aspect-ratio:1.2409;width:407px\"/><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/ad52dda16f9b14bcc712e6dcf65865c8dfc35b83/68747470733a2f2f692e6962622e636f2f356763364474324e2f756364706c757368736d616c6c2e706e67\" style=\"aspect-ratio:1.33;width:403px\"/><br/><div class=\"bbcode__align-centre\">Plushie TBD…</div></div><br/><br/><br/><div class=\"bbcode__align-centre\"><span style=\"font-size:200%\"><strong><span style=\"color:#6b63a9\">Rules</span></strong></span><br/><br/></div><div class=\"well\"><span style=\"font-size:150%\"><strong><span style=\"color:#94bfdf\">General</span></strong></span><br/><ol class=\"unordered\"><li>Player Global Rank must be between 1 - 40,000 by the end of the signup period. No <a href=\"https://osu.ppy.sh/wiki/en/Tournaments/Badge-weighted_seeding\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">BWS</a> will be applied.</li><li>Players must be physically present at the LAN venue during the bracket stages (January 17th).</li><li>Players must bring and play on their own setup OR have a setup provided by a non-participant at the LAN. This is to ensure synchronous play in each bracket stage.</li></ol><span style=\"font-size:150%\"><strong><span style=\"color:#94bfdf\">Qualifier Procedure</span></strong></span><br/><ol class=\"unordered\"><li>Lobbies will be played on the osu!stable client with ScoreV2 and NF enabled on all maps.</li><li>Players will be notified on Discord 15 minutes before their lobby and will be sent invites by a Referee 5 minutes before the lobby time.</li><li>Lobbies will start 5 minutes after the scheduled time or when all scheduled players have joined.</li><li>Maps will be played in order listed on the spreadsheet.</li><li>There will be a 90 second timer between maps.</li><li>If a player disconnects, they will be allowed to replay the map at the end of the lobby.</li><li>Custom lobbies can be requested if necessary.</li><li>Ping @Referee role in Discord if you do not have a referee for your match and it is within 10 minutes of your scheduled lobby.</li></ol><span style=\"font-size:150%\"><strong><span style=\"color:#94bfdf\">Match Procedure</span></strong></span><br/><ol class=\"unordered\"><li>Matches will be played on the osu!stable client with ScoreV2 and NF enabled on all maps.</li><li>Players will be notified on Discord 15 minutes before their match and will be sent invites by a Referee 5 minutes before the match time.</li><li>There will be no warmups in the lobby.</li><li>If a player shows up 5 minutes late to the scheduled match, they will lose their roll. After 10 minutes, the player in the lobby will win by default.</li><li>Players will roll for picks and bans at the start of the match.</li><li>The winner of the roll will determine either the pick or ban order, while the loser will determine the remaining order.</li><li>Double picking is allowed.</li><li>For disconnections or technical issues, an abort can be called if it occurred within the first 30 seconds of the map. This can only happen once per match.</li><li>Players will have 60 seconds for picks and bans</li><li>Players are allowed one 2-minute timeout for each match.</li><li>Ping @Referee role in Discord if you do not have a referee for your match and it is within 10 minutes of your scheduled lobby.</li></ol></div><br/><div class=\"bbcode__align-centre\"><span style=\"font-size:200%\"><strong><span style=\"color:#6b63a9\">Pool</span></strong></span><br/><br/></div><div class=\"well\"><strong>Qualifiers map pool</strong> will be released <span style=\"color:#94bfdf\">after signups end</span> on <strong>January 1st</strong> <br/><strong>LAN mappools</strong> to be announced <span style=\"color:#94bfdf\">sometime during quals</span> <strong>(January 4th - January 15th)</strong><br/><br/><span style=\"color:#ffffff\"><strong>Qualifiers: &lt;~4.1* </strong></span><br/><ol class=\"unordered\"><li>| <span style=\"color:#3477eb\"><strong>2 RC</strong></span> | <span style=\"color:#ebae34\"><strong>1 LN</strong></span> | <span style=\"color:#eb3a34\"><strong>1 HB</strong></span> |</li></ol><span style=\"color:#ffffff\"><strong>Quarterfinals + Semifinals: 4.3* </strong></span><br/><ol class=\"unordered\"><li>| <span style=\"color:#3477eb\"><strong>5 RC</strong></span> | <span style=\"color:#ebae34\"><strong>2 LN</strong></span> | <span style=\"color:#eb3a34\"><strong>2 HB</strong></span> | <span style=\"color:#62635a\"><strong>1 TB</strong></span> | <strong>Best of 7</strong> | <strong>1 Ban</strong></li></ol><span style=\"color:#ffffff\"><strong>Finals: 4.7* </strong></span><br/><ol class=\"unordered\"><li>| <span style=\"color:#3477eb\"><strong>6 RC</strong></span> | <span style=\"color:#ebae34\"><strong>3 LN</strong></span> | <span style=\"color:#eb3a34\"><strong>3 HB</strong></span> | <span style=\"color:#62635a\"><strong>1 TB</strong></span> | <strong>Best of 9</strong> | <strong>1 Ban</strong></li></ol><span style=\"color:#ffffff\"><strong>Grand Finals: 5*</strong></span><br/><ol class=\"unordered\"><li>| <span style=\"color:#3477eb\"><strong>7 RC</strong></span> | <span style=\"color:#ebae34\"><strong>4 LN</strong></span> | <span style=\"color:#eb3a34\"><strong>4 HB</strong></span> | <span style=\"color:#62635a\"><strong>1 TB</strong></span> | <strong>Best of 11</strong> | <strong>1 Ban</strong></li></ol></div><br/><div class=\"bbcode__align-centre\"><span style=\"font-size:200%\"><strong><span style=\"color:#6b63a9\">Staff</span></strong></span><br/><br/></div><div class=\"well\"><div class=\"bbcode__align-centre\"><strong><span style=\"color:#ea9999\">Hosts:</span></strong> <img alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/6ea6e7ba81afb6d4a9723e032e775dd9a498564f/68747470733a2f2f72657a7a76792e6769746875622e696f2f6f7375776d652f6173736574732f636f756e74726965732f6e65772f75732e737667\"/> <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/17502109\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">awd_awd</a>, <img alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/6ea6e7ba81afb6d4a9723e032e775dd9a498564f/68747470733a2f2f72657a7a76792e6769746875622e696f2f6f7375776d652f6173736574732f636f756e74726965732f6e65772f75732e737667\"/> <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/11986470\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">jzky</a>, <img alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/6ea6e7ba81afb6d4a9723e032e775dd9a498564f/68747470733a2f2f72657a7a76792e6769746875622e696f2f6f7375776d652f6173736574732f636f756e74726965732f6e65772f75732e737667\"/> <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/26876385\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">im bad yey</a><br/></div><div class=\"bbcode__align-centre\"><strong><span style=\"color:#f7ff8f\">Poolers:</span></strong> <img alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/6ea6e7ba81afb6d4a9723e032e775dd9a498564f/68747470733a2f2f72657a7a76792e6769746875622e696f2f6f7375776d652f6173736574732f636f756e74726965732f6e65772f75732e737667\"/> <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/17502109\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">awd_awd</a>, <img alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/6ea6e7ba81afb6d4a9723e032e775dd9a498564f/68747470733a2f2f72657a7a76792e6769746875622e696f2f6f7375776d652f6173736574732f636f756e74726965732f6e65772f75732e737667\"/> <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/26876385\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">im bad yey</a>, <img alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/6ea6e7ba81afb6d4a9723e032e775dd9a498564f/68747470733a2f2f72657a7a76792e6769746875622e696f2f6f7375776d652f6173736574732f636f756e74726965732f6e65772f75732e737667\"/> <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/30636973\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">frosty_eiko</a><br/></div><div class=\"bbcode__align-centre\"><strong><span style=\"color:#f4cccc\">Playtesters:</span></strong><span style=\"color:#f4cccc\"> </span><img alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/6ea6e7ba81afb6d4a9723e032e775dd9a498564f/68747470733a2f2f72657a7a76792e6769746875622e696f2f6f7375776d652f6173736574732f636f756e74726965732f6e65772f75732e737667\"/> <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/7190673\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">HimeWoo</a>, <img alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/6ea6e7ba81afb6d4a9723e032e775dd9a498564f/68747470733a2f2f72657a7a76792e6769746875622e696f2f6f7375776d652f6173736574732f636f756e74726965732f6e65772f75732e737667\"/> <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/12044274\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Totonori</a>, <img alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/6ea6e7ba81afb6d4a9723e032e775dd9a498564f/68747470733a2f2f72657a7a76792e6769746875622e696f2f6f7375776d652f6173736574732f636f756e74726965732f6e65772f75732e737667\"/> <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/10629473\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">cow</a>, <img alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/6ea6e7ba81afb6d4a9723e032e775dd9a498564f/68747470733a2f2f72657a7a76792e6769746875622e696f2f6f7375776d652f6173736574732f636f756e74726965732f6e65772f75732e737667\"/> <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/17502109\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">awd_awd</a>, <img alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/6ea6e7ba81afb6d4a9723e032e775dd9a498564f/68747470733a2f2f72657a7a76792e6769746875622e696f2f6f7375776d652f6173736574732f636f756e74726965732f6e65772f75732e737667\"/> <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/26876385\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">im bad yey</a>, <img alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/6ea6e7ba81afb6d4a9723e032e775dd9a498564f/68747470733a2f2f72657a7a76792e6769746875622e696f2f6f7375776d652f6173736574732f636f756e74726965732f6e65772f75732e737667\"/> <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/30636973\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">frosty_eiko</a><br/><strong><span style=\"color:#d9d2e9\">Referees:</span></strong> (we need referees.)<br/><strong><span style=\"color:#ffba70\">Mapper: </span></strong><img alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/6ea6e7ba81afb6d4a9723e032e775dd9a498564f/68747470733a2f2f72657a7a76792e6769746875622e696f2f6f7375776d652f6173736574732f636f756e74726965732f6e65772f75732e737667\"/> <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/24152054\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">My Angel Hu Tao</a><br/></div><div class=\"bbcode__align-centre\"><strong><span style=\"color:#d9ead3\">Streamers/Commentators: </span></strong><img alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/6ea6e7ba81afb6d4a9723e032e775dd9a498564f/68747470733a2f2f72657a7a76792e6769746875622e696f2f6f7375776d652f6173736574732f636f756e74726965732f6e65772f75732e737667\"/> <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/11986470\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">jzky</a>, <img alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/6ea6e7ba81afb6d4a9723e032e775dd9a498564f/68747470733a2f2f72657a7a76792e6769746875622e696f2f6f7375776d652f6173736574732f636f756e74726965732f6e65772f75732e737667\"/> <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/17502109\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">awd_awd</a><br/></div><div class=\"bbcode__align-centre\"><strong><span style=\"color:#fff2cc\">Graphics:</span></strong> <img alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/6ea6e7ba81afb6d4a9723e032e775dd9a498564f/68747470733a2f2f72657a7a76792e6769746875622e696f2f6f7375776d652f6173736574732f636f756e74726965732f6e65772f75732e737667\"/> <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/10338867\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">parfaitprism</a>, <img alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/6ea6e7ba81afb6d4a9723e032e775dd9a498564f/68747470733a2f2f72657a7a76792e6769746875622e696f2f6f7375776d652f6173736574732f636f756e74726965732f6e65772f75732e737667\"/> <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/8846050\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">idosu</a>, <img alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/6ea6e7ba81afb6d4a9723e032e775dd9a498564f/68747470733a2f2f72657a7a76792e6769746875622e696f2f6f7375776d652f6173736574732f636f756e74726965732f6e65772f75732e737667\"/> <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/17489215\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">WatermelonA1</a>, <img alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/6ea6e7ba81afb6d4a9723e032e775dd9a498564f/68747470733a2f2f72657a7a76792e6769746875622e696f2f6f7375776d652f6173736574732f636f756e74726965732f6e65772f75732e737667\"/> <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/11986470\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">jzky</a>, <img alt=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/6ea6e7ba81afb6d4a9723e032e775dd9a498564f/68747470733a2f2f72657a7a76792e6769746875622e696f2f6f7375776d652f6173736574732f636f756e74726965732f6e65772f75732e737667\"/> @_.kite <br/></div></div><br/><strong><span style=\"color:#6b63a9\">Report Form</span></strong><br/><br/><div class=\"well\">Report form: <a href=\"https://tcomm.hivie.tn/reports/create\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"></a><a href=\"https://tcomm.hivie.tn/reports/create\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">https://tcomm.hivie.tn/reports/create</a></div><br/><strong><span style=\"color:#6b63a9\">Changelog</span></strong><br/><br/><div class=\"well\">nothing for now...</div></div>",
+      "created_at": null,
+      "deadline_iso": null,
+      "deadline_raw": "Signups: December 15th - December 31st (11:59PM PST) Screening: January 1st - January 12th Qualifiers: January 4th - January 15th (11:59PM PST) LAN: January 17th LAN Sch",
+      "decision": "review",
+      "details_fetched_at": "2026-12-16T07:32:45+00:00",
+      "discord": "https://discord.gg/qU3hwV5aZ6",
+      "draft_sha": "115641b85f635a795bab486e94710e3ba34a773bedebdd6f6b634c2fb0bf76b8",
+      "excerpt": "welcome to moosu!winter summit 2027! Main Sheet (WIP) | Player Signups | Staff Signups | Discord | Twitch General Info moosu!winter summit is an osu!mania tournament (badge…",
+      "first_seen_utc": "2026-12-16T07:32:45+00:00",
+      "is_staff_topic": false,
+      "kind": "both",
+      "last_reply_at": "2026-12-15T23:59:29Z",
+      "last_seen_utc": "2026-12-16T07:32:45+00:00",
+      "mania_keys": 4,
+      "mode": "mania",
+      "mode_confidence": "high",
+      "mode_label": "osu!mania 4K",
+      "name": "moosu!winter summit 2027",
+      "posts": 8,
+      "rank": [
+        1,
+        40000
+      ],
+      "rank_compact": "1–40K",
+      "rank_full": "1 – 40,000",
+      "reason": "lan",
+      "signup_form": "https://forms.gle/c5CiGwTA5tjw9mzM7",
+      "status": "open",
+      "stream": "https://www.twitch.tv/rhythmgamesucd",
+      "team_sizes": [],
+      "teams": [],
+      "title": "[o!m 4k, 1-40000, California LAN] moosu!winter summit 2027 [Player + Staff REGS OPEN]",
+      "title_history": [
+        "[o!m 4k, 1-40000, California LAN] moosu!winter summit 2027 [Player + Staff REGS OPEN]"
+      ],
+      "topic_id": 2272072,
+      "views": 96
     }
   }
 }

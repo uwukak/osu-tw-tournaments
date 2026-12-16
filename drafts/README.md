@@ -1,8 +1,7 @@
 # 待發送的貼文草稿
 
-共 77 筆（收錄 56／待確認 21）
+共 77 筆（收錄 55／待確認 22）
 
-- [ORSC! 2026/2027](2271985.md) — osu!standard｜報名開放中
 - [Bens' Exchange Program](2271368.md) — osu!standard｜報名開放中
 - [SMST 86](2270867.md) — osu!standard｜報名開放中
 - [Ephemeral Taiko Tournament](2270569.md) — osu!taiko｜報名開放中
@@ -28,6 +27,7 @@
 - [Beginner's Taiko Tournament 10](2251298.md) — osu!taiko｜報名開放中
 - [Teirin's Super Gacha Experience](2250173.md) — osu!standard｜報名開放中
 - [purl's interstellar tales](2249349.md) — osu!standard｜報名開放中
+- ⚠️ 🙋 [moosu!winter summit 2027](2272072.md) — osu!mania 4K｜報名開放中
 - ⚠️ [the wuaffle house REGS &](2271936.md) — osu!standard｜報名開放中
 - ⚠️ [Sentakki CHAMPiONS](2270071.md) — osu!standard｜報名開放中
 - ⚠️ [Nordic & Baltic All-Stars](2267850.md) — osu!standard｜報名開放中
