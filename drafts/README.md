@@ -23,7 +23,6 @@
 - [The Taiko Poop Cup](2252609.md) — osu!taiko｜報名開放中
 - [Looking-Glass Mirror](2251657.md) — osu!standard｜報名開放中
 - [Yimasu‘s Hidden Tournament 2](2251619.md) — osu!standard｜報名開放中
-- [Bai Yu Cup 2026](2251606.md) — osu!mania 4K｜報名開放中
 - [Beginner's Taiko Tournament 10](2251298.md) — osu!taiko｜報名開放中
 - [Teirin's Super Gacha Experience](2250173.md) — osu!standard｜報名開放中
 - [purl's interstellar tales](2249349.md) — osu!standard｜報名開放中
@@ -47,6 +46,7 @@
 - [osu! PSTU CUP 2026](2254527.md) — osu!standard｜報名狀態未標明
 - [Wrath](2254456.md) — osu!standard｜報名狀態未標明
 - [European Bounty Hunters ~500€ pricepool](2253464.md) — osu!standard｜報名狀態未標明
+- [Bai Yu Cup 2026](2251606.md) — osu!mania 4K｜報名狀態未標明
 - [Kaga Sumire Championship](2250673.md) — osu!standard｜報名狀態未標明
 - [Fast Food Cup](2250321.md) — osu!standard｜報名狀態未標明
 - ⚠️ [Catch Carnelian osu!lazer ranked play tournament](2271714.md) — osu!catch｜報名狀態未標明
