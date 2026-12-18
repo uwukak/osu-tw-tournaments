@@ -1,7 +1,8 @@
 # 待發送的貼文草稿
 
-共 78 筆（收錄 56／待確認 22）
+共 79 筆（收錄 57／待確認 22）
 
+- [SMST 86](2272703.md) — osu!standard｜報名開放中
 - [Peti's Tournament ShowDown 2 - PTSD2](2272617.md) — osu!standard｜報名開放中
 - [Bens' Exchange Program](2271368.md) — osu!standard｜報名開放中
 - [SMST 86](2270867.md) — osu!standard｜報名開放中
