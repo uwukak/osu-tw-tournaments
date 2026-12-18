@@ -1,7 +1,8 @@
 # 待發送的貼文草稿
 
-共 79 筆（收錄 57／待確認 22）
+共 80 筆（收錄 57／待確認 23）
 
+- 🙋 [osu!Collegiate League Winter 2027](2272743.md) — osu!standard｜報名開放中
 - [SMST 86](2272703.md) — osu!standard｜報名開放中
 - [Peti's Tournament ShowDown 2 - PTSD2](2272617.md) — osu!standard｜報名開放中
 - [Bens' Exchange Program](2271368.md) — osu!standard｜報名開放中
@@ -50,7 +51,7 @@
 - [European Bounty Hunters ~500€ pricepool](2253464.md) — osu!standard｜報名狀態未標明
 - [Bai Yu Cup 2026](2251606.md) — osu!mania 4K｜報名狀態未標明
 - [Kaga Sumire Championship](2250673.md) — osu!standard｜報名狀態未標明
-- [Fast Food Cup](2250321.md) — osu!standard｜報名狀態未標明
+- ⚠️ [FYC S1开放选手报名！](2272785.md) — osu!mania 4K｜報名狀態未標明
 - ⚠️ [Catch Carnelian osu!lazer ranked play tournament](2271714.md) — osu!catch｜報名狀態未標明
 - ⚠️ [112'nin Son Kiş Turnuvası](2271367.md) — osu!standard｜報名狀態未標明
 - ⚠️ [Frostfire osu! LAN 2027](2271203.md) — osu!standard｜報名狀態未標明
