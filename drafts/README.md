@@ -6,7 +6,6 @@
 - [SMST 86](2272703.md) — osu!standard｜報名開放中
 - [Peti's Tournament ShowDown 2 - PTSD2](2272617.md) — osu!standard｜報名開放中
 - [Bens' Exchange Program](2271368.md) — osu!standard｜報名開放中
-- [SMST 86](2270867.md) — osu!standard｜報名開放中
 - [Ephemeral Taiko Tournament](2270569.md) — osu!taiko｜報名開放中
 - [中文 友谊娱乐赛 Ledeau Cup S2](2270478.md) — osu!standard｜報名開放中
 - [6 Digit European Cup 2027](2269416.md) — osu!standard｜報名開放中
@@ -64,6 +63,7 @@
 - ⚠️ [o!std Torneo Fugaz Argentino 8: Filler Episode TV Size Pools 2vs2 2 Divisiones](2266075.md) — osu!standard｜報名狀態未標明
 - ⚠️ [PIVO CUP 4 STAFF REG RU/ENG](2264129.md) — osu!standard｜報名狀態未標明
 - ⚠️ [Staff wanted Tournament 5 digits](2255550.md) — osu!standard｜報名狀態未標明
+- [SMST 86](2270867.md) — osu!standard｜報名已截止
 - [SMST 86](2268598.md) — osu!standard｜報名已截止
 - [SMST 86](2266686.md) — osu!standard｜報名已截止
 - [SMST 85](2264467.md) — osu!standard｜報名已截止
