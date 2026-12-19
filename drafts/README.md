@@ -1,6 +1,6 @@
 # 待發送的貼文草稿
 
-共 83 筆（收錄 57／待確認 26）
+共 82 筆（收錄 57／待確認 25）
 
 - 🙋 [osu!Collegiate League Winter 2027](2272743.md) — osu!standard｜報名開放中
 - [SMST 86](2272703.md) — osu!standard｜報名開放中
@@ -64,7 +64,6 @@
 - ⚠️ [o!std Torneo Fugaz Argentino 8: Filler Episode TV Size Pools 2vs2 2 Divisiones](2266075.md) — osu!standard｜報名狀態未標明
 - ⚠️ [PIVO CUP 4 STAFF REG RU/ENG](2264129.md) — osu!standard｜報名狀態未標明
 - ⚠️ [Staff wanted Tournament 5 digits](2255550.md) — osu!standard｜報名狀態未標明
-- ⚠️ 🙋 [RE:Legacy Invitational 6WC Player Invitational Staff Registrations & Invites Closed](2250369.md) — osu!standard｜報名狀態未標明
 - [SMST 86](2268598.md) — osu!standard｜報名已截止
 - [SMST 86](2266686.md) — osu!standard｜報名已截止
 - [SMST 85](2264467.md) — osu!standard｜報名已截止
