@@ -1,9 +1,9 @@
 {
   "custom_draft_sha": {},
-  "dashboard_sha": "3c9ca9f1d7c643fe57d2b5230ad377efd8f441e1d08fda870bb85d0b7027115c",
+  "dashboard_sha": "5be44f36dc7ac97523d6ea780ad12edce01e363aac1b4688e66eeacc3dc4ed99",
   "draft_baseline_topic_id": null,
-  "heartbeat_date": "2026-12-19",
-  "last_run_utc": "2026-12-19T23:37:46+00:00",
+  "heartbeat_date": "2026-12-20",
+  "last_run_utc": "2026-12-20T02:36:48+00:00",
   "schema_version": 1,
   "tournaments": {
     "2246109": {
@@ -1322,11 +1322,11 @@
     },
     "2250321": {
       "author": "BurgerKing",
-      "body_css": "https://osu.ppy.sh/assets/css/app.80755e67.css",
+      "body_css": "https://osu.ppy.sh/assets/css/app.c2f58d15.css",
       "body_html": "<div class=\"bbcode\"><div class=\"bbcode__align-centre\"><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/63056ee65ad37932824f9e7eafed5403d2f90832/68747470733a2f2f6275726765726b696e672e732d756c2e65752f326e4d6c374f5835\" style=\"aspect-ratio:2.7429;width:1920px\"/></div><br/><div class=\"well\"><h2></h2><div class=\"bbcode__align-centre\"><span style=\"font-size:125%\"><a href=\"https://docs.google.com/spreadsheets/d/1xFgsuYpv6ASp9j9XSyDx7-LT5KBrGDbKFKVIKecuIZU/\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Main Sheet</a> | <a href=\"http://discord.gg/4qyhQpYwUd\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Discord</a> | <a href=\"https://qm.qq.com/q/NzDBNqRRmY\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">QQ</a> | <a href=\"https://docs.google.com/document/d/1eFJf3_tkt1-DenUcFAzfwQiA9MF_lYrIIgNUwroGB7Y\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Rules Document</a> | <a href=\"https://challonge.com/zh_CN/FFC_OSU\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Challonge</a><br/><a href=\"https://forms.gle/JHRLQdq82N8eLnRY9\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Team Registrations</a> | <a href=\"https://forms.gle/HngL2nWJVgj4zvxy6\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Free Agent Registrations</a> | <a href=\"https://forms.gle/RS8m3dnTpYeTcWsv5\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Staff Registrations</a></span></div></div><br/><div class=\"well\"><div class=\"bbcode__align-centre\"><strong>注：本比赛由于没有足够多的有效报名而取消。<br/>NOTE: This Tournament was cancelled due to a lack of sufficient participants.</strong></div></div><br/><h2></h2><div class=\"well\"><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/c51d0e8adfae23e4b6875220e303185ea639b86e/68747470733a2f2f6275726765726b696e672e732d756c2e65752f3961343033545572\" style=\"aspect-ratio:6.4;width:1920px\"/><br/><br/><ol class=\"unordered\"><li>FFC 是面向所有中国四、五位数排名玩家的常规比赛，无特殊规则。</li><li>报名要求：#1,000~#99,999 BWS，仅个人主页国家或地区为中国、中国台湾、中国香港、中国澳门的玩家可以报名参与。<br/>BWS 的计算公式如下：（其中 BWS 仅计算 2024 年 1 月 1 日及以后的官牌）<br/><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/083f61495d9dea77f699fab96e43fd4998030e38/68747470733a2f2f6275726765726b696e672e732d756c2e65752f4839363245564456\" style=\"aspect-ratio:9.3731;width:628px\"/></li><li>赛制：16 强双败淘汰赛.</li><li>比赛时间：2026/11/02 资格赛 ~ 2026/12/13 总决赛（可能视情况推迟或延长1~2周赛程），比赛中出现的所有时间以北京时间（UTC+8）为基础。</li><li>所有谱面均强制携带 NF，使用 Score V2 计分，所有比赛均在 Stable 客户端与 Bancho 官方服务器进行。</li></ol></div><br/><div class=\"well\"><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/ec290954612dfd636668295bed147ef938f6f2f0/68747470733a2f2f6275726765726b696e672e732d756c2e65752f563937725376586f\" style=\"aspect-ratio:6.4;width:1920px\"/><br/><br/><ol class=\"unordered\"><li>资格赛排名计分方式：Z-Sum （详情内容可以查阅<a href=\"https://osu.ppy.sh/wiki/en/Tournaments/Common_seeding_methods\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">官方 Wiki 页</a>）</li><li>裁判通常会在比赛约定时间开始前 10 至 15 分钟内提醒选手比赛即将开始，并在开始前 5 分钟邀请选手加入房间。若裁判没能及时邀请选手或无法联系上房间裁判，请在 Discord 频道中提及 @裁判/Referee 这一身份组并说明情况</li><li>资格赛将按图池谱面顺序，从 <span style=\"color:#6FA8DC\"><strong>NM1</strong></span> 至 <span style=\"color:#8E7CC3\"><strong>DT3</strong></span> 打完所有赛图。每张地图之间提供 90 秒准备时间，所有选手准备完毕或倒计时结束时，该谱面将自动开始</li><li>本比赛无热手环节</li><li>每场比赛中，资格赛排名更高的队伍可以从以下两种模式中选择一种作为己方本场BP阶段的行动顺序：后手禁图/先手选图 或 先手禁图/后手选图</li><li>每场比赛中的总流程为 BBPP(BB)PP… （其中 (BB) 表示双方 2Ban 阶段）</li><li>禁图顺序为 ABAB</li><li>若队伍选手在比赛开赛后 5 分钟内仍未进入房间，则将失去己方禁图的机会。若队伍选手在比赛开赛后 10 分钟内仍未进入房间，则直接判负</li><li>每位选手在每场比赛中最多可以申请 2 次时长为 90 秒的战术暂停</li><li>FM规则：每队至少 1 名玩家携带 HD/EZ/EZHD ，至少一名玩家携带 HR/HDHR</li><li>所有此处未提及的规则或是与规则书中表述略有不同的内容均以规则书内的内容为准，<a href=\"https://docs.google.com/document/d/1eFJf3_tkt1-DenUcFAzfwQiA9MF_lYrIIgNUwroGB7Y\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">可点击此处查看完整规则文档</a>。</li></ol></div><br/><h2></h2><div class=\"well\"><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/0b2569732c42e61d07fbdbcaf7d00f57f82babde/68747470733a2f2f6275726765726b696e672e732d756c2e65752f4e71434a32416843\" style=\"aspect-ratio:6.4;width:1920px\"/><br/><br/><ol class=\"unordered\"><li><strong>资格赛 | Qualifiers</strong>：6.9* | 4 <span style=\"color:#6FA8DC\"><strong>NM</strong></span> 2 <strong><span style=\"color:#FFD966\">HD</span></strong> 2 <span style=\"color:#E06666\"><strong>HR</strong></span> 3 <strong><span style=\"color:#8E7CC3\">DT</span></strong> ( 共11张图 ) <strong>1 次机会</strong></li><li><strong>16强 | Round Of 16</strong>：6.6*~6.7* | 4 <span style=\"color:#6FA8DC\"><strong>NM</strong></span> 2 <strong><span style=\"color:#FFD966\">HD</span></strong> 2 <span style=\"color:#E06666\"><strong>HR</strong></span> 3 <strong><span style=\"color:#8E7CC3\">DT</span></strong> 2 <span style=\"color:#F6B26B\"><strong>FM</strong></span> 1 <strong><span style=\"color:#93C47D\">TB</span></strong> ( 共14张图 ) <strong>BO9 / 1Ban</strong></li><li><strong>四分之一决赛 | QuarterFinals</strong>：6.8*~6.9* | 5 <span style=\"color:#6FA8DC\"><strong>NM</strong></span> 3 <strong><span style=\"color:#FFD966\">HD</span></strong> 3 <span style=\"color:#E06666\"><strong>HR</strong></span> 3 <strong><span style=\"color:#8E7CC3\">DT</span></strong> 2 <span style=\"color:#F6B26B\"><strong>FM</strong></span> 1 <strong><span style=\"color:#93C47D\">TB</span></strong> ( 共17张图 ) <strong>BO11 / 2Ban</strong></li><li><strong>半决赛 | SemiFinals</strong>：7.0*~7.2* | 5 <span style=\"color:#6FA8DC\"><strong>NM</strong></span> 3 <strong><span style=\"color:#FFD966\">HD</span></strong> 3 <span style=\"color:#E06666\"><strong>HR</strong></span> 3 <strong><span style=\"color:#8E7CC3\">DT</span></strong> 2 <span style=\"color:#F6B26B\"><strong>FM</strong></span> 1 <strong><span style=\"color:#93C47D\">TB</span></strong> ( 共17张图 ) <strong>BO11 / 2Ban</strong></li><li><strong>决赛 | Finals</strong>：7.2*~7.5* | 6 <span style=\"color:#6FA8DC\"><strong>NM</strong></span> 3 <strong><span style=\"color:#FFD966\">HD</span></strong> 3 <span style=\"color:#E06666\"><strong>HR</strong></span> 4 <strong><span style=\"color:#8E7CC3\">DT</span></strong> 3 <span style=\"color:#F6B26B\"><strong>FM</strong></span> 1 <strong><span style=\"color:#93C47D\">TB</span></strong> ( 共20张图 ) <strong>BO13 / 2Ban</strong></li><li><strong>总决赛 | Grand Finals</strong>：7.4*~7.7* | 6 <span style=\"color:#6FA8DC\"><strong>NM</strong></span> 3 <strong><span style=\"color:#FFD966\">HD</span></strong> 3 <span style=\"color:#E06666\"><strong>HR</strong></span> 4 <strong><span style=\"color:#8E7CC3\">DT</span></strong> 3 <span style=\"color:#F6B26B\"><strong>FM</strong></span> 1 <strong><span style=\"color:#93C47D\">TB</span></strong> ( 共20张图 ) <strong>BO13 / 2Ban</strong><br/>图池难度可能会根据情况与反馈做出调整，一切以实际情况为准，上述难度星数仅供参考。</li></ol></div><br/><div class=\"well\"><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/f39ae37ce31e6365c1bcef6e40ceee92bf63a130/68747470733a2f2f6275726765726b696e672e732d756c2e65752f3551546f36693830\" style=\"aspect-ratio:6.4;width:1920px\"/><br/><br/><ol class=\"unordered\"><li><strong>报名截止 | End Of Registration</strong>：10.18 (20:00 UTC+8)</li><li><strong>玩家审查 | Players Screening</strong>：10.19 ~ 11.01</li><li><strong>资格赛 | Qualifiers</strong>：11.02 ~ 11.08</li><li><strong>16强 | Round Of 16</strong>: 11.09 ~ 11.15</li><li><strong>四分之一决赛 | QuarterFinals</strong>: 11.15 ~ 11.22</li><li><strong>半决赛 | SemiFinals</strong>: 11.23 ~ 11.29</li><li><strong>决赛 | Finals</strong>: 11.30 ~ 12.06</li><li><strong>总决赛 | Grand Finals</strong>: 12.07 ~ 12.13</li></ol></div><br/><h2></h2><div class=\"well\"><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/caee219244886b2cca616c3c715cb86c71bdd215/68747470733a2f2f6275726765726b696e672e732d756c2e65752f5848506965424b72\" style=\"aspect-ratio:6.4;width:1920px\"/><br/><br/><ol class=\"unordered\"><li>冠军：每名玩家 4 个月 osu! Supporter tag + 个人主页官方奖牌 Profile Badge (Pending)</li><li>亚军：每名玩家 2 个月 osu! Supporter tag</li><li>季军：每名玩家 1 个月 osu! Supporter tag</li></ol></div><br/><h2></h2><div class=\"well\"><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/7d4953bc5766015ae71fca66ca3472fdafce57d1/68747470733a2f2f6275726765726b696e672e732d756c2e65752f784e336c4d456147\" style=\"aspect-ratio:6.4;width:1920px\"/><br/><br/><strong>Host | 主办:</strong> <img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/adeb9cee59675e98e2b08b691f6ba97c69941823/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f434e2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/> <a href=\"https://osu.ppy.sh/users/13013147\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">BurgerKing</a><br/><strong>Admin | 管理:</strong> <img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/9c8ecdb6d0d30005cfacecbf19f83caa940c540b/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f54572d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/> <a href=\"https://osu.ppy.sh/users/26114971\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">DAQAO</a>, <img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/8825e580b15bbbaecc955df4fb78c63e61e505b8/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f484b2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/> <a href=\"https://osu.ppy.sh/users/14817468\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">stllok</a><br/><strong>GFX | 美术设计:</strong> <img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/adeb9cee59675e98e2b08b691f6ba97c69941823/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f434e2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/> <a href=\"https://osu.ppy.sh/users/13999223\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">[SHK]T_T</a><br/><strong>Pooler | 选图:</strong> <img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/adeb9cee59675e98e2b08b691f6ba97c69941823/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f434e2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/> <a href=\"https://osu.ppy.sh/users/13013147\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">BurgerKing</a>, <img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/9c8ecdb6d0d30005cfacecbf19f83caa940c540b/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f54572d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/> <a href=\"https://osu.ppy.sh/users/26114971\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">DAQAO</a>, <img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/8825e580b15bbbaecc955df4fb78c63e61e505b8/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f484b2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/> <a href=\"https://osu.ppy.sh/users/14817468\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">stllok</a><br/><strong>Playtester | 图池测试:</strong> <img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/adeb9cee59675e98e2b08b691f6ba97c69941823/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f434e2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/> <a href=\"https://osu.ppy.sh/users/13013147\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">BurgerKing</a>, <img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/9c8ecdb6d0d30005cfacecbf19f83caa940c540b/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f54572d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/> <a href=\"https://osu.ppy.sh/users/26114971\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">DAQAO</a>, <img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/8825e580b15bbbaecc955df4fb78c63e61e505b8/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f484b2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/> <a href=\"https://osu.ppy.sh/users/14817468\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">stllok</a>, <img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/adeb9cee59675e98e2b08b691f6ba97c69941823/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f434e2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/> <a href=\"https://osu.ppy.sh/users/14776812\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">[-Pure Ruby-]</a>, <img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/adeb9cee59675e98e2b08b691f6ba97c69941823/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f434e2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/> <a href=\"https://osu.ppy.sh/users/3046750\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">[SHK]oliwakami</a>, <img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/8825e580b15bbbaecc955df4fb78c63e61e505b8/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f484b2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/> <a href=\"https://osu.ppy.sh/users/14503423\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">misha awa</a><br/><strong>Referee | 裁判:</strong> -TBD-<br/><strong>Streamer | 直播员:</strong> -TBD-<br/><br/><strong>我们目前仍然十分缺少人手，如果您有意向加入我们欢迎随时联系我们或填写<a href=\"https://forms.gle/RS8m3dnTpYeTcWsv5\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">工作人员报名表</a>，感谢您的支持！</strong><br/> </div><br/><div class=\"well\"><strong></strong><div class=\"bbcode__align-centre\"><strong><a href=\"https://tcomm.hivie.tn/reports/create\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">https://tcomm.hivie.tn/reports/create</a></strong></div><strong></strong><br/>若发现比赛中出现任何破坏社区规则、不符合要求的情况，请使用上述链接进行举报。举报内容均由 osu! 比赛社区委员会（Tournament Committee）监督处理，不会泄露举报人的个人信息。</div></div>",
       "created_at": null,
       "decision": "include",
-      "details_fetched_at": "2026-12-11T01:44:37+00:00",
+      "details_fetched_at": "2026-12-20T02:36:48+00:00",
       "discord": "http://discord.gg/4qyhQpYwUd",
       "draft_sha": "8ff0e42da611c90617967cecab67b4c87245dcd14256786135ceb8ce75a620b1",
       "excerpt": "Main Sheet | Discord | QQ | Rules Document | Challonge Team Registrations | Free Agent Registrations | Staff Registrations 注：本比赛由于没有足够多的有效报名而取消。…",
@@ -3179,13 +3179,13 @@
     },
     "2257287": {
       "author": "dasher1505",
-      "body_css": "https://osu.ppy.sh/assets/css/app.80755e67.css",
+      "body_css": "https://osu.ppy.sh/assets/css/app.c2f58d15.css",
       "body_html": "<div class=\"bbcode\"><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/a1096cf828c90748c16b919f8bbbd0ba91c97638/68747470733a2f2f646173686572313530352e732d756c2e65752f4f4e5a354432362f6e5558314558594a\" style=\"aspect-ratio:2.8571;width:4000px\"/><br/><br/><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/8899af311458305ec9543bbd776d252c7fc16cd0/68747470733a2f2f646173686572313530352e732d756c2e65752f4f4e5a354432362f77505646534e4f45\" style=\"aspect-ratio:5.4422;width:4000px\"/><br/><div class=\"well\"><div class=\"bbcode__align-centre\"><strong><a href=\"https://discord.gg/MqSAXmwZJq\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#7289da\">Discord</span></a></strong> | <strong><a href=\"https://docs.google.com/spreadsheets/d/183ERcbOSjVArvxKAMlgaF1TjmhW1LGKAWH3wrOJUWwA/edit?usp=sharing\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Spreadsheet</a></strong> | <strong><a href=\"https://forms.gle/KGbPCZ2r3ZdrkeUT6\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#ffffff\">Signups</span></a></strong> | <strong><a href=\"https://www.twitch.tv/osunzstreams\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#7B60CD\">Twitch</span></a></strong><br/><strong><a href=\"https://osu.ppy.sh/community/forums/topics/1684712?n=1\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#E9CE98\">2023</span></a></strong> | <strong><a href=\"https://osu.ppy.sh/community/forums/topics/1474540?n=1\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#0FAEA1\">2022</span></a></strong> | <strong><a href=\"https://osu.ppy.sh/community/forums/topics/1195336?n=1\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#C44245\">2021</span></a></strong><br/></div></div><br/><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/26fcd400798a740f728c0e8aaa39a2f0f31f428b/68747470733a2f2f646173686572313530352e732d756c2e65752f4f4e5a354432362f4f3844474e6d6374\" style=\"aspect-ratio:5.4422;width:4000px\"/><br/><div class=\"well\"><ol class=\"unordered\"><li>This is a <span style=\"color:#6da0f5\"><strong>Rank Restricted (10,000+) 1v1</strong></span> tournament.</li><li>All signups <span style=\"color:#6da0f5\"><strong>must have a New Zealand flag on their profile</strong></span> or they will not be eligible to participate.</li><li>Signups end at <span style=\"color:#6da0f5\"><strong>23:59 NZDT on Sunday 8th November.</strong></span></li><li>The score system used is <span style=\"color:#6da0f5\"><strong>ScoreV2.</strong></span></li><li>Format: <span style=\"color:#6da0f5\"><strong>Qualifiers -&gt; Double Elimination.</strong></span></li><li>Players who sign up must <span style=\"color:#6da0f5\"><strong>join the Discord server</strong></span> and <span style=\"color:#6da0f5\"><strong>change their nickname to their osu! username.</strong></span></li><li>Staff may not sign up as players, <span style=\"color:#6da0f5\"><strong>with the exception of commentators, streamers, and GFX artists.</strong></span></li><li>Mappools and bracket schedules will be released between the <span style=\"color:#6da0f5\"><strong>Sunday and Tuesday</strong></span> before matches <span style=\"color:#6da0f5\"><strong>(roughly a week in advance).</strong></span></li><li>Any form of disruptive/toxic behaviour is prohibited; specific rules can be found in the Discord server.</li><li>Staff have final say regarding the enforcement of any rules.</li><li>All dates and times will be written in <span style=\"color:#6da0f5\"><strong>NZDT (UTC+13).</strong></span></li></ol></div><br/><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/ec56b5f370db6190ce0c6e968022cc2f12033d22/68747470733a2f2f646173686572313530352e732d756c2e65752f4f4e5a354432362f75586c434f7a6d74\" style=\"aspect-ratio:5.4422;width:4000px\"/><br/><div class=\"well\"><ol class=\"unordered\"><li>The designated referee will <span style=\"color:#6da0f5\"><strong>invite players 5 minutes before the lobby.</strong></span></li><li>Players are only allowed <span style=\"color:#6da0f5\"><strong>one playthrough</strong></span> in the Qualifier stage.</li><li>If a player <span style=\"color:#6da0f5\"><strong>disconnects within the first 30 seconds of a map,</strong></span> they may <span style=\"color:#6da0f5\"><strong>replay it at the end of the lobby</strong></span> at the referee’s discretion.</li><li>The top 32 players of the Qualifier stage will progress to Round of 32.</li><li>The seeding method used will be <span style=\"color:#6da0f5\"><strong>Z-SUM.</strong></span></li></ol></div><br/><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/0cc8e68a6f489390cfb90532fb0ef2c56984ef86/68747470733a2f2f646173686572313530352e732d756c2e65752f4f4e5a354432362f363353454f4b6d65\" style=\"aspect-ratio:5.4422;width:4000px\"/><br/><div class=\"well\"><ol class=\"unordered\"><li>The designated referee will <span style=\"color:#6da0f5\"><strong>invite players 5 minutes before the match.</strong></span></li><li>Players that are <span style=\"color:#6da0f5\"><strong>more than 5 minutes late</strong></span> will forfeit their ban. Players that are <span style=\"color:#6da0f5\"><strong>more than 10 minutes late</strong></span> will be considered to have <span style=\"color:#6da0f5\"><strong>forfeit their match.</strong></span></li><li>Warmups may be played before matches. If both players agree to warmups, they will roll for warmup order.</li><li>Warmup maps must be <span style=\"color:#6da0f5\"><strong>shorter than 4 minutes.</strong></span></li><li>Players roll for pick/ban order. The winner will <strong><span style=\"color:#6da0f5\">choose between the pick or ban order</span></strong>, the loser chooses the remaining.</li><li>Banning phase will be done in a snake format (<strong><span style=\"color:#6da0f5\">ABBA</span></strong>)</li><li><span style=\"color:#6da0f5\"><strong>Double bans</strong></span> are <span style=\"color:#6da0f5\"><strong>allowed.</strong></span></li><li><span style=\"color:#6da0f5\"><strong>Double picks</strong></span> are <span style=\"color:#6da0f5\"><strong>allowed.</strong></span></li><li>Players have <span style=\"color:#6da0f5\"><strong>90 seconds to pick and ban maps.</strong></span></li><li>In the case of a tie, the Tiebreaker map will be played. Tiebreaker maps will be played with Freemod, where mods will be optional (EZ is permitted, but there will be no custom multiplier).</li><li>If a player <span style=\"color:#6da0f5\"><strong>disconnects within the first 30 seconds of a map,</strong></span> the map will be <span style=\"color:#6da0f5\"><strong>aborted and replayed.</strong></span></li><li>If a player <span style=\"color:#6da0f5\"><strong>disconnects after the first 30 seconds of a map,</strong></span> they will be considered to have <span style=\"color:#6da0f5\"><strong>forfeit the map,</strong></span> unless the player has proof of score via screenshot, VOD, or replay file. This will be accepted at the referee's discretion.</li><li><span style=\"color:#6da0f5\"><strong>Blatant toxicity</strong></span> from a player will <span style=\"color:#6da0f5\"><strong>result in a warning.</strong></span> If they continue to behave inappropriately they will be considered to have <span style=\"color:#6da0f5\"><strong>forfeit the match.</strong></span></li></ol></div><br/><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/30dbaacebec97b558d734328908e665036a64971/68747470733a2f2f646173686572313530352e732d756c2e65752f4f4e5a354432362f5a7a564a5544595a\" style=\"aspect-ratio:5.4422;width:4000px\"/><br/><div class=\"well\"><ol class=\"unordered\"><li>Initial match times will be scheduled between <strong><span style=\"color:#6da0f5\">Saturday 0:00 NZDT</span></strong> and <strong><span style=\"color:#6da0f5\">Monday 0:00 NZDT.</span></strong></li><li>To reschedule a match the players must both confirm some <strong><span style=\"color:#6da0f5\">proof of agreement</span></strong> (via screenshot or otherwise) and <strong><span style=\"color:#6da0f5\">post in the #reschedule channel in the Discord server,</span></strong> which will be followed by a tick emote upon confirmation.</li><li>Reschedules are allowed only if the reschedule request is made <strong><span style=\"color:#6da0f5\">at least 6 hours prior to the match’s original time and 6 hours prior to the new proposed time.</span></strong></li><li>The proposed reschedule cannot be later than <strong><span style=\"color:#6da0f5\">Tuesday 0:00 NZDT.</span></strong></li><li>If a <strong><span style=\"color:#6da0f5\">player does not respond to a reschedule request</span></strong> and the opposing player demonstrates they have made an effort to contact them, then their match will be postponed.</li><li>If the opposing player does not respond to their reschedule requests by <strong><span style=\"color:#6da0f5\">Monday 0:00 NZDT,</span></strong> they will be considered to have <span style=\"color:#6da0f5\"><strong>forfeit their match</strong></span>; players must actively accept or deny rescheduling attempts.</li></ol></div><br/><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/9a2091b5553de55ee294ddf2537b44de95ee57e1/68747470733a2f2f646173686572313530352e732d756c2e65752f4f4e5a354432362f6b5a686768696c52\" style=\"aspect-ratio:5.4422;width:4000px\"/><br/><div class=\"well\"><div class=\"bbcode__align-centre\"><strong><span style=\"color:#6da0f5\">Registration Period:</span></strong> <strong>October 25th -&gt; November 8th</strong><br/><br/><strong><span style=\"color:#6da0f5\">Qualifiers:</span></strong> <strong>November 9th -&gt; November 22nd</strong><br/><strong><span style=\"color:#6da0f5\">Round of 32:</span></strong> <strong>November 27th -&gt; November 29th</strong> (BO9, 1BAN)<br/><strong><span style=\"color:#6da0f5\">Round of 16:</span></strong> <strong>December 4th -&gt; December 6th</strong> (BO9, 2BAN)<br/><strong><span style=\"color:#6da0f5\">Quarter Finals:</span></strong> <strong>December 11th -&gt; December 13th</strong> (BO11, 2BAN)<br/><strong><span style=\"color:#6da0f5\">Semi Finals:</span></strong> <strong>December 18th -&gt; December 20th</strong> (BO11, 2BAN)<br/><strong><span style=\"color:#6da0f5\">Finals:</span></strong> <strong>January 1st -&gt; January 3rd</strong> (BO13, 2BAN)<br/><strong><span style=\"color:#6da0f5\">Grand Finals:</span></strong> <strong>January 8th -&gt; January 10th</strong> (BO13, 2BAN)</div></div><br/><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/eab0859a0c97976335f5405dbdebaa6c8cd94488/68747470733a2f2f646173686572313530352e732d756c2e65752f4f4e5a354432362f413779754c466369\" style=\"aspect-ratio:5.4422;width:4000px\"/><br/><div class=\"well\"><strong>Hosts:</strong> <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/23738997\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">dasher1505</a><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/12bd89aa86235d3be4da15d473342602a9fd0fd6/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f4e5a2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/>, <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/13588932\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">pii</a><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/12bd89aa86235d3be4da15d473342602a9fd0fd6/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f4e5a2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/><br/><strong>Poolers:</strong> <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/15403828\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Welly</a><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/12bd89aa86235d3be4da15d473342602a9fd0fd6/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f4e5a2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/>, <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/23738997\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">dasher1505</a><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/12bd89aa86235d3be4da15d473342602a9fd0fd6/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f4e5a2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/><br/><strong>Graphics:</strong> <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/4585661\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">downy</a><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/12bd89aa86235d3be4da15d473342602a9fd0fd6/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f4e5a2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/>, <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/9803745\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">rumii</a><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/12bd89aa86235d3be4da15d473342602a9fd0fd6/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f4e5a2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/><br/><strong>Sheets:</strong> <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/23738997\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">dasher1505</a><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/12bd89aa86235d3be4da15d473342602a9fd0fd6/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f4e5a2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/>, <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/13588932\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">pii</a><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/12bd89aa86235d3be4da15d473342602a9fd0fd6/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f4e5a2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/>, <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/11518376\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">HaSappy</a><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/12bd89aa86235d3be4da15d473342602a9fd0fd6/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f4e5a2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/><br/><strong>Developer:</strong> <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/8306102\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Fairy Bread</a><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/a5c85bf13e9749b89fffeab522d1d4f8f79a849e/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f41552d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/><br/><strong>Playtesters:</strong> <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/4796838\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Hellstorm</a><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/12bd89aa86235d3be4da15d473342602a9fd0fd6/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f4e5a2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/>, <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/11339614\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Marcu</a><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/a5c85bf13e9749b89fffeab522d1d4f8f79a849e/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f41552d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/>, <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/34872198\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">ThePolishCow</a><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/a5c85bf13e9749b89fffeab522d1d4f8f79a849e/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f41552d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/>, <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/13465564\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Subokuu</a><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/12bd89aa86235d3be4da15d473342602a9fd0fd6/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f4e5a2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/>, <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/37091194\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">piiid</a><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/12bd89aa86235d3be4da15d473342602a9fd0fd6/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f4e5a2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/>, <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/12054043\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Levesile</a><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/a5c85bf13e9749b89fffeab522d1d4f8f79a849e/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f41552d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/>, <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/8448098\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">[ O Y O] baa</a><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/12bd89aa86235d3be4da15d473342602a9fd0fd6/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f4e5a2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/><br/><strong>Mappers:</strong> <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/13465564\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Subokuu</a><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/12bd89aa86235d3be4da15d473342602a9fd0fd6/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f4e5a2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/>, <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/25481349\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">bennys</a><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/12bd89aa86235d3be4da15d473342602a9fd0fd6/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f4e5a2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/>, <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/15403828\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Welly</a><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/12bd89aa86235d3be4da15d473342602a9fd0fd6/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f4e5a2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/>, <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/16833061\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Mavrikya</a><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/adeb9cee59675e98e2b08b691f6ba97c69941823/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f434e2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/>, <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/23179637\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">ozbert</a><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/12bd89aa86235d3be4da15d473342602a9fd0fd6/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f4e5a2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/>, <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/8840398\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">OneShotFox</a><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/12bd89aa86235d3be4da15d473342602a9fd0fd6/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f4e5a2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/><br/><strong>Referees:</strong> <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/11518376\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">HaSappy</a><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/12bd89aa86235d3be4da15d473342602a9fd0fd6/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f4e5a2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/>, <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/16847092\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">tiurla</a><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/22035faad277875212d27cb1df0e32ced39b2787/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f564e2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/>, <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/16868806\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Cessna</a><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/22035faad277875212d27cb1df0e32ced39b2787/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f564e2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/>, <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/37711120\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">EurasianEagleOw</a><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/12bd89aa86235d3be4da15d473342602a9fd0fd6/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f4e5a2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/>, <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/11189164\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Ryshult</a><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/12bd89aa86235d3be4da15d473342602a9fd0fd6/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f4e5a2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/>, <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/16974624\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Jercy</a><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/070a37fb50a1b7946092651e62bbbe68d126213a/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f50482d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/>, <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/11518376\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">HaSappy</a><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/12bd89aa86235d3be4da15d473342602a9fd0fd6/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f4e5a2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/>, <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/20421576\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">oppanboy</a><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/12bd89aa86235d3be4da15d473342602a9fd0fd6/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f4e5a2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/>, <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/11247658\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Exxorcist</a><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/a5c85bf13e9749b89fffeab522d1d4f8f79a849e/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f41552d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/>, <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/7731995\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">its going up</a><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/12bd89aa86235d3be4da15d473342602a9fd0fd6/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f4e5a2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/>, <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/6725771\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">ferret irl</a><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/b37ab01509afd841604caf0fa03a8608305a68fc/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f55532d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/><br/><strong>Streamers:</strong> <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/4585661\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">downy</a><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/12bd89aa86235d3be4da15d473342602a9fd0fd6/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f4e5a2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/>, <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/4796838\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Hellstorm</a><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/12bd89aa86235d3be4da15d473342602a9fd0fd6/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f4e5a2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/>, <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/23179637\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">ozbert</a><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/12bd89aa86235d3be4da15d473342602a9fd0fd6/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f4e5a2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/>, <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/15690410\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">ges</a><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/12bd89aa86235d3be4da15d473342602a9fd0fd6/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f4e5a2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/>, <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/11490085\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Rail</a><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/12bd89aa86235d3be4da15d473342602a9fd0fd6/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f4e5a2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/><br/><strong>Commentators:</strong> <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/15690410\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">ges</a><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/12bd89aa86235d3be4da15d473342602a9fd0fd6/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f4e5a2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/>, <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/23738997\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">dasher1505</a><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/12bd89aa86235d3be4da15d473342602a9fd0fd6/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f4e5a2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/>, <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/8840398\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">OneShotFox</a><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/12bd89aa86235d3be4da15d473342602a9fd0fd6/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f4e5a2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/>, <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/13701453\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">glowglow101</a><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/12bd89aa86235d3be4da15d473342602a9fd0fd6/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f4e5a2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/>, <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/11490085\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Rail</a><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/12bd89aa86235d3be4da15d473342602a9fd0fd6/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f4e5a2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/>, <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/11172360\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">she gon pay me</a><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/12bd89aa86235d3be4da15d473342602a9fd0fd6/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f4e5a2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/>, <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/23179637\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">ozbert</a><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/12bd89aa86235d3be4da15d473342602a9fd0fd6/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f4e5a2d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/><br/>If you are interested in helping to staff the tournament, contact a host through Discord.</div><br/><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/4b6e89bbefff20291bc964c50313b91e272f202e/68747470733a2f2f646173686572313530352e732d756c2e65752f4f4e5a354432362f62656b776b446a69\" style=\"aspect-ratio:5.4422;width:4000px\"/><br/><div class=\"well\"><div class=\"bbcode__align-centre\">The current prize pool is <strong>$100 NZD</strong><br/><br/><strong><span style=\"color:#FFD700\">1st:</span></strong> Profile Badge (pending) + Profile Banner + 50%<br/><strong><span style=\"color:#C0CCCC\">2nd:</span></strong> Profile Banner + 30%<br/><strong><span style=\"color:#CD7F32\">3rd:</span></strong> Profile Banner + 20%<br/></div></div><br/><div class=\"well\"><div class=\"bbcode__align-centre\"> Tournament report form<br/><a href=\"https://tcomm.hivie.tn/reports/create\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">https://tcomm.hivie.tn/reports/create</a></div></div></div>",
       "created_at": null,
       "deadline_iso": null,
       "deadline_raw": "Signups end at 23:59 NZDT on Sunday 8th November",
       "decision": "exclude",
-      "details_fetched_at": "2026-12-11T01:44:37+00:00",
+      "details_fetched_at": "2026-12-20T02:36:48+00:00",
       "discord": "https://discord.gg/MqSAXmwZJq",
       "excerpt": "Discord | Spreadsheet | Signups | Twitch 2023 | 2022 | 2021 This is a Rank Restricted (10,000+) 1v1 tournament.…",
       "first_seen_utc": "2026-10-25T11:50:20+00:00",
@@ -4244,7 +4244,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-11-26T16:28:32Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -4287,7 +4287,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-06T02:42:01Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "low",
@@ -4311,7 +4311,7 @@
         "[O!M4K] TAL4K27 (1v1) FUN TOURNAMENT (STAFF REGS OPEN)"
       ],
       "topic_id": 2264580,
-      "views": 1698
+      "views": 1699
     },
     "2264912": {
       "author": "aero-",
@@ -4329,7 +4329,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-19T04:32:42Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": 4,
       "mode": "mania",
       "mode_confidence": "high",
@@ -4355,7 +4355,7 @@
         "[o!m 4K | 1v1 TS2 | PLAYER REGS OPEN] Moon Cup"
       ],
       "topic_id": 2264912,
-      "views": 2258
+      "views": 2275
     },
     "2265535": {
       "author": "App 2",
@@ -4373,7 +4373,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-11-30T22:04:20Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -4401,7 +4401,7 @@
         "[STD] 5ac | 5 Digit Apple Cup | 10k - 99k | 2v2 TS3 | $500 prize pool"
       ],
       "topic_id": 2265535,
-      "views": 6711
+      "views": 6726
     },
     "2265716": {
       "author": "Koyanagi Kaho",
@@ -4419,7 +4419,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-15T06:36:28Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -4445,7 +4445,7 @@
         "[STD][6DCC] 6 DIGIT CRASHOUT CUP [1v1][100K-999K] REGS OPEN"
       ],
       "topic_id": 2265716,
-      "views": 3730
+      "views": 3740
     },
     "2266075": {
       "author": "THE IDOLMASTER",
@@ -4463,7 +4463,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-11-28T13:27:33Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -4484,7 +4484,7 @@
         "o!std | Torneo Fugaz Argentino 8: Filler Episode | TV Size Pools | 2vs2 | 2 Divisiones"
       ],
       "topic_id": 2266075,
-      "views": 1143
+      "views": 1144
     },
     "2266140": {
       "author": "G_W_F",
@@ -4502,7 +4502,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-11-27T14:24:19Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -4525,7 +4525,7 @@
         "[STD]TourDeMK CUP [2v2] REGS OPEN"
       ],
       "topic_id": 2266140,
-      "views": 1123
+      "views": 1125
     },
     "2266645": {
       "author": "Vela_12367",
@@ -4542,7 +4542,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-13T09:18:15Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -4568,7 +4568,7 @@
         "[STD | TS2 2vs2][MX ONLY] 6 Digits Mexican Blitz Tournament #2 Edición 100k-999k"
       ],
       "topic_id": 2266645,
-      "views": 573
+      "views": 575
     },
     "2266686": {
       "author": "Sinaeb",
@@ -4586,7 +4586,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-04T19:34:12Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -4611,7 +4611,7 @@
         "[STD]SMST 86 100K-Infinity [Closed]"
       ],
       "topic_id": 2266686,
-      "views": 1389
+      "views": 1391
     },
     "2266769": {
       "author": "Lunexia",
@@ -4629,7 +4629,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-17T22:29:24Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -4658,7 +4658,7 @@
         "[STD] ONGOING | OOPS! | Oops, All Lunexia! | #85,750 - 999K | 2v2 (TS14)"
       ],
       "topic_id": 2266769,
-      "views": 4081
+      "views": 4089
     },
     "2266894": {
       "author": "DannyPX",
@@ -4676,7 +4676,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-16T23:37:42Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": 4,
       "mode": "mania",
       "mode_confidence": "high",
@@ -4697,7 +4697,7 @@
         "[o!m 4K] 4 Digit osu!mania World Cup 2027: The Last Calling [Registrations Open]"
       ],
       "topic_id": 2266894,
-      "views": 2869
+      "views": 2873
     },
     "2267098": {
       "author": "nwd",
@@ -4715,7 +4715,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-06T18:37:50Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -4740,7 +4740,7 @@
         "[osu!std] miinr's rented tournament 4 | Open Rank, 1v1 (TS1)"
       ],
       "topic_id": 2267098,
-      "views": 2215
+      "views": 2222
     },
     "2267590": {
       "author": "CyberOni",
@@ -4758,7 +4758,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-11T07:17:33Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -4780,17 +4780,17 @@
         "[AMERICAS, STD, Open Rank] Cyberoni's All-Star Americas Showdown 2 [REGS OPEN]"
       ],
       "topic_id": 2267590,
-      "views": 2421
+      "views": 2431
     },
     "2267849": {
       "author": "Underscorebaka",
-      "body_css": "https://osu.ppy.sh/assets/css/app.80755e67.css",
+      "body_css": "https://osu.ppy.sh/assets/css/app.c2f58d15.css",
       "body_html": "<div class=\"bbcode\"><div class=\"bbcode__align-centre\"><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/34c46dd7dff79e8cb8445047f0154eb1676d8fd0/68747470733a2f2f692e6962622e636f2f317466575a6e59302f6963633362616e6e65722d7265766973696f6e352e706e67\" style=\"aspect-ratio:4.2105;width:2400px\"/><br/><br/><a href=\"https://discord.gg/b7pZJnjAav\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#2271cd\">Discord</span></a> <a href=\"https://wybin.xyz/international-convert-cup-3/home\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#ffffff\">Wybin</span></a> <a href=\"https://challonge.com/icc3_catch\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#fba755\">Challonge</span></a> <span style=\"color:#b466ff\">Twitch(tbd)</span> <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSdWlXzsFXx7tKbdwSA0Wj0qg57iyhw8KNoArBtzhTK3TNIEVQ/viewform\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Staff-App</a><br/><br/><br/><strong>osu!catch's premier convert tournament makes its return.</strong><br/><br/>The <strong>International Convert Cup 3 </strong>- (ICC3) is a 2v2 teams tournament (teams of 3-5) where 32 teams of players above rank 5000, which qualify take part in a double elimination bracket to be crowned the greatest that catch has to offer in the convert skillset. Do YOU think you have what it takes?<br/><br/><br/><br/><details class=\"js-spoilerbox bbcode-spoilerbox\"><summary class=\"js-spoilerbox__link bbcode-spoilerbox__link\"><span class=\"bbcode-spoilerbox__link-icon\"></span><span class=\"bbcode-spoilerbox__link-text\">Schedule</span></summary><div class=\"js-spoilerbox__body bbcode-spoilerbox__body\"><span style=\"color:#FFFFFF\">Registrations Open : 7th December 2026</span><br/><span style=\"color:#FFFFFF\">Registrations Close : 28th December 2026</span><br/><br/><span style=\"color:#FFFFFF\">Qualifiers : 9th - 10th January 2027</span><br/><span style=\"color:#FFFFFF\">RO32 : 16th - 17th January 2027</span><br/><span style=\"color:#FFFFFF\">RO16 : 23rd - 24th January 2027</span><br/><span style=\"color:#FFFFFF\">QF : 30th - 31st January 2027</span><br/><span style=\"color:#FFFFFF\">SF : 6th - 7th February 2027</span><br/><span style=\"color:#FFFFFF\">F : 13th - 14th February 2027</span><br/><span style=\"color:#FFFFFF\">GF : 20th - 21st February 2027</span></div></details><br/><span style=\"color:#0F47D4\"></span><details class=\"js-spoilerbox bbcode-spoilerbox\"><summary class=\"js-spoilerbox__link bbcode-spoilerbox__link\"><span class=\"bbcode-spoilerbox__link-icon\"></span><span class=\"bbcode-spoilerbox__link-text\">Sign up</span></summary><div class=\"js-spoilerbox__body bbcode-spoilerbox__body\"><br/>All player sign ups should be done through the Wybin linked at the start of this forum post.</div></details><br/><details class=\"js-spoilerbox bbcode-spoilerbox\"><summary class=\"js-spoilerbox__link bbcode-spoilerbox__link\"><span class=\"bbcode-spoilerbox__link-icon\"></span><span class=\"bbcode-spoilerbox__link-text\">Rules</span></summary><div class=\"js-spoilerbox__body bbcode-spoilerbox__body\">Cleaner formatting of this can be accessed <a href=\"https://wybin.xyz/international-convert-cup-3/rules\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">here.</a><br/><br/>Preliminary Information<br/>The International Convert Cup 3 (abbreviated henceforth as 'ICC3' in this ruleset) is a team tournament where teams of 3 to 5 players battle it out in a 32-team double elimination bracket across a few weeks.<br/>All players must be ranked equal to, or higher than rank 5000 in osu!catch at the time of sign up.<br/>All players will be screened in accordance to osu! official tournament guidelines, which can be seen <a href=\"https://osu.ppy.sh/wiki/en/Tournaments/Official_support#tournament-screening\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">here</a>.<br/>The bracket can be seen <a href=\"https://challonge.com/icc3_catch\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">here.</a><br/><br/>Fundamental Gameplay Information<br/>All gameplay in the context of this tournament will be with NF + ScoreV2All maps labelled as DT, HR and TB have the option to be played with HD at the individual player's discretion.<br/>All times are operating on (UTC+0).<br/>This tournament is entirely played on the osu!(stable) client.<br/>MX = Mixed mod, one player on HR, the other on HD.<br/><br/>Qualifiers<br/>There will be a number of possible time-slots for teams to select as their qualifier lobby, and will have 5 minutes to file into the lobby as needed.<br/>During the qualifier lobby, each team will have 3 minutes in between each map to select the two players they want to play the respective maps.<br/>The qualifiers consist of: NM1, NM2, NM3, HD1, HD2, HR1, HR2, DT1 and DT2 (played in that order!)<br/><br/>Qualifier attendance procedure.<br/>All teams are required to have 2 players present for each map of their qualifier lobby.<br/>If, at the time of the qualifier lobby, the majority of a team wishes to play a different time (for example, if your main player suddenly has a family emergency), the team will be allowed to move to one of the other pre-existing qualifier lobby times, this can only be done before any maps are played.<br/>If there is no good time for your team to participate in qualifiers, you must inform a host 24 hours before the qualifiers are set to begin so reasonable adjustments can be attempted to be made.<br/>A single five minute time-out is available to each of the teams at their discretion to allow for breaks to use the restroom. <br/>The referee of each qualifier lobby is able to block these at their discretion depending on whether they believe the purpose is to simply waste time.<br/><br/>Qualifier re-runs.<br/>Each team gets 2 runs on the qualifiers, the first one mandatory, the 2nd optional.<br/>The scores of your team are summed for each map, the better of the two runs will always be used.<br/>The qualifier pool will be provided (approx) 1 week prior to the qualifier lobbies.<br/><br/>Qualifier seeding calculation.<br/>Qualifier results will be based on average rank across each of the maps.<br/>If there is a tie, the teams involved in the tie will be compared on a map-to-map basis, and the team which, in theory, would win on the majority of the maps will be assigned the higher seed.<br/><br/>Forfeits, Courtesy and Lateness<br/>Forfeiting a match is highly discouraged, and must be a unanimous decision across a team. <br/>If a forfeit is being considered due to scheduling concerns, please contact the host immediately to allow for the situation to be rectified.<br/>While difficult to recognise, if we are absolutely certain that you are 'throwing' (deliberately underperforming) within a tangible capacity, you may face a punishment at the host's discretion - most likely the match you disregarded being treated as a forfeit.<br/>This will not be done lightly, and will be done with express communication and as much clarity as is reasonably possible at the discretion of the host. The host's decision is final.<br/>Invites to your matches will be sent 5-10 minutes prior to the match starting.<br/>If an entire team is absent, with no sign of contact within 15 minutes of the expected time, the match will be assumed to be forfeit.<br/>If the team is partially present, with enough players to carry out the match (2 players), an additional 10 minutes will be allowed for the players to attempt to contact the rest of their team or request a reschedule at the discretion of the opposing team, if this happens, and a reschedule is declined, the match will proceed with the players present.<br/>If the team is partially present, without enough players for the match to be played, the remaining player will be allowed 10 minutes to contact the rest of their team or request a reschedule at the discretion of the opposing team, if this happens and the reschedule is denied (and nobody shows up), the match will be treated as a forfeit. Generally, attempt to be kind and courteous to your opponents, both because that promotes healthy sportsmanship and provides a good experience for everyone involved. Active disrespect of any participant viewed as malicious may be investigated and sanctioned, please don't make that necessary. Pre-game banter is fine, pre-game bullying and harassment isn't. Every person involved is expected to follow associated TOS of services involved.<br/><br/>Disconnect Policy<br/>Sometimes, disconnects happen unfortunately. If a disconnect happens less than 30 seconds into the map, the pick will be aborted and replayed. If the disconnect happens after that point, keep playing, and if you're the disconnected player, make sure to save the replay of the score to provide it as evidence of it's existence to your respective referee, the referee is to examine at what time the score was played for whether to consider it or not.<br/>If there is no replay available for the pick, the referee may allow the map to be replayed by the player who disconnected at their discretion. <br/>A replay is only allowed once for each individual player due to disconnect per game, further disconnects will be treated as having contributed 0 score.<br/>Upon disconnecting, you have an additional 3 minute grace period to re-join the lobby. If this passes, the match will proceed without the missing player. If this would mean a 2v1 scenario occurs, a single point will be awarded to the full team every 3 minutes thereafter until the match either ends, or the player returns.<br/><br/>Referee Mistake Policy<br/>In the possibility of a referee mistake, it is up to the referee to rectify the situation (aborting a pick and replaying it for example if it was played with incorrect mods as quickly as possible) to the best of their ability and consult other staff members in case of uncertainty. If a referee proves to be repeatedly and severely inadequate, they may be replaced for the duration of the match, or be removed entirely. If there is a major disagreement as to the course of action taken by a referee, the player should alert the host (or highest available staff member) immediately as to maximise the time available to rectify the situation.<br/>Any and all refereeing mistakes should be recorded for transparency.<br/><br/>Game Running Policy<br/>All matches follow an (ABAB..) ban order and a (BABA..) pick order, with the team which wins the roll at the start of a match being able to determine whether they want to be A or B in said order.<br/>Double-picking from the same mod is allowed.<br/>In the case of a draw, the map will be replayed until the tie is broken.<br/><br/>Staff Misconduct Policy<br/>We hope that this isn't needed, but in the situation wherein a tournament staff member's behaviour is out of line for the role that they are supposed to occupy, contact the host (or highest available staff member) immediately so that the situation can be resolved as quickly, and efficiently as possible to prevent it disrupting the event any further than it already may have been. Examples of egregious behaviours include, but aren't limited to:<br/>Commentators directly insulting players in their commentary. (It is of note, there is a clear distinction between insulting a person and commenting on a person's skill, an insult is a provocative statement intended to cause offense - whereas analysis by commentators of players' skill is highly encouraged \"x is bad at hidden in comparison to y\")<br/>Referees showing favouritism in their judgements. (Awarding a point to a player going outside of the tournament protocol, for an example.)<br/>Streamers deliberately making their stream unwatchable.<br/><br/>Please note any accusations of staff misconduct, depending on severity and clarity, may be handled in a variety of ways at the host's discretion - a commentator shouting obscenities is going to get far more immediate and heavy response than a minor slip up accidentally calling a pick \"stupid\".</div></details><br/><details class=\"js-spoilerbox bbcode-spoilerbox\"><summary class=\"js-spoilerbox__link bbcode-spoilerbox__link\"><span class=\"bbcode-spoilerbox__link-icon\"></span><span class=\"bbcode-spoilerbox__link-text\">Prizes</span></summary><div class=\"js-spoilerbox__body bbcode-spoilerbox__body\"><strong>1st Place:</strong> 1 month of supporter for the entire team, banner art, and profile badge(pending!)<br/><br/><strong>2nd Place:</strong> Banner art<br/><br/><strong>3rd Place: </strong>Banner art<br/><br/>If you're interested in contributing to the prize pool, please contact monochromify on discord &lt;3</div></details><br/><br/><br/><a href=\"https://tcomm.hivie.tn/reports/create\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">In the case of any concerns regarding this tournament, feel free to make a report to the tournament committee.</a><br/><a href=\"https://tcomm.hivie.tn/reports/create\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><span style=\"color:#d9a6bd\"></span></a><br/><br/></div></div>",
       "created_at": null,
       "deadline_iso": "2026-12-07T23:59:00+00:00",
       "deadline_raw": "Registrations Open : 7th December 2026 Registrations Close : 28th December 2026 Qualifiers : 9th - 10th January 2027 RO32 : 16th - 17th January 2027 RO16 : 23rd - 24th January 2027",
       "decision": "review",
-      "details_fetched_at": "2026-12-11T01:44:37+00:00",
+      "details_fetched_at": "2026-12-20T02:36:48+00:00",
       "discord": "https://discord.gg/b7pZJnjAav",
       "draft_sha": "c8c4f50b2fa0cf4f4e1565a3f32137ca40319f95e386e83a03cbaab309000652",
       "excerpt": "Discord Wybin Challonge Twitch(tbd) Staff-App osu!catch's premier convert tournament makes its return.…",
@@ -4798,7 +4798,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-05T17:58:46Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": null,
       "mode": "catch",
       "mode_confidence": "high",
@@ -4819,7 +4819,7 @@
         "[CTB] International Convert Cup 3"
       ],
       "topic_id": 2267849,
-      "views": 724
+      "views": 727
     },
     "2267850": {
       "author": "kimi321",
@@ -4837,7 +4837,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-12T22:43:25Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -4859,25 +4859,25 @@
         "[STD] Nordic & Baltic All-Stars (Signups open)"
       ],
       "topic_id": 2267850,
-      "views": 1334
+      "views": 1336
     },
     "2267900": {
       "author": "ronipan",
-      "body_css": "https://osu.ppy.sh/assets/css/app.80755e67.css",
-      "body_html": "<div class=\"bbcode\"><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/6e11fe83478f7c8bd71e4ed671542b1fcdca09df/68747470733a2f2f68616c6f6e616a68696e2e732d756c2e65752f312f6c6642704374456d\" style=\"aspect-ratio:2.5;width:1200px\"/><br/><div class=\"well\"><div class=\"bbcode__align-centre\"> <a href=\"https://docs.google.com/spreadsheets/d/1GYWpxabnlLI5k0X6OI7RHOaLwG0BdTvVIfmm_5dE9y8/edit?usp=sharing\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Main Sheet</a> | <a href=\"https://discord.gg/ZpARX4gdqR\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Discord</a> | Challonge | Stream | <a href=\"https://forms.gle/U5RHNtUHamufqKvm7\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Player Registration</a> </div></div><br/><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/a7262e21cc58b092dae8349aac474393a497dd1b/68747470733a2f2f68616c6f6e616a68696e2e732d756c2e65752f312f6965443679705574\" style=\"aspect-ratio:8;width:1200px\"/><br/><div class=\"well\"><ol class=\"unordered\"><li>Jeong's Asia Tournament is TS4 2 vs 2 <strong>Open Rank Suiji Format Tournament.</strong></li><li>Only Player whose profile flags are <strong>South Korea, Japan, China, Taiwan, Hong Kong and Macau</strong> can participate This Tournament.</li><li>There's no Qualifiers, Tournament will starts Ro16 Double elimination after Suiji Progress(Aka Team selection).</li><li>All players will be sorted by BWS rank, Only Top 64 player can entrance Team selection phase.</li><li>Team selection will be determind through Random draw involving Top 64 players, There's no additional criteria like Separate ranking tiers by section. So, all 64 players will be randomly selected and assigned to teams.</li><li><strong>Player may use HD mod at NM/HR/DT maps. See Rules category for more details</strong></li><li>Seed is assigned by the ranking based on the team's average rank. For example, If a team's average rank is 4th overall, their Team seed is 4.</li><li>No specific play restrictions for match. But all players on team must play 1 maps at a least throughout the entire match for get podium Prize. <strong>Host reserve the right to decline awarding of any prize(including badge) to Regarding player(s), following appropriate procedures, should there be a failure to provide a sufficient explanation regarding the matter in question.</strong></li><li>All scheduling is based on UTC+9 (Standard Time for South Korea and Japan)</li><li>All players are required to join the Discord for this tournament before the end of registration or else their registration is <strong>void</strong></li></ol></div><br/><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/40919791d03ef295e3a8d43d6663298ee282a24d/68747470733a2f2f68616c6f6e616a68696e2e732d756c2e65752f312f4f5a7742324c6a55\" style=\"aspect-ratio:8;width:1200px\"/><br/><div class=\"well\"><ol class=\"unordered\"><li>Default schedules will be assigned to the teams based on player responses, if it doesn't fit the schedule, teams can reschedule with their opponents</li><li>Referee pings both team's captain in 15~10 minutes. After that the referee invites the captains to the lobby. The captain is responsible to confirm that the invite has been received.</li><li>If a team is 5 minutes late from their scheduled match, that team will lose their ban opportunity. After 10 minutes, it will be an FF. If both teams do not appear, they will FF for this match and future loser's bracket.</li><li>Warmup is not allowed</li><li>When both captains are in the lobby, they have to do !roll, the roll winner can select Pick or Ban order. Roll loser will decide on the remaining option</li><li>Ban order is ABBA</li><li>No Pick/ban Restriction</li><li>Ban / Pick / Preparation timers are all 120 seconds. If timer runs out:<br/><blockquote><span style=\"font-size:85%\"></span><ol class=\"unordered\"><li>Ban : will be change 'void'</li><li>Pick : This Pick will be passed to opponents. This does not change the default order.</li><li>Preparation phase : Will be used !mp kick all players who aren't in Red 1~2 or Blue 3~4 slots, After That lobby will be forced start.</li></ol></blockquote></li><li>HD rules : <br/><blockquote><span style=\"font-size:85%\"></span><ol class=\"unordered\"><li> HD is optional at NM / HR / DT maps. But if use HD, Score multiplier will be x0.94 (1/1.06)</li><li> HD map / TB / FM HD are not applied above HD multiplier.</li></ol></blockquote></li><li>Forcemod(FM) maps require 1 HD(EZ) + 1HR(HD). HDHR will counted HR, EZ can replaced HD. EZ multiplier is x1.7</li><li>TB plays freemod, But not applied Forcemod rules.</li><li>In the event of an unexpected situation other than the listed rules, common sense and decision of the referee will be followed at that match. After that, the host/admin's decision will be followed.</li></ol></div><br/><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/1425158c24429fe415c154e872dd7625d81497e4/68747470733a2f2f68616c6f6e616a68696e2e732d756c2e65752f312f696b57495a617859\" style=\"aspect-ratio:8;width:1200px\"/><br/><div class=\"well\"><ol class=\"unordered\"><li>Registration Open : 2026/12/01 ~ 2026/12/09</li><li>Screening : 2026/12/10 ~ 2026/12/20</li><li>Team selection : 2026/12/20 ~ 2026/12/22 (estimation)</li><li>Round of 16 : 2026/12/26 ~ 2026/12/27 | Bo9, 1 ban, NM4/HD3/HR3/DT3/FM2/TB1 7.0*</li><li>Quaterfinals : 2027/01/02 ~ 2027/01/03 | Bo11, 2 ban, NM5/HD3/HR3/DT4/FM3/TB1 7.2*</li><li>SemiFinals : 2027/01/09 ~ 2027/01/10 | Bo11, 2 ban, NM5/HD3/HR3/DT4/FM3/TB1 7.4*</li><li>Finals : 2027/01/16 ~ 2027/01/17 | Bo11, 2 ban, NM5/HD3/HR3/DT4/FM4/TB1 7.6*</li><li>Grand Finals : 2027/01/23 ~ 2026/01/24 | Bo13, 2 ban, NM5/HD3/HR3/DT4/FM3/TB1 7.8*</li></ol></div><br/><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/f7f2c5cd3ec8319f4f19534f775709436f0c9964/68747470733a2f2f68616c6f6e616a68696e2e732d756c2e65752f312f5a346a6b4f364175\" style=\"aspect-ratio:8;width:1200px\"/><br/><div class=\"well\"><ul class=\"bbcode__list-title\"><li><span style=\"color:#FFF926\">1st Team : Profile Banner + Profile Badge (Pending) </span><br/><br/><span style=\"color:#DEDEDE\">2nd Team : Profile Banner</span><br/><br/><span style=\"color:#B8907D\">3rd Team : Profile Banner</span></li></ul></div><br/><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/92e5cf38ec5fcc3bd4cf4818be5e88884d9bf3c8/68747470733a2f2f68616c6f6e616a68696e2e732d756c2e65752f312f32714e7167356552\" style=\"aspect-ratio:8;width:1200px\"/><br/><div class=\"well\"><ul class=\"bbcode__list-title\"><li>Host: <img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/10f819c7d97c5d33a0d3a0034fe179062b732f7b/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f4b522d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/> <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/8359561\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">ronipan</a>,  <img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/10f819c7d97c5d33a0d3a0034fe179062b732f7b/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f4b522d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/> <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/16194858\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Discord</a><br/><div class=\"bbcode__align-centre\"> Other staff list will be updated (very soon)</div></li></ul></div><br/><div class=\"well\"><ul class=\"bbcode__list-title\"><li><div class=\"bbcode__align-centre\"><span style=\"font-size:110%\"><a href=\"https://tcomm.hivie.tn/reports/create\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">https://tcomm.hivie.tn/reports/create</a><br/>Have you any concered about this tournament? Use this Tournament report form </span></div></li></ul></div></div>",
+      "body_css": "https://osu.ppy.sh/assets/css/app.c2f58d15.css",
+      "body_html": "<div class=\"bbcode\"><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/6e11fe83478f7c8bd71e4ed671542b1fcdca09df/68747470733a2f2f68616c6f6e616a68696e2e732d756c2e65752f312f6c6642704374456d\" style=\"aspect-ratio:2.5;width:1200px\"/><br/><div class=\"well\"><div class=\"bbcode__align-centre\"> <a href=\"https://docs.google.com/spreadsheets/d/1GYWpxabnlLI5k0X6OI7RHOaLwG0BdTvVIfmm_5dE9y8/edit?usp=sharing\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Main Sheet</a> | <a href=\"https://discord.gg/ZpARX4gdqR\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Discord</a> | Challonge | Stream | <a href=\"https://forms.gle/U5RHNtUHamufqKvm7\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Player Registration</a> </div></div><br/><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/a7262e21cc58b092dae8349aac474393a497dd1b/68747470733a2f2f68616c6f6e616a68696e2e732d756c2e65752f312f6965443679705574\" style=\"aspect-ratio:8;width:1200px\"/><br/><div class=\"well\"><ol class=\"unordered\"><li>Jeong's Asia Tournament is TS4 2 vs 2 <strong>Open Rank Suiji Format Tournament.</strong></li><li>Only Player whose profile flags are <strong>South Korea, Japan, China, Taiwan, Hong Kong and Macau</strong> can participate This Tournament.</li><li>There's no Qualifiers, Tournament will starts Ro16 Double elimination after Suiji Progress(Aka Team selection).</li><li>All players will be sorted by BWS rank, Only Top 64 player can entrance Team selection phase.</li><li>Team selection will be determind through Random draw involving Top 64 players, There's no additional criteria like Separate ranking tiers by section. So, all 64 players will be randomly selected and assigned to teams.</li><li><strong>Player may use HD mod at NM/HR/DT maps. See Rules category for more details</strong></li><li>Seed is assigned by the ranking based on the team's average rank. For example, If a team's average rank is 4th overall, their Team seed is 4.</li><li>No specific play restrictions for match. But all players on team must play 1 maps at a least throughout the entire match for get podium Prize. <strong>The player(s) involved will be reported to Tournament committee, unless there be a failure to provide a sufficient explanation regarding the matter in question.</strong></li><li>All scheduling is based on UTC+9 (Standard Time for South Korea and Japan)</li><li>All players are required to join the Discord for this tournament before the end of registration or else their registration is <strong>void</strong></li></ol></div><br/><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/40919791d03ef295e3a8d43d6663298ee282a24d/68747470733a2f2f68616c6f6e616a68696e2e732d756c2e65752f312f4f5a7742324c6a55\" style=\"aspect-ratio:8;width:1200px\"/><br/><div class=\"well\"><ol class=\"unordered\"><li>Default schedules will be assigned to the teams based on player responses, if it doesn't fit the schedule, teams can reschedule with their opponents</li><li>Referee pings both team's captain in 15~10 minutes. After that the referee invites the captains to the lobby. The captain is responsible to confirm that the invite has been received.</li><li>If a team is 5 minutes late from their scheduled match, that team will lose their ban opportunity. After 10 minutes, it will be an FF. If both teams do not appear, they will FF for this match and future loser's bracket.</li><li>Warmup is not allowed</li><li>When both captains are in the lobby, they have to do !roll, the roll winner can select Pick or Ban order. Roll loser will decide on the remaining option</li><li>Ban order is ABBA</li><li>No Pick/ban Restriction</li><li>Ban / Pick / Preparation timers are all 120 seconds. If timer runs out:<br/><blockquote><span style=\"font-size:85%\"></span><ol class=\"unordered\"><li>Ban : will be change 'void'</li><li>Pick : This Pick will be passed to opponents. This does not change the default order.</li><li>Preparation phase : Will be used !mp kick all players who aren't in Red 1~2 or Blue 3~4 slots, After That lobby will be forced start.</li></ol></blockquote></li><li>HD rules : <br/><blockquote><span style=\"font-size:85%\"></span><ol class=\"unordered\"><li> HD is optional at NM / HR / DT maps. But if use HD, Score multiplier will be x0.94 (1/1.06)</li><li> HD map / TB / FM HD are not applied above HD multiplier.</li></ol></blockquote></li><li>Forcemod(FM) maps require 1 HD(EZ) + 1HR(HD). HDHR will counted HR, EZ can replaced HD. EZ multiplier is x1.7</li><li>TB plays freemod, But not applied Forcemod rules.</li><li>In the event of an unexpected situation other than the listed rules, common sense and decision of the referee will be followed at that match. After that, the host/admin's decision will be followed.</li></ol></div><br/><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/1425158c24429fe415c154e872dd7625d81497e4/68747470733a2f2f68616c6f6e616a68696e2e732d756c2e65752f312f696b57495a617859\" style=\"aspect-ratio:8;width:1200px\"/><br/><div class=\"well\"><ol class=\"unordered\"><li>Registration Open : 2026/12/01 ~ 2026/12/23</li><li>Screening : 2026/12/24 ~ 2027/01/03</li><li>Team selection : 2027/01/03 ~ 2027/01/05 (estimation)</li><li>Round of 16 : 2027/01/09 ~ 2027/01/10 | Bo9, 1 ban, NM4/HD3/HR3/DT3/FM2/TB1 7.0*</li><li>Quaterfinals : 2027/01/16 ~ 2027/01/17 | Bo11, 2 ban, NM5/HD3/HR3/DT4/FM3/TB1 7.2*</li><li>SemiFinals : 2027/01/23 ~ 2027/01/24 | Bo11, 2 ban, NM5/HD3/HR3/DT4/FM3/TB1 7.4*</li><li>Finals : 2027/01/30 ~ 2027/01/31 | Bo11, 2 ban, NM5/HD3/HR3/DT4/FM4/TB1 7.6*</li><li>Grand Finals : 2027/02/06 ~ 2026/02/07 | Bo13, 2 ban, NM5/HD3/HR3/DT4/FM3/TB1 7.8*</li></ol></div><br/><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/f7f2c5cd3ec8319f4f19534f775709436f0c9964/68747470733a2f2f68616c6f6e616a68696e2e732d756c2e65752f312f5a346a6b4f364175\" style=\"aspect-ratio:8;width:1200px\"/><br/><div class=\"well\"><ul class=\"bbcode__list-title\"><li><span style=\"color:#FFF926\">1st Team : Profile Banner + Profile Badge (Pending) </span><br/><br/><span style=\"color:#DEDEDE\">2nd Team : Profile Banner</span><br/><br/><span style=\"color:#B8907D\">3rd Team : Profile Banner</span></li></ul></div><br/><img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/92e5cf38ec5fcc3bd4cf4818be5e88884d9bf3c8/68747470733a2f2f68616c6f6e616a68696e2e732d756c2e65752f312f32714e7167356552\" style=\"aspect-ratio:8;width:1200px\"/><br/><div class=\"well\"><ul class=\"bbcode__list-title\"><li>Host: <img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/10f819c7d97c5d33a0d3a0034fe179062b732f7b/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f4b522d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/> <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/8359561\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">ronipan</a>,  <img alt=\"\" class=\"js-gallery\" loading=\"lazy\" referrerpolicy=\"no-referrer\" src=\"https://i.ppy.sh/10f819c7d97c5d33a0d3a0034fe179062b732f7b/68747470733a2f2f6f7375666c6167732e6f6d6b7365727665722e6e6c2f4b522d32302e706e67\" style=\"aspect-ratio:1;width:20px\"/> <a class=\"user-name js-usercard\" href=\"https://osu.ppy.sh/users/16194858\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Discord</a><br/><div class=\"bbcode__align-centre\"> Other staff list will be updated (very soon)</div></li></ul></div><br/><div class=\"well\"><ul class=\"bbcode__list-title\"><li><div class=\"bbcode__align-centre\"><span style=\"font-size:110%\"><a href=\"https://tcomm.hivie.tn/reports/create\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">https://tcomm.hivie.tn/reports/create</a><br/>Have you any concered about this tournament? Use this Tournament report form </span></div></li></ul></div></div>",
       "created_at": null,
       "deadline_iso": null,
-      "deadline_raw": "Registration Open : 2026/12/01 ~ 2026/12/09 Screening : 2026/12/10 ~ 2026/12/20 Team selection : 2026/12/20 ~ 2026/12/22 (estimation) Round of 16 : 2026/12/26 ~ 2026/12/27 | Bo9, 1",
+      "deadline_raw": "Registration Open : 2026/12/01 ~ 2026/12/23 Screening : 2026/12/24 ~ 2027/01/03 Team selection : 2027/01/03 ~ 2027/01/05 (estimation) Round of 16 : 2027/01/09 ~ 2027/01/10 | Bo9, 1",
       "decision": "review",
-      "details_fetched_at": "2026-12-11T01:44:37+00:00",
+      "details_fetched_at": "2026-12-20T02:36:48+00:00",
       "discord": "https://discord.gg/ZpARX4gdqR",
-      "draft_sha": "936e69c7b31f98e1e39e13bdfe09cd8daf1f437f1cdcd0e0c19712345ac2b12f",
+      "draft_sha": "388dc52bba4fe396c966c9f9d66f9bd076a149d193bc38ab72eb71d87708619f",
       "excerpt": "Main Sheet | Discord | Challonge | Stream | Player Registration Jeong's Asia Tournament is TS4 2 vs 2 Open Rank Suiji Format Tournament.…",
       "first_seen_utc": "2026-12-01T11:18:28+00:00",
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-10T22:06:15Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -4898,7 +4898,7 @@
         "[STD][SUIJI]Jeong's Asia Tournament | Open Rank"
       ],
       "topic_id": 2267900,
-      "views": 1490
+      "views": 1496
     },
     "2268044": {
       "author": "Pilot_BFFRI",
@@ -4915,7 +4915,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-18T05:16:08Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -4941,7 +4941,7 @@
         "[STD] osu!India Winter Tournament 2027 | 10k-99k | 100k+ | 1v1 | Registrations OPEN"
       ],
       "topic_id": 2268044,
-      "views": 1274
+      "views": 1277
     },
     "2268053": {
       "author": "Yoshi_green",
@@ -4958,7 +4958,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-18T17:35:56Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": null,
       "mode": "catch",
       "mode_confidence": "high",
@@ -4979,7 +4979,7 @@
         "[osu!catch] Canada Catch Cup 5 [Registrations open!]"
       ],
       "topic_id": 2268053,
-      "views": 437
+      "views": 439
     },
     "2268065": {
       "author": "Egg06",
@@ -4997,7 +4997,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-04T04:16:26Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -5023,7 +5023,7 @@
         "[STD] Nordic Winter Duels | 70k-999k | NORDICS ONLY | 1v1 [Regs Open]"
       ],
       "topic_id": 2268065,
-      "views": 669
+      "views": 671
     },
     "2268186": {
       "author": "KonKonKinakoN",
@@ -5040,7 +5040,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-07T06:44:54Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "low",
@@ -5065,7 +5065,7 @@
         "osu! Japan Tournament 2027 [2v2, Team size 2 / Open Rank / JP Captain required]"
       ],
       "topic_id": 2268186,
-      "views": 2944
+      "views": 2945
     },
     "2268187": {
       "author": "nyrohpi",
@@ -5083,7 +5083,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-06T12:09:05Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "low",
@@ -5104,7 +5104,7 @@
         "any 5 digit 4k world cups or tournaments in general?"
       ],
       "topic_id": 2268187,
-      "views": 552
+      "views": 553
     },
     "2268483": {
       "author": "lavash baby",
@@ -5122,7 +5122,7 @@
       "is_staff_topic": false,
       "kind": "both",
       "last_reply_at": "2026-12-10T04:16:13Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -5144,7 +5144,7 @@
         "[osu!std // UAE ONLY // LAN] osu! Emirates Cup 2027 (Player Regs closed, Staff Regs open)"
       ],
       "topic_id": 2268483,
-      "views": 677
+      "views": 679
     },
     "2268527": {
       "author": "Hinoshita Kaho",
@@ -5162,7 +5162,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-18T13:52:32Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -5188,7 +5188,7 @@
         "[REGS OPEN] osu! Love Live! Tournament 3 [STD, 10,000 - 99,999 BWS, 1v1]"
       ],
       "topic_id": 2268527,
-      "views": 2203
+      "views": 2214
     },
     "2268598": {
       "author": "Sinaeb",
@@ -5206,7 +5206,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-12T01:09:22Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -5249,7 +5249,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-07T22:01:21Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -5277,7 +5277,7 @@
         "[STD] Che Sfondo Cup 2 | [Tech Tournament] | [2v2 TS3] | [#7,777-#77,777 BWS]"
       ],
       "topic_id": 2268764,
-      "views": 2733
+      "views": 2740
     },
     "2269079": {
       "author": "dGeist",
@@ -5295,7 +5295,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-09T10:52:31Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -5316,7 +5316,7 @@
         "[osu!lazer] Lazer Community Showdown Draft Derby (Looking for Staff)"
       ],
       "topic_id": 2269079,
-      "views": 919
+      "views": 921
     },
     "2269319": {
       "author": "Oceanus",
@@ -5333,7 +5333,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-18T05:44:39Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": 4,
       "mode": "mania",
       "mode_confidence": "high",
@@ -5357,7 +5357,7 @@
         "[KR] | [o!m 4k] | Korean Extraterrestrials Tournament 3 / 2027-7 ~"
       ],
       "topic_id": 2269319,
-      "views": 661
+      "views": 662
     },
     "2269416": {
       "author": "Zixx4",
@@ -5374,7 +5374,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-16T09:45:23Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -5398,7 +5398,7 @@
         "[STD] 6 Digit European Cup 2027 | 100k-999k | REGS OPEN"
       ],
       "topic_id": 2269416,
-      "views": 3114
+      "views": 3129
     },
     "2270071": {
       "author": "ziv_vy",
@@ -5416,7 +5416,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-13T09:53:51Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "low",
@@ -5439,7 +5439,7 @@
         "[stki] Sentakki CHAMPiONS | Open Rank | Regs OPEN!!"
       ],
       "topic_id": 2270071,
-      "views": 1283
+      "views": 1290
     },
     "2270094": {
       "author": "Chonker",
@@ -5456,7 +5456,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-10T21:12:30Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -5479,7 +5479,7 @@
         "[std] osu! Argentina Tournament 2026 | Open Rank | 1v1"
       ],
       "topic_id": 2270094,
-      "views": 541
+      "views": 542
     },
     "2270478": {
       "author": "Kieost",
@@ -5497,7 +5497,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-17T15:22:15Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -5523,7 +5523,7 @@
         "[STD][Open Rank 4v4][ScoreV2][6.4-7.0*][分数倍率][Draft] 中文 | 友谊娱乐赛 | Ledeau Cup S2 (Staff Reg Open)"
       ],
       "topic_id": 2270478,
-      "views": 818
+      "views": 819
     },
     "2270569": {
       "author": "Escocyan",
@@ -5541,7 +5541,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-11T00:46:29Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": null,
       "mode": "taiko",
       "mode_confidence": "high",
@@ -5564,7 +5564,7 @@
         "[Taiko, Open-Rank, 1v1] Ephemeral Taiko Tournament"
       ],
       "topic_id": 2270569,
-      "views": 392
+      "views": 399
     },
     "2270775": {
       "author": "lofkesHAHA",
@@ -5581,7 +5581,7 @@
       "is_staff_topic": false,
       "kind": "both",
       "last_reply_at": "2026-12-19T21:46:56Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -5602,7 +5602,7 @@
         "[STD] Bloom Dushevno Tournament | Open Rank | Russian Speaking Only [PLAYER & STAFF REGS OPEN]"
       ],
       "topic_id": 2270775,
-      "views": 1203
+      "views": 1213
     },
     "2270867": {
       "author": "Sinaeb",
@@ -5620,7 +5620,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-18T20:43:45Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -5645,7 +5645,7 @@
         "[STD]SMST 86 10K-50K [Closed]"
       ],
       "topic_id": 2270867,
-      "views": 612
+      "views": 613
     },
     "2271203": {
       "author": "Gordon",
@@ -5663,7 +5663,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-15T22:22:16Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "low",
@@ -5684,7 +5684,7 @@
         "Frostfire osu! LAN 2027"
       ],
       "topic_id": 2271203,
-      "views": 726
+      "views": 732
     },
     "2271360": {
       "author": "yuizinho",
@@ -5701,7 +5701,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-19T01:03:52Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -5727,7 +5727,7 @@
         "[STD] [BR] [3v3] 2 Edição do Torneio Osu! BR | 1k–90k / 90k–500k | Random Teams | REGS OPEN"
       ],
       "topic_id": 2271360,
-      "views": 500
+      "views": 509
     },
     "2271367": {
       "author": "112servis",
@@ -5745,7 +5745,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-18T12:43:55Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -5766,7 +5766,7 @@
         "[TR/STD] 112'nin Son Kiş Turnuvası [Kayıtlar Acık]"
       ],
       "topic_id": 2271367,
-      "views": 397
+      "views": 399
     },
     "2271368": {
       "author": "AliceMargatroid",
@@ -5784,7 +5784,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-13T16:32:09Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -5812,7 +5812,7 @@
         "[STD][PH/SG/AU/JP] Bens' Exchange Program | 10k - 99.9k | 2v2 TS2 | Player Registrations Open!"
       ],
       "topic_id": 2271368,
-      "views": 1179
+      "views": 1183
     },
     "2271675": {
       "author": "Arcueid",
@@ -5829,7 +5829,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-16T20:56:29Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -5855,7 +5855,7 @@
         "[STD][1v1][ITA ONLY] 5 Digit Italian Cup 2027 | [10k - 99,999 NO BWS]"
       ],
       "topic_id": 2271675,
-      "views": 360
+      "views": 361
     },
     "2271714": {
       "author": "Underscorebaka",
@@ -5873,7 +5873,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-14T20:57:42Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": null,
       "mode": "catch",
       "mode_confidence": "high",
@@ -5894,7 +5894,7 @@
         "[CTB] Catch Carnelian | osu!lazer ranked play tournament."
       ],
       "topic_id": 2271714,
-      "views": 334
+      "views": 339
     },
     "2271936": {
       "author": "airiest",
@@ -5912,7 +5912,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-17T13:47:56Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -5938,7 +5938,7 @@
         "[STD][NA ONLY] the wuaffle house [1v1][500-inf] REGS & STAFF REGS OPEN"
       ],
       "topic_id": 2271936,
-      "views": 614
+      "views": 620
     },
     "2271985": {
       "author": "AndrewAndik",
@@ -5956,7 +5956,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-16T08:21:42Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -5983,7 +5983,7 @@
         "[STD][RU-speaking] ORSC! (Fun cup) 2026/2027 [2v2][5k-999k] REGS OPEN"
       ],
       "topic_id": 2271985,
-      "views": 518
+      "views": 522
     },
     "2272072": {
       "author": "im bad yey",
@@ -6001,7 +6001,7 @@
       "is_staff_topic": false,
       "kind": "both",
       "last_reply_at": "2026-12-15T23:59:29Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": 4,
       "mode": "mania",
       "mode_confidence": "high",
@@ -6025,7 +6025,7 @@
         "[o!m 4k, 1-40000, California LAN] moosu!winter summit 2027 [Player + Staff REGS OPEN]"
       ],
       "topic_id": 2272072,
-      "views": 271
+      "views": 275
     },
     "2272617": {
       "author": "Peti",
@@ -6042,14 +6042,14 @@
       "first_seen_utc": "2026-12-17T22:36:56+00:00",
       "is_staff_topic": false,
       "kind": "player",
-      "last_reply_at": "2026-12-19T20:31:26Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_reply_at": "2026-12-20T02:35:27Z",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
       "mode_label": "osu!standard",
       "name": "Peti's Tournament ShowDown 2 - PTSD2",
-      "posts": 5,
+      "posts": 6,
       "rank": [
         727,
         100000
@@ -6069,7 +6069,7 @@
         "[STD] [1v1] [727 - 100k] Peti's Tournament ShowDown 2 - PTSD2 [Player Regs OPEN]"
       ],
       "topic_id": 2272617,
-      "views": 548
+      "views": 583
     },
     "2272703": {
       "author": "Sinaeb",
@@ -6087,7 +6087,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-19T15:00:53Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -6111,7 +6111,7 @@
         "[STD]SMST 86 1-10K [Open]"
       ],
       "topic_id": 2272703,
-      "views": 127
+      "views": 134
     },
     "2272743": {
       "author": "A1ua",
@@ -6129,7 +6129,7 @@
       "is_staff_topic": false,
       "kind": "both",
       "last_reply_at": "2026-12-18T15:22:40Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -6150,7 +6150,7 @@
         "[STD] osu!Collegiate League Winter 2027 (Player Regs OPEN) (Staff Regs OPEN) (Merge Requests OPEN)"
       ],
       "topic_id": 2272743,
-      "views": 853
+      "views": 886
     },
     "2272785": {
       "author": "ishimeal",
@@ -6168,7 +6168,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-18T12:50:47Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": 4,
       "mode": "mania",
       "mode_confidence": "high",
@@ -6189,7 +6189,7 @@
         "[中文][o!m 4k][段位限制] FYC S1开放选手报名！"
       ],
       "topic_id": 2272785,
-      "views": 150
+      "views": 153
     },
     "2272811": {
       "author": "flapczek",
@@ -6206,7 +6206,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-18T19:18:57Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
@@ -6229,7 +6229,7 @@
         "KEL LAN Tournament 5 [STD][LAZER][LAN][1V1][OPEN RANK]"
       ],
       "topic_id": 2272811,
-      "views": 272
+      "views": 278
     },
     "2272854": {
       "author": "brainstorm",
@@ -6247,7 +6247,7 @@
       "is_staff_topic": false,
       "kind": "player",
       "last_reply_at": "2026-12-18T20:15:02Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": 4,
       "mode": "mania",
       "mode_confidence": "high",
@@ -6268,7 +6268,7 @@
         "[o!m 4k] 4k Ex-Yu Mania Cup (4kYMC)"
       ],
       "topic_id": 2272854,
-      "views": 134
+      "views": 143
     },
     "2272855": {
       "author": "mco",
@@ -6285,14 +6285,14 @@
       "first_seen_utc": "2026-12-18T19:05:41+00:00",
       "is_staff_topic": false,
       "kind": "player",
-      "last_reply_at": "2026-12-19T18:42:59Z",
-      "last_seen_utc": "2026-12-19T23:37:46+00:00",
+      "last_reply_at": "2026-12-19T23:45:35Z",
+      "last_seen_utc": "2026-12-20T02:36:48+00:00",
       "mania_keys": null,
       "mode": "std",
       "mode_confidence": "high",
       "mode_label": "osu!standard",
       "name": "7 Digit Tournament 3",
-      "posts": 13,
+      "posts": 14,
       "rank": null,
       "rank_compact": "",
       "rank_full": "",
@@ -6307,7 +6307,7 @@
         "7 Digit Tournament 3 [<1000PP] [International, STD]"
       ],
       "topic_id": 2272855,
-      "views": 564
+      "views": 599
     }
   }
 }
