@@ -1,7 +1,8 @@
 # 待發送的貼文草稿
 
-共 82 筆（收錄 57／待確認 25）
+共 83 筆（收錄 58／待確認 25）
 
+- [Maty's Cup 2027](2273473.md) — osu!standard｜報名開放中
 - 🙋 [osu!Collegiate League Winter 2027](2272743.md) — osu!standard｜報名開放中
 - [SMST 86](2272703.md) — osu!standard｜報名開放中
 - [Peti's Tournament ShowDown 2 - PTSD2](2272617.md) — osu!standard｜報名開放中
