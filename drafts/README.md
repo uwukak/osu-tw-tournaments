@@ -12,7 +12,6 @@
 - [osu! Love Live! Tournament 3](2268527.md) — osu!standard｜報名開放中
 - [Nordic Winter Duels NORDICS ONLY](2268065.md) — osu!standard｜報名開放中
 - [4 Digit osu!mania World Cup 2027: The Last Calling](2266894.md) — osu!mania 4K｜報名開放中
-- [TourDeMK CUP](2266140.md) — osu!standard｜報名開放中
 - [6 DIGIT CRASHOUT CUP](2265716.md) — osu!standard｜報名開放中
 - [Moon Cup](2264912.md) — osu!mania 4K｜報名開放中
 - [TAL4K27 FUN TOURNAMENT](2264580.md) — osu!standard｜報名開放中
@@ -66,6 +65,7 @@
 - [SMST 86](2270867.md) — osu!standard｜報名已截止
 - [SMST 86](2268598.md) — osu!standard｜報名已截止
 - [SMST 86](2266686.md) — osu!standard｜報名已截止
+- [TourDeMK CUP](2266140.md) — osu!standard｜報名已截止
 - [SMST 85](2264467.md) — osu!standard｜報名已截止
 - [SMST 85](2262425.md) — osu!standard｜報名已截止
 - [SMST 85](2260887.md) — osu!standard｜報名已截止
