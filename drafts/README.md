@@ -1,6 +1,6 @@
 # 待發送的貼文草稿
 
-共 82 筆（收錄 57／待確認 25）
+共 83 筆（收錄 57／待確認 26）
 
 - [Maty's Cup 2027](2273473.md) — osu!standard｜報名開放中
 - 🙋 [osu!Collegiate League Winter 2027](2272743.md) — osu!standard｜報名開放中
@@ -49,6 +49,7 @@
 - [Wrath](2254456.md) — osu!standard｜報名狀態未標明
 - [European Bounty Hunters ~500€ pricepool](2253464.md) — osu!standard｜報名狀態未標明
 - [Bai Yu Cup 2026](2251606.md) — osu!mania 4K｜報名狀態未標明
+- ⚠️ [HOLO CUP 1](2274029.md) — osu!standard｜報名狀態未標明
 - ⚠️ [7 Digit Tournament 3](2272855.md) — osu!standard｜報名狀態未標明
 - ⚠️ [4k Ex-Yu Mania Cup](2272854.md) — osu!mania 4K｜報名狀態未標明
 - ⚠️ [KEL LAN Tournament 5](2272811.md) — osu!standard｜報名狀態未標明
