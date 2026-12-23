@@ -1,6 +1,6 @@
 # 待發送的貼文草稿
 
-共 83 筆（收錄 57／待確認 26）
+共 84 筆（收錄 57／待確認 27）
 
 - [Maty's Cup 2027](2273473.md) — osu!standard｜報名開放中
 - 🙋 [osu!Collegiate League Winter 2027](2272743.md) — osu!standard｜報名開放中
@@ -28,6 +28,7 @@
 - [Beginner's Taiko Tournament 10](2251298.md) — osu!taiko｜報名開放中
 - [Teirin's Super Gacha Experience](2250173.md) — osu!standard｜報名開放中
 - [purl's interstellar tales](2249349.md) — osu!standard｜報名開放中
+- ⚠️ [Peak Open CIS Tournament](2274273.md) — osu!catch｜報名開放中
 - ⚠️ 🙋 [moosu!winter summit 2027](2272072.md) — osu!mania 4K｜報名開放中
 - ⚠️ [the wuaffle house REGS &](2271936.md) — osu!standard｜報名開放中
 - ⚠️ [Sentakki CHAMPiONS](2270071.md) — osu!standard｜報名開放中
