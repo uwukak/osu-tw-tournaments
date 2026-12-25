@@ -1,6 +1,6 @@
 # 待發送的貼文草稿
 
-共 85 筆（收錄 57／待確認 28）
+共 86 筆（收錄 58／待確認 28）
 
 - [Maty's Cup 2027](2273473.md) — osu!standard｜報名開放中
 - 🙋 [osu!Collegiate League Winter 2027](2272743.md) — osu!standard｜報名開放中
@@ -32,8 +32,8 @@
 - ⚠️ 🙋 [moosu!winter summit 2027](2272072.md) — osu!mania 4K｜報名開放中
 - ⚠️ [the wuaffle house REGS &](2271936.md) — osu!standard｜報名開放中
 - ⚠️ [Sentakki CHAMPiONS](2270071.md) — osu!standard｜報名開放中
-- ⚠️ [Nordic & Baltic All-Stars](2267850.md) — osu!standard｜報名開放中
 - ⚠️ [I have a Headache](2260641.md) — osu!standard｜報名開放中
+- [roi de la colline, une soirée, 16 joueurs](2274925.md) — osu!standard｜報名狀態未標明
 - [Che Sfondo Cup 2](2268764.md) — osu!standard｜報名狀態未標明
 - [miinr's rented tournament 4](2267098.md) — osu!standard｜報名狀態未標明
 - [ONGOING OOPS! Oops, All Lunexia](2266769.md) — osu!standard｜報名狀態未標明
@@ -81,6 +81,7 @@
 - [Frost Night Cup](2252781.md) — osu!standard｜報名已截止
 - [SMST 84](2252361.md) — osu!standard｜報名已截止
 - ⚠️ 🙋 [osu! Emirates Cup 2027](2268483.md) — osu!standard｜報名已截止
+- ⚠️ [Nordic & Baltic All-Stars](2267850.md) — osu!standard｜報名已截止
 - ⚠️ [International Convert Cup 3](2267849.md) — osu!catch｜表定已截止
 - ⚠️ [Cyberoni's All-Star Americas Showdown 2](2267590.md) — osu!standard｜表定已截止
 - ⚠️ [HongLongCup-First voyage](2258972.md) — osu!standard｜報名已截止
