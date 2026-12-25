@@ -16,7 +16,7 @@
 - [6 DIGIT CRASHOUT CUP](2265716.md) — osu!standard｜報名開放中
 - [Moon Cup](2264912.md) — osu!mania 4K｜報名開放中
 - [TAL4K27 FUN TOURNAMENT](2264580.md) — osu!standard｜報名開放中
-- 🙋 [Baltic Duoiji Duo Sign-ups](2264443.md) — osu!standard｜報名開放中
+- [Baltic Duoiji Duo Sign-ups](2264443.md) — osu!standard｜報名開放中
 - [Schedule Hell 2 International](2263367.md) — osu!standard｜報名開放中
 - [DLC Season 0](2261026.md) — osu!standard｜報名開放中
 - [Black Vultures Open Tournament](2259985.md) — osu!standard｜報名開放中
