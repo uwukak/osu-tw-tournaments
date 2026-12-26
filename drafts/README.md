@@ -49,7 +49,6 @@
 - [osu! PSTU CUP 2026](2254527.md) — osu!standard｜報名狀態未標明
 - [Wrath](2254456.md) — osu!standard｜報名狀態未標明
 - [European Bounty Hunters ~500€ pricepool](2253464.md) — osu!standard｜報名狀態未標明
-- [Bai Yu Cup 2026](2251606.md) — osu!mania 4K｜報名狀態未標明
 - ⚠️ [I have a Headache](2274528.md) — osu!standard｜報名狀態未標明
 - ⚠️ [HOLO CUP 1](2274029.md) — osu!standard｜報名狀態未標明
 - ⚠️ [7 Digit Tournament 3](2272855.md) — osu!standard｜報名狀態未標明
@@ -80,6 +79,7 @@
 - [SMST 84](2254678.md) — osu!standard｜報名已截止
 - [Frost Night Cup](2252781.md) — osu!standard｜報名已截止
 - [SMST 84](2252361.md) — osu!standard｜報名已截止
+- [Bai Yu Cup 2026](2251606.md) — osu!mania 4K｜報名已截止
 - ⚠️ 🙋 [osu! Emirates Cup 2027](2268483.md) — osu!standard｜報名已截止
 - ⚠️ [Nordic & Baltic All-Stars](2267850.md) — osu!standard｜報名已截止
 - ⚠️ [International Convert Cup 3](2267849.md) — osu!catch｜表定已截止
