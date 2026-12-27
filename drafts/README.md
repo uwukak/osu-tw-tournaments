@@ -12,7 +12,6 @@
 - [6 Digit European Cup 2027](2269416.md) — osu!standard｜報名開放中
 - [osu! Love Live! Tournament 3](2268527.md) — osu!standard｜報名開放中
 - [Nordic Winter Duels NORDICS ONLY](2268065.md) — osu!standard｜報名開放中
-- [4 Digit osu!mania World Cup 2027: The Last Calling](2266894.md) — osu!mania 4K｜報名開放中
 - [6 DIGIT CRASHOUT CUP](2265716.md) — osu!standard｜報名開放中
 - [Moon Cup](2264912.md) — osu!mania 4K｜報名開放中
 - [TAL4K27 FUN TOURNAMENT](2264580.md) — osu!standard｜報名開放中
@@ -35,6 +34,7 @@
 - ⚠️ [I have a Headache](2260641.md) — osu!standard｜報名開放中
 - [roi de la colline, une soirée, 16 joueurs](2274925.md) — osu!standard｜報名狀態未標明
 - [Che Sfondo Cup 2](2268764.md) — osu!standard｜報名狀態未標明
+- [4 Digit osu!mania World Cup 2027: The Last Calling](2266894.md) — osu!mania 4K｜報名狀態未標明
 - [miinr's rented tournament 4](2267098.md) — osu!standard｜報名狀態未標明
 - [ONGOING OOPS! Oops, All Lunexia](2266769.md) — osu!standard｜報名狀態未標明
 - [5ac 5 Digit Apple Cup $500 prize pool](2265535.md) — osu!standard｜報名狀態未標明
