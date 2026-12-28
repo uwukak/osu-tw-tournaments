@@ -1,6 +1,6 @@
 # 待發送的貼文草稿
 
-共 88 筆（收錄 59／待確認 29）
+共 89 筆（收錄 60／待確認 29）
 
 - [Maty's Cup 2027](2273473.md) — osu!standard｜報名開放中
 - 🙋 [osu!Collegiate League Winter 2027](2272743.md) — osu!standard｜報名開放中
@@ -32,6 +32,7 @@
 - ⚠️ [the wuaffle house REGS &](2271936.md) — osu!standard｜報名開放中
 - ⚠️ [Sentakki CHAMPiONS](2270071.md) — osu!standard｜報名開放中
 - ⚠️ [I have a Headache](2260641.md) — osu!standard｜報名開放中
+- [Mechanical Mayhem Overdraft International Draft](2275826.md) — osu!standard｜報名狀態未標明
 - [DMCFT - Mini](2275545.md) — osu!standard｜報名狀態未標明
 - [roi de la colline, une soirée, 16 joueurs](2274925.md) — osu!standard｜報名狀態未標明
 - [Che Sfondo Cup 2](2268764.md) — osu!standard｜報名狀態未標明
