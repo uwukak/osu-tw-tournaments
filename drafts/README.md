@@ -1,6 +1,6 @@
 # 待發送的貼文草稿
 
-共 91 筆（收錄 62／待確認 29）
+共 92 筆（收錄 63／待確認 29）
 
 - [Silly Panda Cup](2276043.md) — osu!standard｜報名開放中
 - [Croissant's Lazer Ragebait 100k+](2275931.md) — osu!standard｜報名開放中
@@ -32,6 +32,7 @@
 - ⚠️ [the wuaffle house REGS &](2271936.md) — osu!standard｜報名開放中
 - ⚠️ [Sentakki CHAMPiONS](2270071.md) — osu!standard｜報名開放中
 - ⚠️ [I have a Headache](2260641.md) — osu!standard｜報名開放中
+- [Talented Trio Triage](2276270.md) — osu!standard｜報名狀態未標明
 - [Mechanical Mayhem Overdraft International Draft](2275826.md) — osu!standard｜報名狀態未標明
 - [DMCFT - Mini](2275545.md) — osu!standard｜報名狀態未標明
 - [roi de la colline, une soirée, 16 joueurs](2274925.md) — osu!standard｜報名狀態未標明
