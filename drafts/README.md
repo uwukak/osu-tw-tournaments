@@ -1,6 +1,6 @@
 # 待發送的貼文草稿
 
-共 93 筆（收錄 64／待確認 29）
+共 93 筆（收錄 63／待確認 30）
 
 - [SMST 87](2276456.md) — osu!standard｜報名開放中
 - [Silly Panda Cup](2276043.md) — osu!standard｜報名開放中
@@ -28,6 +28,7 @@
 - [Beginner's Taiko Tournament 10](2251298.md) — osu!taiko｜報名開放中
 - [Teirin's Super Gacha Experience](2250173.md) — osu!standard｜報名開放中
 - [purl's interstellar tales](2249349.md) — osu!standard｜報名開放中
+- ⚠️ [gokos' pooling experimental](2276641.md) — osu!standard｜報名開放中
 - ⚠️ [Peak Open CIS Tournament](2274273.md) — osu!catch｜報名開放中
 - ⚠️ 🙋 [moosu!winter summit 2027](2272072.md) — osu!mania 4K｜報名開放中
 - ⚠️ [the wuaffle house REGS &](2271936.md) — osu!standard｜報名開放中
@@ -44,7 +45,6 @@
 - [5ac 5 Digit Apple Cup $500 prize pool](2265535.md) — osu!standard｜報名狀態未標明
 - [Staff Application NGT5 Non-Gimmick Tournament 5](2263795.md) — osu!standard｜報名狀態未標明
 - [osu! MIR Cup](2263425.md) — osu!standard｜報名狀態未標明
-- [osu! MIR Cup](2263424.md) — osu!standard｜報名狀態未標明
 - [대한민국 지역대항전](2263006.md) — osu!standard｜報名狀態未標明
 - [Whirling Winter Phantasy](2260291.md) — osu!standard｜報名狀態未標明
 - [SpiSix: Fall Cup](2258371.md) — osu!standard｜報名狀態未標明
