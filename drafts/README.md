@@ -1,7 +1,8 @@
 # 待發送的貼文草稿
 
-共 92 筆（收錄 63／待確認 29）
+共 93 筆（收錄 64／待確認 29）
 
+- [SMST 87](2276456.md) — osu!standard｜報名開放中
 - [Silly Panda Cup](2276043.md) — osu!standard｜報名開放中
 - [Croissant's Lazer Ragebait 100k+](2275931.md) — osu!standard｜報名開放中
 - [Maty's Cup 2027](2273473.md) — osu!standard｜報名開放中
