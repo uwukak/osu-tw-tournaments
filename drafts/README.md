@@ -89,7 +89,7 @@
 - ⚠️ 🙋 [osu! Emirates Cup 2027](2268483.md) — osu!standard｜報名已截止
 - ⚠️ [Nordic & Baltic All-Stars](2267850.md) — osu!standard｜報名已截止
 - ⚠️ [International Convert Cup 3](2267849.md) — osu!catch｜表定已截止
-- ⚠️ [Cyberoni's All-Star Americas Showdown 2](2267590.md) — osu!standard｜表定已截止
+- ⚠️ [Cyberoni's All-Star Americas Showdown 2 ]](2267590.md) — osu!standard｜報名已截止
 - ⚠️ [HongLongCup-First voyage](2258972.md) — osu!standard｜報名已截止
 - ⚠️ [Oklahoma LAN Tournament 4](2255940.md) — osu!standard｜報名已截止
 - ⚠️ [Sparxe's Two Key Event 2](2255100.md) — osu!standard｜報名已截止
