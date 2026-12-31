@@ -1,6 +1,6 @@
 # 待發送的貼文草稿
 
-共 93 筆（收錄 63／待確認 30）
+共 92 筆（收錄 62／待確認 30）
 
 - [SMST 87](2276456.md) — osu!standard｜報名開放中
 - [Silly Panda Cup](2276043.md) — osu!standard｜報名開放中
@@ -86,7 +86,6 @@
 - [SMST 84](2254678.md) — osu!standard｜報名已截止
 - [Frost Night Cup](2252781.md) — osu!standard｜報名已截止
 - [SMST 84](2252361.md) — osu!standard｜報名已截止
-- [Bai Yu Cup 2026](2251606.md) — osu!mania 4K｜報名已截止
 - ⚠️ 🙋 [osu! Emirates Cup 2027](2268483.md) — osu!standard｜報名已截止
 - ⚠️ [Nordic & Baltic All-Stars](2267850.md) — osu!standard｜報名已截止
 - ⚠️ [International Convert Cup 3](2267849.md) — osu!catch｜表定已截止
