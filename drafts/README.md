@@ -1,7 +1,8 @@
 # 待發送的貼文草稿
 
-共 92 筆（收錄 62／待確認 30）
+共 93 筆（收錄 63／待確認 30）
 
+- 🙋 [osu!lazer Wheel of Torture](2277139.md) — osu!standard｜報名開放中
 - [SMST 87](2276456.md) — osu!standard｜報名開放中
 - [Silly Panda Cup](2276043.md) — osu!standard｜報名開放中
 - [Croissant's Lazer Ragebait 100k+](2275931.md) — osu!standard｜報名開放中
@@ -13,7 +14,6 @@
 - [中文 友谊娱乐赛 Ledeau Cup S2](2270478.md) — osu!standard｜報名開放中
 - [6 Digit European Cup 2027](2269416.md) — osu!standard｜報名開放中
 - [osu! Love Live! Tournament 3](2268527.md) — osu!standard｜報名開放中
-- [Nordic Winter Duels NORDICS ONLY](2268065.md) — osu!standard｜報名開放中
 - [Moon Cup](2264912.md) — osu!mania 4K｜報名開放中
 - [TAL4K27 FUN TOURNAMENT](2264580.md) — osu!standard｜報名開放中
 - [Baltic Duoiji Duo Sign-ups](2264443.md) — osu!standard｜報名開放中
@@ -72,6 +72,7 @@
 - [Bens' Exchange Program](2271368.md) — osu!standard｜報名已截止
 - [SMST 86](2270867.md) — osu!standard｜報名已截止
 - [SMST 86](2268598.md) — osu!standard｜報名已截止
+- [Nordic Winter Duels NORDICS ONLY](2268065.md) — osu!standard｜報名已截止
 - [SMST 86](2266686.md) — osu!standard｜報名已截止
 - [TourDeMK CUP](2266140.md) — osu!standard｜報名已截止
 - [6 DIGIT CRASHOUT CUP](2265716.md) — osu!standard｜報名已截止
