@@ -1,6 +1,6 @@
 # 待發送的貼文草稿
 
-共 93 筆（收錄 63／待確認 30）
+共 94 筆（收錄 64／待確認 30）
 
 - 🙋 [osu!lazer Wheel of Torture](2277139.md) — osu!standard｜報名開放中
 - [SMST 87](2276456.md) — osu!standard｜報名開放中
@@ -34,6 +34,7 @@
 - ⚠️ [the wuaffle house REGS &](2271936.md) — osu!standard｜報名開放中
 - ⚠️ [Sentakki CHAMPiONS](2270071.md) — osu!standard｜報名開放中
 - ⚠️ [I have a Headache](2260641.md) — osu!standard｜報名開放中
+- [o!std 3 digit world cup 2027](2276593.md) — osu!standard｜報名狀態未標明
 - [Talented Trio Triage](2276270.md) — osu!standard｜報名狀態未標明
 - [Mechanical Mayhem Overdraft International Draft](2275826.md) — osu!standard｜報名狀態未標明
 - [DMCFT - Mini](2275545.md) — osu!standard｜報名狀態未標明
