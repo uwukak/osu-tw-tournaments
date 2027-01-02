@@ -33,6 +33,7 @@
 - ⚠️ 🙋 [moosu!winter summit 2027](2272072.md) — osu!mania 4K｜報名開放中
 - ⚠️ [the wuaffle house REGS &](2271936.md) — osu!standard｜報名開放中
 - ⚠️ [Sentakki CHAMPiONS](2270071.md) — osu!standard｜報名開放中
+- ⚠️ [Lazer Community Showdown Draft Derby](2269079.md) — osu!standard｜報名開放中
 - ⚠️ [I have a Headache](2260641.md) — osu!standard｜報名開放中
 - [o!std 3 digit world cup 2027](2276593.md) — osu!standard｜報名狀態未標明
 - [Talented Trio Triage](2276270.md) — osu!standard｜報名狀態未標明
@@ -64,7 +65,6 @@
 - ⚠️ [Catch Carnelian osu!lazer ranked play tournament](2271714.md) — osu!catch｜報名狀態未標明
 - ⚠️ [112'nin Son Kiş Turnuvası](2271367.md) — osu!standard｜報名狀態未標明
 - ⚠️ [Frostfire osu! LAN 2027](2271203.md) — osu!standard｜報名狀態未標明
-- ⚠️ [Lazer Community Showdown Draft Derby](2269079.md) — osu!standard｜報名狀態未標明
 - ⚠️ [any 5 digit 4k world cups or tournaments in general?](2268187.md) — osu!standard｜報名狀態未標明
 - ⚠️ [Jeong's Asia Tournament](2267900.md) — osu!standard｜報名狀態未標明
 - ⚠️ [o!std Torneo Fugaz Argentino 8: Filler Episode TV Size Pools 2vs2 2 Divisiones](2266075.md) — osu!standard｜報名狀態未標明
